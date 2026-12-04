@@ -1,7 +1,7 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
 Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 557 words. Speaker notes in the deck contain the same script.
+Narration: 600 words. Speaker notes in the deck contain the same script.
 
 SLIDE 1 — Research question
 0:00–0:25
@@ -11,7 +11,7 @@ Hi, I’m Eric Gu. My research question is how accurately historical match data 
 SLIDE 2 — Data and prediction task
 0:25–1:05
 
-I used 3,800 matches from Football-Data across ten Premier League seasons. One row is one fixture, and the horizon is its upcoming full-time result. I forecast at the start of match day, using only earlier dates. I checked dates, duplicates, and score-label agreement. Each team contributes five or ten earlier matches. Seven features describe goals, results, home status, and availability. Partial histories receive padding. If either team has zero history, both models use the same fallback.
+I used 3,800 matches from Football-Data across ten Premier League seasons. Each forecast gives home-win, draw, and away-win probabilities for one upcoming fixture. At the start of match day, only earlier calendar dates are allowed. Each team contributes five or ten previous matches, with seven values describing goals, results, home status, and availability. Padding fills missing slots without inventing matches. Zero history for either side triggers the same training-frequency fallback. Histories continue across consecutive Premier League seasons but reset after a spell outside the league.
 
 SLIDE 3 — Models with common inputs
 1:05–1:45
@@ -31,17 +31,17 @@ Lower log loss and Brier score mean better probability forecasts. Log loss penal
 SLIDE 6 — Reliability with bin counts
 3:15–3:45
 
-I checked reliability using ten probability bins for each outcome. This example uses common eligible fixtures and the ten-match GRU’s main draw bin, with reference seed 4380. Predictions average about 24.7 percent, while observed draw rates are 25.8 and 27.9 percent. Counts of 337 and 359 support these comparisons. This suggests some underprediction in the second season, but does not establish calibration in other bins.
+Reliability asks whether a predicted probability matches how often that outcome happens. I used ten fixed bins for each outcome and compared average predictions with observed rates. This example uses common eligible fixtures and reference seed 4380. In the main draw bin, predictions average 24.7 percent, while observed rates are 25.8 and 27.9 percent. Counts show the amount of supporting evidence. The second season suggests some draw underprediction, but this one bin cannot establish calibration everywhere.
 
 SLIDE 7 — Uncertainty in the model comparison
 3:45–4:15
 
-I kept calendar uncertainty separate from training-seed variation. I resampled blocks of weeks with predictions fixed, using reference seed 4380. The difference is GRU minus logistic log loss, so negative favors the GRU. The 2024/25 interval includes zero and is inconclusive. The 2025/26 interval stays below zero, giving clearer conditional evidence for that season. These intervals are not intervals for the five-seed mean.
+I kept calendar uncertainty separate from training-seed variation. With predictions fixed at reference seed 4380, I resampled four-week blocks to retain nearby fixture dependence. The difference is GRU minus logistic log loss, so negative favors the GRU. The first season’s interval crosses zero, making the comparison inconclusive. The second stays below zero, giving clearer conditional evidence that season. These intervals do not describe uncertainty around the five-seed mean, and blocks only approximate dependence.
 
 SLIDE 8 — Conclusion and limitations
 4:15–4:45
 
-The small ten-match GRU improved average probability scores in both test seasons, with clearer conditional evidence in 2025/26. This does not mean a GRU always wins. The features are basic, the fallback ignores the opponent’s form, and earlier-day availability is assumed. Calendar blocks only approximate dependence. Further model choices need new future data. The public GitHub repository contains the code, results, and reproduction instructions.
+My main finding is that the ten-match GRU had the lowest mean probability losses in both test seasons. The interpretation is narrower: sequence modeling helped here, but logistic regression remains a useful benchmark and the evidence differs by season. Important limitations are basic features, a simple fallback for new histories, and assumed data availability. My next step is to evaluate the frozen approach on genuinely new fixtures. The repository provides the notebook, saved results, and reproduction instructions.
 
 RECORDING AND SUBMISSION
 1. Rehearse with a timer. The target is about 4:45, leaving 15 seconds below the five-minute limit. Adjust your pace and pauses after rehearsal.
