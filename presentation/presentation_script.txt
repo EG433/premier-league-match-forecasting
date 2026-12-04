@@ -1,47 +1,47 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
 Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 600 words. Speaker notes in the deck contain the same script.
+Narration: 615 words. Speaker notes in the deck contain the same script.
 
-SLIDE 1 — Research question
+SLIDE 1 — Predicting Premier League Match Results
 0:00–0:25
 
 Hi, I’m Eric Gu. My research question is how accurately historical match data can predict Premier League outcomes. I focused on probabilities for a home win, draw, or away win. The main experiment compares logistic regression with a small GRU using the same recent match histories, to test whether sequence modeling adds value.
 
-SLIDE 2 — Data and prediction task
+SLIDE 2 — What Do We Know Before Each Match?
 0:25–1:05
 
-I used 3,800 matches from Football-Data across ten Premier League seasons. Each forecast gives home-win, draw, and away-win probabilities for one upcoming fixture. At the start of match day, only earlier calendar dates are allowed. Each team contributes five or ten previous matches, with seven values describing goals, results, home status, and availability. Padding fills missing slots without inventing matches. Zero history for either side triggers the same training-frequency fallback. Histories continue across consecutive Premier League seasons but reset after a spell outside the league.
+I used 3,800 Football-Data matches across ten seasons. Each forecast gives home-win, draw, and away-win probabilities for one upcoming fixture. The illustrated 45, 25, and 30 percent forecast is an example, not actual model output. At the start of match day, only earlier dates are allowed. Each team contributes five or ten matches with seven features. Padding fills empty slots. Zero history for either side triggers shared training-frequency probabilities. Histories continue across consecutive Premier League seasons but reset after time outside the league.
 
-SLIDE 3 — Models with common inputs
+SLIDE 3 — Same Match History, Two Modeling Approaches
 1:05–1:45
 
-The frequency baseline predicts fixed training proportions. Logistic regression receives 70 or 140 separate lag values, so it already knows match order. The diagram shows the GRU: each team’s history enters a shared encoder from oldest to newest. I join the two eight-value summaries and produce three probabilities. Both models share the fitted scaler and training fixtures within each history length. I selected eight hidden units, trained for 50 epochs, and retained every planned seed rather than choosing the best run.
+The frequency baseline predicts fixed training proportions. Both learned models receive the same match history, including its order. Logistic regression assigns separate coefficients to each lag. The GRU processes matches from oldest to newest. Its shared encoder summarizes each team in eight values. I join these summaries and produce three probabilities. Both models share the fitted scaler and training fixtures within each history length. The GRU has 459 parameters, trains for 50 epochs, and retains all five planned seeds rather than selecting the best run.
 
-SLIDE 4 — Temporal evaluation
+SLIDE 4 — Train on the Past, Evaluate on Later Seasons
 1:45–2:30
 
 The temporal order is important. I first fitted through 2021/22 and checked settings on 2022/23. Then I refitted through 2022/23 to check the already-inspected 2023/24 development season, without changing settings. Finally, I trained fresh models through 2023/24 and froze the weights, scalers, and fallback probabilities. Those same artifacts forecast both later seasons. Only histories updated. Each test season contains 380 fixtures, with 377 eligible matches and three identical fallbacks. Both history lengths use the same fixtures.
 
-SLIDE 5 — Key results
+SLIDE 5 — Ten-Match GRU Achieves the Lowest Average Losses
 2:30–3:15
 
 Lower log loss and Brier score mean better probability forecasts. Log loss penalizes low probability on the outcome that happened, while Brier checks squared errors across all three probabilities. The graph shows that the ten-match GRU has the lowest mean log loss in both seasons. GRU points average all five seeds. The Brier table includes the frequency baseline and shows the same improvement. Longer history does not help every model: ten-match logistic regression performs worse in the second season.
 
-SLIDE 6 — Reliability with bin counts
+SLIDE 6 — Do Predicted Probabilities Match Actual Outcomes?
 3:15–3:45
 
 Reliability asks whether a predicted probability matches how often that outcome happens. I used ten fixed bins for each outcome and compared average predictions with observed rates. This example uses common eligible fixtures and reference seed 4380. In the main draw bin, predictions average 24.7 percent, while observed rates are 25.8 and 27.9 percent. Counts show the amount of supporting evidence. The second season suggests some draw underprediction, but this one bin cannot establish calibration everywhere.
 
-SLIDE 7 — Uncertainty in the model comparison
+SLIDE 7 — How Certain Is the GRU’s Improvement?
 3:45–4:15
 
-I kept calendar uncertainty separate from training-seed variation. With predictions fixed at reference seed 4380, I resampled four-week blocks to retain nearby fixture dependence. The difference is GRU minus logistic log loss, so negative favors the GRU. The first season’s interval crosses zero, making the comparison inconclusive. The second stays below zero, giving clearer conditional evidence that season. These intervals do not describe uncertainty around the five-seed mean, and blocks only approximate dependence.
+The interval plot separates calendar uncertainty from training-seed variation. Dots show GRU minus logistic log loss, so points left of zero favor the GRU. Lines are approximate 95 percent intervals from 2,000 paired resamples of four-week blocks. The 2024/25 line crosses zero, so that comparison is inconclusive. The 2025/26 line stays left of zero, providing clearer conditional evidence. These results hold predictions fixed at seed 4380. They are not intervals for the five-seed mean, and blocks only approximate dependence.
 
-SLIDE 8 — Conclusion and limitations
+SLIDE 8 — Main Takeaway: Promising Results, Uneven Evidence
 4:15–4:45
 
-My main finding is that the ten-match GRU had the lowest mean probability losses in both test seasons. The interpretation is narrower: sequence modeling helped here, but logistic regression remains a useful benchmark and the evidence differs by season. Important limitations are basic features, a simple fallback for new histories, and assumed data availability. My next step is to evaluate the frozen approach on genuinely new fixtures. The repository provides the notebook, saved results, and reproduction instructions.
+The ten-match GRU achieved the lowest mean log loss and Brier score in both test seasons. The small GRU improved observed probability scores, but the strength of evidence differed between seasons. This does not isolate sequence processing as the sole reason for improvement, since the models differ in architecture and training. Basic features, a simple fallback, and assumed data availability remain limitations. The next step is to evaluate the frozen models on genuinely new fixtures. Code and reproduction instructions are available in the repository.
 
 RECORDING AND SUBMISSION
 1. Rehearse with a timer. The target is about 4:45, leaving 15 seconds below the five-minute limit. Adjust your pace and pauses after rehearsal.
