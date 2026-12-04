@@ -115,6 +115,10 @@ the version used for fitting; later explanatory Markdown edits do not change
 the model code. The archived pickle contains model artifacts; only load pickle
 files you trust, with ProtocolGRU defined as in the runner/notebook.
 
+## Presentation
+
+[Download the final project slides (PowerPoint)](presentation/premier_league_match_forecasting.pptx).
+
 ## Files
 
 | Path | Purpose |
@@ -127,7 +131,7 @@ files you trust, with ProtocolGRU defined as in the runner/notebook.
 | requirements.txt | Tested dependency versions |
 | protocol_results/ | Derived predictions, metrics, figures, settings, model artifacts |
 | paper/ | Report PDF, LaTeX source, and figures |
-| presentation/ | Timed narration script |
+| presentation/ | PowerPoint slides and narration script |
 
 ## Limitations and assistance
 
