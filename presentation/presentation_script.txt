@@ -1,7 +1,7 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
 Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 626 words. Speaker notes in the deck contain the same script.
+Narration: 632 words. Speaker notes in the deck contain the same script.
 
 SLIDE 1 — Predicting Premier League Match Results
 0:00–0:25
@@ -33,10 +33,10 @@ SLIDE 6 — Do Predicted Probabilities Match Actual Outcomes?
 
 Reliability asks whether a predicted probability matches how often that outcome happens. I used ten fixed bins for each outcome and compared average predictions with observed rates. This example uses common eligible fixtures and reference seed 4380. In the main draw bin, predictions average 24.7 percent, while observed rates are 25.8 and 27.9 percent. Counts show the amount of supporting evidence. The second season suggests some draw underprediction, but this one bin cannot establish calibration everywhere.
 
-SLIDE 7 — How Much Did the GRU Improve Log Loss?
+SLIDE 7 — Is the GRU’s Better Score Convincing?
 3:45–4:15
 
-The bars show the reduction in log loss when switching from logistic regression to the ten-match GRU, using reference seed 4380. Taller means more improvement. The reduction is about 0.016 in 2024/25 and 0.043 in 2025/26. The table asks how uncertain those improvements are. In the first season, the interval includes both a decrease and an increase in performance, so the comparison is inconclusive. In the second, the whole interval is positive, giving clearer evidence of improvement. These calendar-block intervals hold predictions fixed; they do not describe the five-seed average.
+A better average score is only part of the story. We also need to ask how uncertain the improvement is. For the ten-match models with reference seed 4380, the GRU had lower log loss in both seasons. In 2024/25, the uncertainty range still allowed either model to be better, so I cannot claim a clear advantage. In 2025/26, the range favored the GRU, giving stronger evidence of improvement. I checked this by resampling groups of weeks. The takeaway is that GRU performed better here, but the evidence differs by season. Training-seed variation is a separate check.
 
 SLIDE 8 — Main Takeaway: Promising Results, Uneven Evidence
 4:15–4:45
