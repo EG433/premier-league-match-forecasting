@@ -1,0 +1,20 @@
+# Provider source data are obtained separately
+premier_league_matches_2016_2026.csv
+data/*.csv
+data/*.zip
+
+# Local environments and credentials
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*token*.txt
+*.pem
+*.key
+.DS_Store
+
+# Recreated original-checkpoint outputs
+final_results/

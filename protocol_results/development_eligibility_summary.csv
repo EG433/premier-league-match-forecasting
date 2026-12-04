@@ -1,0 +1,11 @@
+period,length,fixtures,eligible,fallback,features
+earlier fitting,5,2280,2255,25,70
+2022/23 check,5,380,377,3,70
+original fitting,5,2660,2632,28,70
+2023/24 check,5,380,377,3,70
+final fitting,5,3040,3009,31,70
+earlier fitting,10,2280,2255,25,140
+2022/23 check,10,380,377,3,140
+original fitting,10,2660,2632,28,140
+2023/24 check,10,380,377,3,140
+final fitting,10,3040,3009,31,140

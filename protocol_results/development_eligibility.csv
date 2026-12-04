@@ -1,0 +1,3041 @@
+match_id,season,eligible_5,eligible_10,status_changed
+2016/17|Burnley|Swansea,2016/17,False,False,False
+2016/17|Crystal Palace|West Brom,2016/17,False,False,False
+2016/17|Everton|Tottenham,2016/17,False,False,False
+2016/17|Hull|Leicester,2016/17,False,False,False
+2016/17|Man City|Sunderland,2016/17,False,False,False
+2016/17|Middlesbrough|Stoke,2016/17,False,False,False
+2016/17|Southampton|Watford,2016/17,False,False,False
+2016/17|Arsenal|Liverpool,2016/17,False,False,False
+2016/17|Bournemouth|Man United,2016/17,False,False,False
+2016/17|Chelsea|West Ham,2016/17,False,False,False
+2016/17|Man United|Southampton,2016/17,True,True,False
+2016/17|Burnley|Liverpool,2016/17,True,True,False
+2016/17|Leicester|Arsenal,2016/17,True,True,False
+2016/17|Stoke|Man City,2016/17,True,True,False
+2016/17|Swansea|Hull,2016/17,True,True,False
+2016/17|Tottenham|Crystal Palace,2016/17,True,True,False
+2016/17|Watford|Chelsea,2016/17,True,True,False
+2016/17|West Brom|Everton,2016/17,True,True,False
+2016/17|Sunderland|Middlesbrough,2016/17,True,True,False
+2016/17|West Ham|Bournemouth,2016/17,True,True,False
+2016/17|Chelsea|Burnley,2016/17,True,True,False
+2016/17|Crystal Palace|Bournemouth,2016/17,True,True,False
+2016/17|Everton|Stoke,2016/17,True,True,False
+2016/17|Hull|Man United,2016/17,True,True,False
+2016/17|Leicester|Swansea,2016/17,True,True,False
+2016/17|Southampton|Sunderland,2016/17,True,True,False
+2016/17|Tottenham|Liverpool,2016/17,True,True,False
+2016/17|Watford|Arsenal,2016/17,True,True,False
+2016/17|Man City|West Ham,2016/17,True,True,False
+2016/17|West Brom|Middlesbrough,2016/17,True,True,False
+2016/17|Arsenal|Southampton,2016/17,True,True,False
+2016/17|Bournemouth|West Brom,2016/17,True,True,False
+2016/17|Burnley|Hull,2016/17,True,True,False
+2016/17|Liverpool|Leicester,2016/17,True,True,False
+2016/17|Man United|Man City,2016/17,True,True,False
+2016/17|Middlesbrough|Crystal Palace,2016/17,True,True,False
+2016/17|Stoke|Tottenham,2016/17,True,True,False
+2016/17|West Ham|Watford,2016/17,True,True,False
+2016/17|Swansea|Chelsea,2016/17,True,True,False
+2016/17|Sunderland|Everton,2016/17,True,True,False
+2016/17|Chelsea|Liverpool,2016/17,True,True,False
+2016/17|Everton|Middlesbrough,2016/17,True,True,False
+2016/17|Hull|Arsenal,2016/17,True,True,False
+2016/17|Leicester|Burnley,2016/17,True,True,False
+2016/17|Man City|Bournemouth,2016/17,True,True,False
+2016/17|West Brom|West Ham,2016/17,True,True,False
+2016/17|Crystal Palace|Stoke,2016/17,True,True,False
+2016/17|Southampton|Swansea,2016/17,True,True,False
+2016/17|Tottenham|Sunderland,2016/17,True,True,False
+2016/17|Watford|Man United,2016/17,True,True,False
+2016/17|Arsenal|Chelsea,2016/17,True,True,False
+2016/17|Bournemouth|Everton,2016/17,True,True,False
+2016/17|Liverpool|Hull,2016/17,True,True,False
+2016/17|Man United|Leicester,2016/17,True,True,False
+2016/17|Middlesbrough|Tottenham,2016/17,True,True,False
+2016/17|Stoke|West Brom,2016/17,True,True,False
+2016/17|Sunderland|Crystal Palace,2016/17,True,True,False
+2016/17|Swansea|Man City,2016/17,True,True,False
+2016/17|West Ham|Southampton,2016/17,True,True,False
+2016/17|Burnley|Watford,2016/17,True,True,False
+2016/17|Everton|Crystal Palace,2016/17,True,True,False
+2016/17|Hull|Chelsea,2016/17,True,True,False
+2016/17|Sunderland|West Brom,2016/17,True,True,False
+2016/17|Swansea|Liverpool,2016/17,True,True,False
+2016/17|Watford|Bournemouth,2016/17,True,True,False
+2016/17|West Ham|Middlesbrough,2016/17,True,True,False
+2016/17|Burnley|Arsenal,2016/17,True,True,False
+2016/17|Leicester|Southampton,2016/17,True,True,False
+2016/17|Man United|Stoke,2016/17,True,True,False
+2016/17|Tottenham|Man City,2016/17,True,True,False
+2016/17|Arsenal|Swansea,2016/17,True,True,False
+2016/17|Bournemouth|Hull,2016/17,True,True,False
+2016/17|Chelsea|Leicester,2016/17,True,True,False
+2016/17|Crystal Palace|West Ham,2016/17,True,True,False
+2016/17|Man City|Everton,2016/17,True,True,False
+2016/17|Stoke|Sunderland,2016/17,True,True,False
+2016/17|West Brom|Tottenham,2016/17,True,True,False
+2016/17|Middlesbrough|Watford,2016/17,True,True,False
+2016/17|Southampton|Burnley,2016/17,True,True,False
+2016/17|Liverpool|Man United,2016/17,True,True,False
+2016/17|Arsenal|Middlesbrough,2016/17,True,True,False
+2016/17|Bournemouth|Tottenham,2016/17,True,True,False
+2016/17|Burnley|Everton,2016/17,True,True,False
+2016/17|Hull|Stoke,2016/17,True,True,False
+2016/17|Leicester|Crystal Palace,2016/17,True,True,False
+2016/17|Liverpool|West Brom,2016/17,True,True,False
+2016/17|Swansea|Watford,2016/17,True,True,False
+2016/17|West Ham|Sunderland,2016/17,True,True,False
+2016/17|Chelsea|Man United,2016/17,True,True,False
+2016/17|Man City|Southampton,2016/17,True,True,False
+2016/17|Crystal Palace|Liverpool,2016/17,True,True,False
+2016/17|Man United|Burnley,2016/17,True,True,False
+2016/17|Middlesbrough|Bournemouth,2016/17,True,True,False
+2016/17|Sunderland|Arsenal,2016/17,True,True,False
+2016/17|Tottenham|Leicester,2016/17,True,True,False
+2016/17|Watford|Hull,2016/17,True,True,False
+2016/17|West Brom|Man City,2016/17,True,True,False
+2016/17|Everton|West Ham,2016/17,True,True,False
+2016/17|Southampton|Chelsea,2016/17,True,True,False
+2016/17|Stoke|Swansea,2016/17,True,True,False
+2016/17|Bournemouth|Sunderland,2016/17,True,True,False
+2016/17|Burnley|Crystal Palace,2016/17,True,True,False
+2016/17|Chelsea|Everton,2016/17,True,True,False
+2016/17|Man City|Middlesbrough,2016/17,True,True,False
+2016/17|West Ham|Stoke,2016/17,True,True,False
+2016/17|Arsenal|Tottenham,2016/17,True,True,False
+2016/17|Hull|Southampton,2016/17,True,True,False
+2016/17|Leicester|West Brom,2016/17,True,True,False
+2016/17|Liverpool|Watford,2016/17,True,True,False
+2016/17|Swansea|Man United,2016/17,True,True,False
+2016/17|Crystal Palace|Man City,2016/17,True,True,False
+2016/17|Everton|Swansea,2016/17,True,True,False
+2016/17|Man United|Arsenal,2016/17,True,True,False
+2016/17|Southampton|Liverpool,2016/17,True,True,False
+2016/17|Stoke|Bournemouth,2016/17,True,True,False
+2016/17|Sunderland|Hull,2016/17,True,True,False
+2016/17|Tottenham|West Ham,2016/17,True,True,False
+2016/17|Watford|Leicester,2016/17,True,True,False
+2016/17|Middlesbrough|Chelsea,2016/17,True,True,False
+2016/17|West Brom|Burnley,2016/17,True,True,False
+2016/17|Burnley|Man City,2016/17,True,True,False
+2016/17|Chelsea|Tottenham,2016/17,True,True,False
+2016/17|Hull|West Brom,2016/17,True,True,False
+2016/17|Leicester|Middlesbrough,2016/17,True,True,False
+2016/17|Liverpool|Sunderland,2016/17,True,True,False
+2016/17|Swansea|Crystal Palace,2016/17,True,True,False
+2016/17|Arsenal|Bournemouth,2016/17,True,True,False
+2016/17|Man United|West Ham,2016/17,True,True,False
+2016/17|Southampton|Everton,2016/17,True,True,False
+2016/17|Watford|Stoke,2016/17,True,True,False
+2016/17|Crystal Palace|Southampton,2016/17,True,True,False
+2016/17|Man City|Chelsea,2016/17,True,True,False
+2016/17|Stoke|Burnley,2016/17,True,True,False
+2016/17|Sunderland|Leicester,2016/17,True,True,False
+2016/17|Tottenham|Swansea,2016/17,True,True,False
+2016/17|West Brom|Watford,2016/17,True,True,False
+2016/17|West Ham|Arsenal,2016/17,True,True,False
+2016/17|Bournemouth|Liverpool,2016/17,True,True,False
+2016/17|Everton|Man United,2016/17,True,True,False
+2016/17|Middlesbrough|Hull,2016/17,True,True,False
+2016/17|Arsenal|Stoke,2016/17,True,True,False
+2016/17|Burnley|Bournemouth,2016/17,True,True,False
+2016/17|Hull|Crystal Palace,2016/17,True,True,False
+2016/17|Leicester|Man City,2016/17,True,True,False
+2016/17|Swansea|Sunderland,2016/17,True,True,False
+2016/17|Watford|Everton,2016/17,True,True,False
+2016/17|Chelsea|West Brom,2016/17,True,True,False
+2016/17|Liverpool|West Ham,2016/17,True,True,False
+2016/17|Man United|Tottenham,2016/17,True,True,False
+2016/17|Southampton|Middlesbrough,2016/17,True,True,False
+2016/17|Bournemouth|Leicester,2016/17,True,True,False
+2016/17|Everton|Arsenal,2016/17,True,True,False
+2016/17|Crystal Palace|Man United,2016/17,True,True,False
+2016/17|Man City|Watford,2016/17,True,True,False
+2016/17|Middlesbrough|Liverpool,2016/17,True,True,False
+2016/17|Stoke|Southampton,2016/17,True,True,False
+2016/17|Sunderland|Chelsea,2016/17,True,True,False
+2016/17|Tottenham|Hull,2016/17,True,True,False
+2016/17|West Brom|Swansea,2016/17,True,True,False
+2016/17|West Ham|Burnley,2016/17,True,True,False
+2016/17|Crystal Palace|Chelsea,2016/17,True,True,False
+2016/17|Middlesbrough|Swansea,2016/17,True,True,False
+2016/17|Stoke|Leicester,2016/17,True,True,False
+2016/17|Sunderland|Watford,2016/17,True,True,False
+2016/17|West Brom|Man United,2016/17,True,True,False
+2016/17|West Ham|Hull,2016/17,True,True,False
+2016/17|Bournemouth|Southampton,2016/17,True,True,False
+2016/17|Man City|Arsenal,2016/17,True,True,False
+2016/17|Tottenham|Burnley,2016/17,True,True,False
+2016/17|Everton|Liverpool,2016/17,True,True,False
+2016/17|Arsenal|West Brom,2016/17,True,True,False
+2016/17|Burnley|Middlesbrough,2016/17,True,True,False
+2016/17|Chelsea|Bournemouth,2016/17,True,True,False
+2016/17|Hull|Man City,2016/17,True,True,False
+2016/17|Leicester|Everton,2016/17,True,True,False
+2016/17|Man United|Sunderland,2016/17,True,True,False
+2016/17|Swansea|West Ham,2016/17,True,True,False
+2016/17|Watford|Crystal Palace,2016/17,True,True,False
+2016/17|Liverpool|Stoke,2016/17,True,True,False
+2016/17|Southampton|Tottenham,2016/17,True,True,False
+2016/17|Hull|Everton,2016/17,True,True,False
+2016/17|Burnley|Sunderland,2016/17,True,True,False
+2016/17|Chelsea|Stoke,2016/17,True,True,False
+2016/17|Leicester|West Ham,2016/17,True,True,False
+2016/17|Liverpool|Man City,2016/17,True,True,False
+2016/17|Man United|Middlesbrough,2016/17,True,True,False
+2016/17|Southampton|West Brom,2016/17,True,True,False
+2016/17|Swansea|Bournemouth,2016/17,True,True,False
+2016/17|Arsenal|Crystal Palace,2016/17,True,True,False
+2016/17|Watford|Tottenham,2016/17,True,True,False
+2016/17|Everton|Southampton,2016/17,True,True,False
+2016/17|Man City|Burnley,2016/17,True,True,False
+2016/17|Middlesbrough|Leicester,2016/17,True,True,False
+2016/17|Sunderland|Liverpool,2016/17,True,True,False
+2016/17|West Brom|Hull,2016/17,True,True,False
+2016/17|West Ham|Man United,2016/17,True,True,False
+2016/17|Bournemouth|Arsenal,2016/17,True,True,False
+2016/17|Crystal Palace|Swansea,2016/17,True,True,False
+2016/17|Stoke|Watford,2016/17,True,True,False
+2016/17|Tottenham|Chelsea,2016/17,True,True,False
+2016/17|Burnley|Southampton,2016/17,True,True,False
+2016/17|Hull|Bournemouth,2016/17,True,True,False
+2016/17|Leicester|Chelsea,2016/17,True,True,False
+2016/17|Sunderland|Stoke,2016/17,True,True,False
+2016/17|Swansea|Arsenal,2016/17,True,True,False
+2016/17|Tottenham|West Brom,2016/17,True,True,False
+2016/17|Watford|Middlesbrough,2016/17,True,True,False
+2016/17|West Ham|Crystal Palace,2016/17,True,True,False
+2016/17|Everton|Man City,2016/17,True,True,False
+2016/17|Man United|Liverpool,2016/17,True,True,False
+2016/17|Bournemouth|Watford,2016/17,True,True,False
+2016/17|Crystal Palace|Everton,2016/17,True,True,False
+2016/17|Liverpool|Swansea,2016/17,True,True,False
+2016/17|Man City|Tottenham,2016/17,True,True,False
+2016/17|Middlesbrough|West Ham,2016/17,True,True,False
+2016/17|Stoke|Man United,2016/17,True,True,False
+2016/17|West Brom|Sunderland,2016/17,True,True,False
+2016/17|Arsenal|Burnley,2016/17,True,True,False
+2016/17|Chelsea|Hull,2016/17,True,True,False
+2016/17|Southampton|Leicester,2016/17,True,True,False
+2016/17|Arsenal|Watford,2016/17,True,True,False
+2016/17|Bournemouth|Crystal Palace,2016/17,True,True,False
+2016/17|Burnley|Leicester,2016/17,True,True,False
+2016/17|Liverpool|Chelsea,2016/17,True,True,False
+2016/17|Middlesbrough|West Brom,2016/17,True,True,False
+2016/17|Sunderland|Tottenham,2016/17,True,True,False
+2016/17|Swansea|Southampton,2016/17,True,True,False
+2016/17|Man United|Hull,2016/17,True,True,False
+2016/17|Stoke|Everton,2016/17,True,True,False
+2016/17|West Ham|Man City,2016/17,True,True,False
+2016/17|Chelsea|Arsenal,2016/17,True,True,False
+2016/17|Crystal Palace|Sunderland,2016/17,True,True,False
+2016/17|Everton|Bournemouth,2016/17,True,True,False
+2016/17|Hull|Liverpool,2016/17,True,True,False
+2016/17|Southampton|West Ham,2016/17,True,True,False
+2016/17|Tottenham|Middlesbrough,2016/17,True,True,False
+2016/17|Watford|Burnley,2016/17,True,True,False
+2016/17|West Brom|Stoke,2016/17,True,True,False
+2016/17|Leicester|Man United,2016/17,True,True,False
+2016/17|Man City|Swansea,2016/17,True,True,False
+2016/17|Arsenal|Hull,2016/17,True,True,False
+2016/17|Liverpool|Tottenham,2016/17,True,True,False
+2016/17|Man United|Watford,2016/17,True,True,False
+2016/17|Middlesbrough|Everton,2016/17,True,True,False
+2016/17|Stoke|Crystal Palace,2016/17,True,True,False
+2016/17|Sunderland|Southampton,2016/17,True,True,False
+2016/17|West Ham|West Brom,2016/17,True,True,False
+2016/17|Burnley|Chelsea,2016/17,True,True,False
+2016/17|Swansea|Leicester,2016/17,True,True,False
+2016/17|Bournemouth|Man City,2016/17,True,True,False
+2016/17|Chelsea|Swansea,2016/17,True,True,False
+2016/17|Crystal Palace|Middlesbrough,2016/17,True,True,False
+2016/17|Everton|Sunderland,2016/17,True,True,False
+2016/17|Hull|Burnley,2016/17,True,True,False
+2016/17|Watford|West Ham,2016/17,True,True,False
+2016/17|West Brom|Bournemouth,2016/17,True,True,False
+2016/17|Tottenham|Stoke,2016/17,True,True,False
+2016/17|Leicester|Liverpool,2016/17,True,True,False
+2016/17|Leicester|Hull,2016/17,True,True,False
+2016/17|Liverpool|Arsenal,2016/17,True,True,False
+2016/17|Man United|Bournemouth,2016/17,True,True,False
+2016/17|Stoke|Middlesbrough,2016/17,True,True,False
+2016/17|Swansea|Burnley,2016/17,True,True,False
+2016/17|Watford|Southampton,2016/17,True,True,False
+2016/17|West Brom|Crystal Palace,2016/17,True,True,False
+2016/17|Sunderland|Man City,2016/17,True,True,False
+2016/17|Tottenham|Everton,2016/17,True,True,False
+2016/17|West Ham|Chelsea,2016/17,True,True,False
+2016/17|Man City|Stoke,2016/17,True,True,False
+2016/17|Bournemouth|West Ham,2016/17,True,True,False
+2016/17|Everton|West Brom,2016/17,True,True,False
+2016/17|Hull|Swansea,2016/17,True,True,False
+2016/17|Liverpool|Burnley,2016/17,True,True,False
+2016/17|Bournemouth|Swansea,2016/17,True,True,False
+2016/17|Crystal Palace|Watford,2016/17,True,True,False
+2016/17|Everton|Hull,2016/17,True,True,False
+2016/17|Stoke|Chelsea,2016/17,True,True,False
+2016/17|Sunderland|Burnley,2016/17,True,True,False
+2016/17|West Brom|Arsenal,2016/17,True,True,False
+2016/17|West Ham|Leicester,2016/17,True,True,False
+2016/17|Man City|Liverpool,2016/17,True,True,False
+2016/17|Middlesbrough|Man United,2016/17,True,True,False
+2016/17|Tottenham|Southampton,2016/17,True,True,False
+2016/17|Burnley|Tottenham,2016/17,True,True,False
+2016/17|Chelsea|Crystal Palace,2016/17,True,True,False
+2016/17|Hull|West Ham,2016/17,True,True,False
+2016/17|Leicester|Stoke,2016/17,True,True,False
+2016/17|Liverpool|Everton,2016/17,True,True,False
+2016/17|Man United|West Brom,2016/17,True,True,False
+2016/17|Southampton|Bournemouth,2016/17,True,True,False
+2016/17|Watford|Sunderland,2016/17,True,True,False
+2016/17|Arsenal|Man City,2016/17,True,True,False
+2016/17|Swansea|Middlesbrough,2016/17,True,True,False
+2016/17|Burnley|Stoke,2016/17,True,True,False
+2016/17|Leicester|Sunderland,2016/17,True,True,False
+2016/17|Man United|Everton,2016/17,True,True,False
+2016/17|Watford|West Brom,2016/17,True,True,False
+2016/17|Arsenal|West Ham,2016/17,True,True,False
+2016/17|Chelsea|Man City,2016/17,True,True,False
+2016/17|Hull|Middlesbrough,2016/17,True,True,False
+2016/17|Liverpool|Bournemouth,2016/17,True,True,False
+2016/17|Southampton|Crystal Palace,2016/17,True,True,False
+2016/17|Swansea|Tottenham,2016/17,True,True,False
+2016/17|Bournemouth|Chelsea,2016/17,True,True,False
+2016/17|Man City|Hull,2016/17,True,True,False
+2016/17|Middlesbrough|Burnley,2016/17,True,True,False
+2016/17|Stoke|Liverpool,2016/17,True,True,False
+2016/17|Tottenham|Watford,2016/17,True,True,False
+2016/17|West Brom|Southampton,2016/17,True,True,False
+2016/17|West Ham|Swansea,2016/17,True,True,False
+2016/17|Everton|Leicester,2016/17,True,True,False
+2016/17|Sunderland|Man United,2016/17,True,True,False
+2016/17|Crystal Palace|Arsenal,2016/17,True,True,False
+2016/17|Crystal Palace|Leicester,2016/17,True,True,False
+2016/17|Everton|Burnley,2016/17,True,True,False
+2016/17|Southampton|Man City,2016/17,True,True,False
+2016/17|Stoke|Hull,2016/17,True,True,False
+2016/17|Sunderland|West Ham,2016/17,True,True,False
+2016/17|Tottenham|Bournemouth,2016/17,True,True,False
+2016/17|Watford|Swansea,2016/17,True,True,False
+2016/17|Man United|Chelsea,2016/17,True,True,False
+2016/17|West Brom|Liverpool,2016/17,True,True,False
+2016/17|Middlesbrough|Arsenal,2016/17,True,True,False
+2016/17|Bournemouth|Middlesbrough,2016/17,True,True,False
+2016/17|Hull|Watford,2016/17,True,True,False
+2016/17|Swansea|Stoke,2016/17,True,True,False
+2016/17|West Ham|Everton,2016/17,True,True,False
+2016/17|Burnley|Man United,2016/17,True,True,False
+2016/17|Liverpool|Crystal Palace,2016/17,True,True,False
+2016/17|Chelsea|Southampton,2016/17,True,True,False
+2016/17|Arsenal|Leicester,2016/17,True,True,False
+2016/17|Crystal Palace|Tottenham,2016/17,True,True,False
+2016/17|Middlesbrough|Sunderland,2016/17,True,True,False
+2016/17|Man City|Man United,2016/17,True,True,False
+2016/17|Crystal Palace|Burnley,2016/17,True,True,False
+2016/17|Southampton|Hull,2016/17,True,True,False
+2016/17|Stoke|West Ham,2016/17,True,True,False
+2016/17|Sunderland|Bournemouth,2016/17,True,True,False
+2016/17|West Brom|Leicester,2016/17,True,True,False
+2016/17|Everton|Chelsea,2016/17,True,True,False
+2016/17|Man United|Swansea,2016/17,True,True,False
+2016/17|Middlesbrough|Man City,2016/17,True,True,False
+2016/17|Tottenham|Arsenal,2016/17,True,True,False
+2016/17|Watford|Liverpool,2016/17,True,True,False
+2016/17|West Ham|Tottenham,2016/17,True,True,False
+2016/17|Bournemouth|Stoke,2016/17,True,True,False
+2016/17|Burnley|West Brom,2016/17,True,True,False
+2016/17|Hull|Sunderland,2016/17,True,True,False
+2016/17|Leicester|Watford,2016/17,True,True,False
+2016/17|Man City|Crystal Palace,2016/17,True,True,False
+2016/17|Swansea|Everton,2016/17,True,True,False
+2016/17|Arsenal|Man United,2016/17,True,True,False
+2016/17|Liverpool|Southampton,2016/17,True,True,False
+2016/17|Chelsea|Middlesbrough,2016/17,True,True,False
+2016/17|Southampton|Arsenal,2016/17,True,True,False
+2016/17|Everton|Watford,2016/17,True,True,False
+2016/17|West Brom|Chelsea,2016/17,True,True,False
+2016/17|Bournemouth|Burnley,2016/17,True,True,False
+2016/17|Man City|Leicester,2016/17,True,True,False
+2016/17|Middlesbrough|Southampton,2016/17,True,True,False
+2016/17|Stoke|Arsenal,2016/17,True,True,False
+2016/17|Sunderland|Swansea,2016/17,True,True,False
+2016/17|Crystal Palace|Hull,2016/17,True,True,False
+2016/17|Tottenham|Man United,2016/17,True,True,False
+2016/17|West Ham|Liverpool,2016/17,True,True,False
+2016/17|Chelsea|Watford,2016/17,True,True,False
+2016/17|Arsenal|Sunderland,2016/17,True,True,False
+2016/17|Man City|West Brom,2016/17,True,True,False
+2016/17|Southampton|Man United,2016/17,True,True,False
+2016/17|Leicester|Tottenham,2016/17,True,True,False
+2016/17|Arsenal|Everton,2016/17,True,True,False
+2016/17|Burnley|West Ham,2016/17,True,True,False
+2016/17|Chelsea|Sunderland,2016/17,True,True,False
+2016/17|Hull|Tottenham,2016/17,True,True,False
+2016/17|Leicester|Bournemouth,2016/17,True,True,False
+2016/17|Liverpool|Middlesbrough,2016/17,True,True,False
+2016/17|Man United|Crystal Palace,2016/17,True,True,False
+2016/17|Southampton|Stoke,2016/17,True,True,False
+2016/17|Swansea|West Brom,2016/17,True,True,False
+2016/17|Watford|Man City,2016/17,True,True,False
+2017/18|Arsenal|Leicester,2017/18,True,True,False
+2017/18|Brighton|Man City,2017/18,False,False,False
+2017/18|Chelsea|Burnley,2017/18,True,True,False
+2017/18|Crystal Palace|Huddersfield,2017/18,False,False,False
+2017/18|Everton|Stoke,2017/18,True,True,False
+2017/18|Southampton|Swansea,2017/18,True,True,False
+2017/18|Watford|Liverpool,2017/18,True,True,False
+2017/18|West Brom|Bournemouth,2017/18,True,True,False
+2017/18|Man United|West Ham,2017/18,True,True,False
+2017/18|Newcastle|Tottenham,2017/18,False,False,False
+2017/18|Bournemouth|Watford,2017/18,True,True,False
+2017/18|Burnley|West Brom,2017/18,True,True,False
+2017/18|Leicester|Brighton,2017/18,True,True,False
+2017/18|Liverpool|Crystal Palace,2017/18,True,True,False
+2017/18|Southampton|West Ham,2017/18,True,True,False
+2017/18|Stoke|Arsenal,2017/18,True,True,False
+2017/18|Swansea|Man United,2017/18,True,True,False
+2017/18|Huddersfield|Newcastle,2017/18,True,True,False
+2017/18|Tottenham|Chelsea,2017/18,True,True,False
+2017/18|Man City|Everton,2017/18,True,True,False
+2017/18|Bournemouth|Man City,2017/18,True,True,False
+2017/18|Crystal Palace|Swansea,2017/18,True,True,False
+2017/18|Huddersfield|Southampton,2017/18,True,True,False
+2017/18|Man United|Leicester,2017/18,True,True,False
+2017/18|Newcastle|West Ham,2017/18,True,True,False
+2017/18|Watford|Brighton,2017/18,True,True,False
+2017/18|Chelsea|Everton,2017/18,True,True,False
+2017/18|Liverpool|Arsenal,2017/18,True,True,False
+2017/18|Tottenham|Burnley,2017/18,True,True,False
+2017/18|West Brom|Stoke,2017/18,True,True,False
+2017/18|Arsenal|Bournemouth,2017/18,True,True,False
+2017/18|Brighton|West Brom,2017/18,True,True,False
+2017/18|Everton|Tottenham,2017/18,True,True,False
+2017/18|Leicester|Chelsea,2017/18,True,True,False
+2017/18|Man City|Liverpool,2017/18,True,True,False
+2017/18|Southampton|Watford,2017/18,True,True,False
+2017/18|Stoke|Man United,2017/18,True,True,False
+2017/18|Burnley|Crystal Palace,2017/18,True,True,False
+2017/18|Swansea|Newcastle,2017/18,True,True,False
+2017/18|West Ham|Huddersfield,2017/18,True,True,False
+2017/18|Bournemouth|Brighton,2017/18,True,True,False
+2017/18|Crystal Palace|Southampton,2017/18,True,True,False
+2017/18|Huddersfield|Leicester,2017/18,True,True,False
+2017/18|Liverpool|Burnley,2017/18,True,True,False
+2017/18|Newcastle|Stoke,2017/18,True,True,False
+2017/18|Tottenham|Swansea,2017/18,True,True,False
+2017/18|Watford|Man City,2017/18,True,True,False
+2017/18|West Brom|West Ham,2017/18,True,True,False
+2017/18|Chelsea|Arsenal,2017/18,True,True,False
+2017/18|Man United|Everton,2017/18,True,True,False
+2017/18|Burnley|Huddersfield,2017/18,True,True,False
+2017/18|Everton|Bournemouth,2017/18,True,True,False
+2017/18|Leicester|Liverpool,2017/18,True,True,False
+2017/18|Man City|Crystal Palace,2017/18,True,True,False
+2017/18|Southampton|Man United,2017/18,True,True,False
+2017/18|Stoke|Chelsea,2017/18,True,True,False
+2017/18|Swansea|Watford,2017/18,True,True,False
+2017/18|West Ham|Tottenham,2017/18,True,True,False
+2017/18|Brighton|Newcastle,2017/18,True,True,False
+2017/18|Arsenal|West Brom,2017/18,True,True,False
+2017/18|Bournemouth|Leicester,2017/18,True,True,False
+2017/18|Chelsea|Man City,2017/18,True,True,False
+2017/18|Huddersfield|Tottenham,2017/18,True,True,False
+2017/18|Man United|Crystal Palace,2017/18,True,True,False
+2017/18|Stoke|Southampton,2017/18,True,True,False
+2017/18|West Brom|Watford,2017/18,True,True,False
+2017/18|West Ham|Swansea,2017/18,True,True,False
+2017/18|Arsenal|Brighton,2017/18,True,True,False
+2017/18|Everton|Burnley,2017/18,True,True,False
+2017/18|Newcastle|Liverpool,2017/18,True,True,False
+2017/18|Burnley|West Ham,2017/18,True,True,False
+2017/18|Crystal Palace|Chelsea,2017/18,True,True,False
+2017/18|Liverpool|Man United,2017/18,True,True,False
+2017/18|Man City|Stoke,2017/18,True,True,False
+2017/18|Swansea|Huddersfield,2017/18,True,True,False
+2017/18|Tottenham|Bournemouth,2017/18,True,True,False
+2017/18|Watford|Arsenal,2017/18,True,True,False
+2017/18|Brighton|Everton,2017/18,True,True,False
+2017/18|Southampton|Newcastle,2017/18,True,True,False
+2017/18|Leicester|West Brom,2017/18,True,True,False
+2017/18|West Ham|Brighton,2017/18,True,True,False
+2017/18|Chelsea|Watford,2017/18,True,True,False
+2017/18|Huddersfield|Man United,2017/18,True,True,False
+2017/18|Man City|Burnley,2017/18,True,True,False
+2017/18|Newcastle|Crystal Palace,2017/18,True,True,False
+2017/18|Southampton|West Brom,2017/18,True,True,False
+2017/18|Stoke|Bournemouth,2017/18,True,True,False
+2017/18|Swansea|Leicester,2017/18,True,True,False
+2017/18|Everton|Arsenal,2017/18,True,True,False
+2017/18|Tottenham|Liverpool,2017/18,True,True,False
+2017/18|Arsenal|Swansea,2017/18,True,True,False
+2017/18|Bournemouth|Chelsea,2017/18,True,True,False
+2017/18|Crystal Palace|West Ham,2017/18,True,True,False
+2017/18|Liverpool|Huddersfield,2017/18,True,True,False
+2017/18|Man United|Tottenham,2017/18,True,True,False
+2017/18|Watford|Stoke,2017/18,True,True,False
+2017/18|West Brom|Man City,2017/18,True,True,False
+2017/18|Brighton|Southampton,2017/18,True,True,False
+2017/18|Leicester|Everton,2017/18,True,True,False
+2017/18|Burnley|Newcastle,2017/18,True,True,False
+2017/18|Huddersfield|West Brom,2017/18,True,True,False
+2017/18|Newcastle|Bournemouth,2017/18,True,True,False
+2017/18|Southampton|Burnley,2017/18,True,True,False
+2017/18|Stoke|Leicester,2017/18,True,True,False
+2017/18|Swansea|Brighton,2017/18,True,True,False
+2017/18|West Ham|Liverpool,2017/18,True,True,False
+2017/18|Chelsea|Man United,2017/18,True,True,False
+2017/18|Everton|Watford,2017/18,True,True,False
+2017/18|Man City|Arsenal,2017/18,True,True,False
+2017/18|Tottenham|Crystal Palace,2017/18,True,True,False
+2017/18|Arsenal|Tottenham,2017/18,True,True,False
+2017/18|Bournemouth|Huddersfield,2017/18,True,True,False
+2017/18|Burnley|Swansea,2017/18,True,True,False
+2017/18|Crystal Palace|Everton,2017/18,True,True,False
+2017/18|Leicester|Man City,2017/18,True,True,False
+2017/18|Liverpool|Southampton,2017/18,True,True,False
+2017/18|Man United|Newcastle,2017/18,True,True,False
+2017/18|West Brom|Chelsea,2017/18,True,True,False
+2017/18|Watford|West Ham,2017/18,True,True,False
+2017/18|Brighton|Stoke,2017/18,True,True,False
+2017/18|West Ham|Leicester,2017/18,True,True,False
+2017/18|Crystal Palace|Stoke,2017/18,True,True,False
+2017/18|Liverpool|Chelsea,2017/18,True,True,False
+2017/18|Man United|Brighton,2017/18,True,True,False
+2017/18|Newcastle|Watford,2017/18,True,True,False
+2017/18|Swansea|Bournemouth,2017/18,True,True,False
+2017/18|Tottenham|West Brom,2017/18,True,True,False
+2017/18|Burnley|Arsenal,2017/18,True,True,False
+2017/18|Huddersfield|Man City,2017/18,True,True,False
+2017/18|Southampton|Everton,2017/18,True,True,False
+2017/18|Brighton|Crystal Palace,2017/18,True,True,False
+2017/18|Leicester|Tottenham,2017/18,True,True,False
+2017/18|Watford|Man United,2017/18,True,True,False
+2017/18|West Brom|Newcastle,2017/18,True,True,False
+2017/18|Arsenal|Huddersfield,2017/18,True,True,False
+2017/18|Bournemouth|Burnley,2017/18,True,True,False
+2017/18|Chelsea|Swansea,2017/18,True,True,False
+2017/18|Everton|West Ham,2017/18,True,True,False
+2017/18|Man City|Southampton,2017/18,True,True,False
+2017/18|Stoke|Liverpool,2017/18,True,True,False
+2017/18|Arsenal|Man United,2017/18,True,True,False
+2017/18|Brighton|Liverpool,2017/18,True,True,False
+2017/18|Chelsea|Newcastle,2017/18,True,True,False
+2017/18|Everton|Huddersfield,2017/18,True,True,False
+2017/18|Leicester|Burnley,2017/18,True,True,False
+2017/18|Stoke|Swansea,2017/18,True,True,False
+2017/18|Watford|Tottenham,2017/18,True,True,False
+2017/18|West Brom|Crystal Palace,2017/18,True,True,False
+2017/18|Bournemouth|Southampton,2017/18,True,True,False
+2017/18|Man City|West Ham,2017/18,True,True,False
+2017/18|Burnley|Watford,2017/18,True,True,False
+2017/18|Crystal Palace|Bournemouth,2017/18,True,True,False
+2017/18|Huddersfield|Brighton,2017/18,True,True,False
+2017/18|Newcastle|Leicester,2017/18,True,True,False
+2017/18|Swansea|West Brom,2017/18,True,True,False
+2017/18|Tottenham|Stoke,2017/18,True,True,False
+2017/18|West Ham|Chelsea,2017/18,True,True,False
+2017/18|Liverpool|Everton,2017/18,True,True,False
+2017/18|Man United|Man City,2017/18,True,True,False
+2017/18|Southampton|Arsenal,2017/18,True,True,False
+2017/18|Burnley|Stoke,2017/18,True,True,False
+2017/18|Crystal Palace|Watford,2017/18,True,True,False
+2017/18|Huddersfield|Chelsea,2017/18,True,True,False
+2017/18|Liverpool|West Brom,2017/18,True,True,False
+2017/18|Man United|Bournemouth,2017/18,True,True,False
+2017/18|Newcastle|Everton,2017/18,True,True,False
+2017/18|Southampton|Leicester,2017/18,True,True,False
+2017/18|Swansea|Man City,2017/18,True,True,False
+2017/18|Tottenham|Brighton,2017/18,True,True,False
+2017/18|West Ham|Arsenal,2017/18,True,True,False
+2017/18|Arsenal|Newcastle,2017/18,True,True,False
+2017/18|Brighton|Burnley,2017/18,True,True,False
+2017/18|Chelsea|Southampton,2017/18,True,True,False
+2017/18|Leicester|Crystal Palace,2017/18,True,True,False
+2017/18|Man City|Tottenham,2017/18,True,True,False
+2017/18|Stoke|West Ham,2017/18,True,True,False
+2017/18|Watford|Huddersfield,2017/18,True,True,False
+2017/18|Bournemouth|Liverpool,2017/18,True,True,False
+2017/18|West Brom|Man United,2017/18,True,True,False
+2017/18|Everton|Swansea,2017/18,True,True,False
+2017/18|Arsenal|Liverpool,2017/18,True,True,False
+2017/18|Brighton|Watford,2017/18,True,True,False
+2017/18|Burnley|Tottenham,2017/18,True,True,False
+2017/18|Everton|Chelsea,2017/18,True,True,False
+2017/18|Leicester|Man United,2017/18,True,True,False
+2017/18|Man City|Bournemouth,2017/18,True,True,False
+2017/18|Southampton|Huddersfield,2017/18,True,True,False
+2017/18|Stoke|West Brom,2017/18,True,True,False
+2017/18|Swansea|Crystal Palace,2017/18,True,True,False
+2017/18|West Ham|Newcastle,2017/18,True,True,False
+2017/18|Bournemouth|West Ham,2017/18,True,True,False
+2017/18|Chelsea|Brighton,2017/18,True,True,False
+2017/18|Huddersfield|Stoke,2017/18,True,True,False
+2017/18|Liverpool|Swansea,2017/18,True,True,False
+2017/18|Man United|Burnley,2017/18,True,True,False
+2017/18|Tottenham|Southampton,2017/18,True,True,False
+2017/18|Watford|Leicester,2017/18,True,True,False
+2017/18|West Brom|Everton,2017/18,True,True,False
+2017/18|Newcastle|Man City,2017/18,True,True,False
+2017/18|Crystal Palace|Arsenal,2017/18,True,True,False
+2017/18|Bournemouth|Everton,2017/18,True,True,False
+2017/18|Chelsea|Stoke,2017/18,True,True,False
+2017/18|Huddersfield|Burnley,2017/18,True,True,False
+2017/18|Liverpool|Leicester,2017/18,True,True,False
+2017/18|Man United|Southampton,2017/18,True,True,False
+2017/18|Newcastle|Brighton,2017/18,True,True,False
+2017/18|Watford|Swansea,2017/18,True,True,False
+2017/18|Crystal Palace|Man City,2017/18,True,True,False
+2017/18|West Brom|Arsenal,2017/18,True,True,False
+2017/18|Brighton|Bournemouth,2017/18,True,True,False
+2017/18|Burnley|Liverpool,2017/18,True,True,False
+2017/18|Everton|Man United,2017/18,True,True,False
+2017/18|Leicester|Huddersfield,2017/18,True,True,False
+2017/18|Stoke|Newcastle,2017/18,True,True,False
+2017/18|Man City|Watford,2017/18,True,True,False
+2017/18|Southampton|Crystal Palace,2017/18,True,True,False
+2017/18|Swansea|Tottenham,2017/18,True,True,False
+2017/18|West Ham|West Brom,2017/18,True,True,False
+2017/18|Arsenal|Chelsea,2017/18,True,True,False
+2017/18|Tottenham|West Ham,2017/18,True,True,False
+2017/18|Chelsea|Leicester,2017/18,True,True,False
+2017/18|Crystal Palace|Burnley,2017/18,True,True,False
+2017/18|Huddersfield|West Ham,2017/18,True,True,False
+2017/18|Newcastle|Swansea,2017/18,True,True,False
+2017/18|Tottenham|Everton,2017/18,True,True,False
+2017/18|Watford|Southampton,2017/18,True,True,False
+2017/18|West Brom|Brighton,2017/18,True,True,False
+2017/18|Bournemouth|Arsenal,2017/18,True,True,False
+2017/18|Liverpool|Man City,2017/18,True,True,False
+2017/18|Man United|Stoke,2017/18,True,True,False
+2017/18|Arsenal|Crystal Palace,2017/18,True,True,False
+2017/18|Brighton|Chelsea,2017/18,True,True,False
+2017/18|Burnley|Man United,2017/18,True,True,False
+2017/18|Everton|West Brom,2017/18,True,True,False
+2017/18|Leicester|Watford,2017/18,True,True,False
+2017/18|Man City|Newcastle,2017/18,True,True,False
+2017/18|Stoke|Huddersfield,2017/18,True,True,False
+2017/18|West Ham|Bournemouth,2017/18,True,True,False
+2017/18|Southampton|Tottenham,2017/18,True,True,False
+2017/18|Swansea|Liverpool,2017/18,True,True,False
+2017/18|Huddersfield|Liverpool,2017/18,True,True,False
+2017/18|Swansea|Arsenal,2017/18,True,True,False
+2017/18|West Ham|Crystal Palace,2017/18,True,True,False
+2017/18|Chelsea|Bournemouth,2017/18,True,True,False
+2017/18|Everton|Leicester,2017/18,True,True,False
+2017/18|Man City|West Brom,2017/18,True,True,False
+2017/18|Newcastle|Burnley,2017/18,True,True,False
+2017/18|Southampton|Brighton,2017/18,True,True,False
+2017/18|Stoke|Watford,2017/18,True,True,False
+2017/18|Tottenham|Man United,2017/18,True,True,False
+2017/18|Arsenal|Everton,2017/18,True,True,False
+2017/18|Bournemouth|Stoke,2017/18,True,True,False
+2017/18|Brighton|West Ham,2017/18,True,True,False
+2017/18|Burnley|Man City,2017/18,True,True,False
+2017/18|Leicester|Swansea,2017/18,True,True,False
+2017/18|Man United|Huddersfield,2017/18,True,True,False
+2017/18|West Brom|Southampton,2017/18,True,True,False
+2017/18|Crystal Palace|Newcastle,2017/18,True,True,False
+2017/18|Liverpool|Tottenham,2017/18,True,True,False
+2017/18|Watford|Chelsea,2017/18,True,True,False
+2017/18|Everton|Crystal Palace,2017/18,True,True,False
+2017/18|Man City|Leicester,2017/18,True,True,False
+2017/18|Stoke|Brighton,2017/18,True,True,False
+2017/18|Swansea|Burnley,2017/18,True,True,False
+2017/18|Tottenham|Arsenal,2017/18,True,True,False
+2017/18|West Ham|Watford,2017/18,True,True,False
+2017/18|Huddersfield|Bournemouth,2017/18,True,True,False
+2017/18|Newcastle|Man United,2017/18,True,True,False
+2017/18|Southampton|Liverpool,2017/18,True,True,False
+2017/18|Chelsea|West Brom,2017/18,True,True,False
+2017/18|Bournemouth|Newcastle,2017/18,True,True,False
+2017/18|Brighton|Swansea,2017/18,True,True,False
+2017/18|Burnley|Southampton,2017/18,True,True,False
+2017/18|Leicester|Stoke,2017/18,True,True,False
+2017/18|Liverpool|West Ham,2017/18,True,True,False
+2017/18|Watford|Everton,2017/18,True,True,False
+2017/18|West Brom|Huddersfield,2017/18,True,True,False
+2017/18|Crystal Palace|Tottenham,2017/18,True,True,False
+2017/18|Man United|Chelsea,2017/18,True,True,False
+2017/18|Arsenal|Man City,2017/18,True,True,False
+2017/18|Burnley|Everton,2017/18,True,True,False
+2017/18|Leicester|Bournemouth,2017/18,True,True,False
+2017/18|Liverpool|Newcastle,2017/18,True,True,False
+2017/18|Southampton|Stoke,2017/18,True,True,False
+2017/18|Swansea|West Ham,2017/18,True,True,False
+2017/18|Tottenham|Huddersfield,2017/18,True,True,False
+2017/18|Watford|West Brom,2017/18,True,True,False
+2017/18|Brighton|Arsenal,2017/18,True,True,False
+2017/18|Man City|Chelsea,2017/18,True,True,False
+2017/18|Crystal Palace|Man United,2017/18,True,True,False
+2017/18|Chelsea|Crystal Palace,2017/18,True,True,False
+2017/18|Everton|Brighton,2017/18,True,True,False
+2017/18|Huddersfield|Swansea,2017/18,True,True,False
+2017/18|Man United|Liverpool,2017/18,True,True,False
+2017/18|Newcastle|Southampton,2017/18,True,True,False
+2017/18|West Brom|Leicester,2017/18,True,True,False
+2017/18|West Ham|Burnley,2017/18,True,True,False
+2017/18|Arsenal|Watford,2017/18,True,True,False
+2017/18|Bournemouth|Tottenham,2017/18,True,True,False
+2017/18|Stoke|Man City,2017/18,True,True,False
+2017/18|Bournemouth|West Brom,2017/18,True,True,False
+2017/18|Huddersfield|Crystal Palace,2017/18,True,True,False
+2017/18|Liverpool|Watford,2017/18,True,True,False
+2017/18|Stoke|Everton,2017/18,True,True,False
+2017/18|Brighton|Leicester,2017/18,True,True,False
+2017/18|Crystal Palace|Liverpool,2017/18,True,True,False
+2017/18|Everton|Man City,2017/18,True,True,False
+2017/18|Man United|Swansea,2017/18,True,True,False
+2017/18|Newcastle|Huddersfield,2017/18,True,True,False
+2017/18|Watford|Bournemouth,2017/18,True,True,False
+2017/18|West Brom|Burnley,2017/18,True,True,False
+2017/18|West Ham|Southampton,2017/18,True,True,False
+2017/18|Arsenal|Stoke,2017/18,True,True,False
+2017/18|Chelsea|Tottenham,2017/18,True,True,False
+2017/18|Bournemouth|Crystal Palace,2017/18,True,True,False
+2017/18|Brighton|Huddersfield,2017/18,True,True,False
+2017/18|Everton|Liverpool,2017/18,True,True,False
+2017/18|Leicester|Newcastle,2017/18,True,True,False
+2017/18|Man City|Man United,2017/18,True,True,False
+2017/18|Stoke|Tottenham,2017/18,True,True,False
+2017/18|Watford|Burnley,2017/18,True,True,False
+2017/18|West Brom|Swansea,2017/18,True,True,False
+2017/18|Arsenal|Southampton,2017/18,True,True,False
+2017/18|Chelsea|West Ham,2017/18,True,True,False
+2017/18|Burnley|Leicester,2017/18,True,True,False
+2017/18|Crystal Palace|Brighton,2017/18,True,True,False
+2017/18|Huddersfield|Watford,2017/18,True,True,False
+2017/18|Liverpool|Bournemouth,2017/18,True,True,False
+2017/18|Southampton|Chelsea,2017/18,True,True,False
+2017/18|Swansea|Everton,2017/18,True,True,False
+2017/18|Tottenham|Man City,2017/18,True,True,False
+2017/18|Man United|West Brom,2017/18,True,True,False
+2017/18|Newcastle|Arsenal,2017/18,True,True,False
+2017/18|West Ham|Stoke,2017/18,True,True,False
+2017/18|Brighton|Tottenham,2017/18,True,True,False
+2017/18|Bournemouth|Man United,2017/18,True,True,False
+2017/18|Burnley|Chelsea,2017/18,True,True,False
+2017/18|Leicester|Southampton,2017/18,True,True,False
+2017/18|Watford|Crystal Palace,2017/18,True,True,False
+2017/18|West Brom|Liverpool,2017/18,True,True,False
+2017/18|Arsenal|West Ham,2017/18,True,True,False
+2017/18|Man City|Swansea,2017/18,True,True,False
+2017/18|Stoke|Burnley,2017/18,True,True,False
+2017/18|Everton|Newcastle,2017/18,True,True,False
+2017/18|Burnley|Brighton,2017/18,True,True,False
+2017/18|Crystal Palace|Leicester,2017/18,True,True,False
+2017/18|Huddersfield|Everton,2017/18,True,True,False
+2017/18|Liverpool|Stoke,2017/18,True,True,False
+2017/18|Newcastle|West Brom,2017/18,True,True,False
+2017/18|Southampton|Bournemouth,2017/18,True,True,False
+2017/18|Swansea|Chelsea,2017/18,True,True,False
+2017/18|Man United|Arsenal,2017/18,True,True,False
+2017/18|West Ham|Man City,2017/18,True,True,False
+2017/18|Tottenham|Watford,2017/18,True,True,False
+2017/18|Brighton|Man United,2017/18,True,True,False
+2017/18|Bournemouth|Swansea,2017/18,True,True,False
+2017/18|Everton|Southampton,2017/18,True,True,False
+2017/18|Leicester|West Ham,2017/18,True,True,False
+2017/18|Stoke|Crystal Palace,2017/18,True,True,False
+2017/18|Watford|Newcastle,2017/18,True,True,False
+2017/18|West Brom|Tottenham,2017/18,True,True,False
+2017/18|Arsenal|Burnley,2017/18,True,True,False
+2017/18|Chelsea|Liverpool,2017/18,True,True,False
+2017/18|Man City|Huddersfield,2017/18,True,True,False
+2017/18|Swansea|Southampton,2017/18,True,True,False
+2017/18|Chelsea|Huddersfield,2017/18,True,True,False
+2017/18|Leicester|Arsenal,2017/18,True,True,False
+2017/18|Man City|Brighton,2017/18,True,True,False
+2017/18|Tottenham|Newcastle,2017/18,True,True,False
+2017/18|West Ham|Man United,2017/18,True,True,False
+2017/18|Burnley|Bournemouth,2017/18,True,True,False
+2017/18|Crystal Palace|West Brom,2017/18,True,True,False
+2017/18|Huddersfield|Arsenal,2017/18,True,True,False
+2017/18|Liverpool|Brighton,2017/18,True,True,False
+2017/18|Man United|Watford,2017/18,True,True,False
+2017/18|Newcastle|Chelsea,2017/18,True,True,False
+2017/18|Southampton|Man City,2017/18,True,True,False
+2017/18|Swansea|Stoke,2017/18,True,True,False
+2017/18|Tottenham|Leicester,2017/18,True,True,False
+2017/18|West Ham|Everton,2017/18,True,True,False
+2018/19|Man United|Leicester,2018/19,True,True,False
+2018/19|Bournemouth|Cardiff,2018/19,False,False,False
+2018/19|Fulham|Crystal Palace,2018/19,False,False,False
+2018/19|Huddersfield|Chelsea,2018/19,True,True,False
+2018/19|Newcastle|Tottenham,2018/19,True,True,False
+2018/19|Watford|Brighton,2018/19,True,True,False
+2018/19|Wolves|Everton,2018/19,False,False,False
+2018/19|Arsenal|Man City,2018/19,True,True,False
+2018/19|Liverpool|West Ham,2018/19,True,True,False
+2018/19|Southampton|Burnley,2018/19,True,True,False
+2018/19|Cardiff|Newcastle,2018/19,True,True,False
+2018/19|Chelsea|Arsenal,2018/19,True,True,False
+2018/19|Everton|Southampton,2018/19,True,True,False
+2018/19|Leicester|Wolves,2018/19,True,True,False
+2018/19|Tottenham|Fulham,2018/19,True,True,False
+2018/19|West Ham|Bournemouth,2018/19,True,True,False
+2018/19|Brighton|Man United,2018/19,True,True,False
+2018/19|Burnley|Watford,2018/19,True,True,False
+2018/19|Man City|Huddersfield,2018/19,True,True,False
+2018/19|Crystal Palace|Liverpool,2018/19,True,True,False
+2018/19|Arsenal|West Ham,2018/19,True,True,False
+2018/19|Bournemouth|Everton,2018/19,True,True,False
+2018/19|Huddersfield|Cardiff,2018/19,True,True,False
+2018/19|Liverpool|Brighton,2018/19,True,True,False
+2018/19|Southampton|Leicester,2018/19,True,True,False
+2018/19|Wolves|Man City,2018/19,True,True,False
+2018/19|Fulham|Burnley,2018/19,True,True,False
+2018/19|Newcastle|Chelsea,2018/19,True,True,False
+2018/19|Watford|Crystal Palace,2018/19,True,True,False
+2018/19|Man United|Tottenham,2018/19,True,True,False
+2018/19|Brighton|Fulham,2018/19,True,True,False
+2018/19|Chelsea|Bournemouth,2018/19,True,True,False
+2018/19|Crystal Palace|Southampton,2018/19,True,True,False
+2018/19|Everton|Huddersfield,2018/19,True,True,False
+2018/19|Leicester|Liverpool,2018/19,True,True,False
+2018/19|Man City|Newcastle,2018/19,True,True,False
+2018/19|West Ham|Wolves,2018/19,True,True,False
+2018/19|Burnley|Man United,2018/19,True,True,False
+2018/19|Cardiff|Arsenal,2018/19,True,True,False
+2018/19|Watford|Tottenham,2018/19,True,True,False
+2018/19|Bournemouth|Leicester,2018/19,True,True,False
+2018/19|Chelsea|Cardiff,2018/19,True,True,False
+2018/19|Huddersfield|Crystal Palace,2018/19,True,True,False
+2018/19|Man City|Fulham,2018/19,True,True,False
+2018/19|Newcastle|Arsenal,2018/19,True,True,False
+2018/19|Tottenham|Liverpool,2018/19,True,True,False
+2018/19|Watford|Man United,2018/19,True,True,False
+2018/19|Everton|West Ham,2018/19,True,True,False
+2018/19|Wolves|Burnley,2018/19,True,True,False
+2018/19|Southampton|Brighton,2018/19,True,True,False
+2018/19|Brighton|Tottenham,2018/19,True,True,False
+2018/19|Burnley|Bournemouth,2018/19,True,True,False
+2018/19|Cardiff|Man City,2018/19,True,True,False
+2018/19|Crystal Palace|Newcastle,2018/19,True,True,False
+2018/19|Fulham|Watford,2018/19,True,True,False
+2018/19|Leicester|Huddersfield,2018/19,True,True,False
+2018/19|Liverpool|Southampton,2018/19,True,True,False
+2018/19|Man United|Wolves,2018/19,True,True,False
+2018/19|Arsenal|Everton,2018/19,True,True,False
+2018/19|West Ham|Chelsea,2018/19,True,True,False
+2018/19|Arsenal|Watford,2018/19,True,True,False
+2018/19|Chelsea|Liverpool,2018/19,True,True,False
+2018/19|Everton|Fulham,2018/19,True,True,False
+2018/19|Huddersfield|Tottenham,2018/19,True,True,False
+2018/19|Man City|Brighton,2018/19,True,True,False
+2018/19|Newcastle|Leicester,2018/19,True,True,False
+2018/19|West Ham|Man United,2018/19,True,True,False
+2018/19|Wolves|Southampton,2018/19,True,True,False
+2018/19|Cardiff|Burnley,2018/19,True,True,False
+2018/19|Bournemouth|Crystal Palace,2018/19,True,True,False
+2018/19|Brighton|West Ham,2018/19,True,True,False
+2018/19|Burnley|Huddersfield,2018/19,True,True,False
+2018/19|Crystal Palace|Wolves,2018/19,True,True,False
+2018/19|Leicester|Everton,2018/19,True,True,False
+2018/19|Man United|Newcastle,2018/19,True,True,False
+2018/19|Tottenham|Cardiff,2018/19,True,True,False
+2018/19|Watford|Bournemouth,2018/19,True,True,False
+2018/19|Fulham|Arsenal,2018/19,True,True,False
+2018/19|Liverpool|Man City,2018/19,True,True,False
+2018/19|Southampton|Chelsea,2018/19,True,True,False
+2018/19|Bournemouth|Southampton,2018/19,True,True,False
+2018/19|Cardiff|Fulham,2018/19,True,True,False
+2018/19|Chelsea|Man United,2018/19,True,True,False
+2018/19|Huddersfield|Liverpool,2018/19,True,True,False
+2018/19|Man City|Burnley,2018/19,True,True,False
+2018/19|Newcastle|Brighton,2018/19,True,True,False
+2018/19|West Ham|Tottenham,2018/19,True,True,False
+2018/19|Wolves|Watford,2018/19,True,True,False
+2018/19|Everton|Crystal Palace,2018/19,True,True,False
+2018/19|Arsenal|Leicester,2018/19,True,True,False
+2018/19|Brighton|Wolves,2018/19,True,True,False
+2018/19|Fulham|Bournemouth,2018/19,True,True,False
+2018/19|Leicester|West Ham,2018/19,True,True,False
+2018/19|Liverpool|Cardiff,2018/19,True,True,False
+2018/19|Southampton|Newcastle,2018/19,True,True,False
+2018/19|Watford|Huddersfield,2018/19,True,True,False
+2018/19|Burnley|Chelsea,2018/19,True,True,False
+2018/19|Crystal Palace|Arsenal,2018/19,True,True,False
+2018/19|Man United|Everton,2018/19,True,True,False
+2018/19|Tottenham|Man City,2018/19,True,True,False
+2018/19|Arsenal|Liverpool,2018/19,True,True,False
+2018/19|Bournemouth|Man United,2018/19,True,True,False
+2018/19|Cardiff|Leicester,2018/19,True,True,False
+2018/19|Everton|Brighton,2018/19,True,True,False
+2018/19|Newcastle|Watford,2018/19,True,True,False
+2018/19|West Ham|Burnley,2018/19,True,True,False
+2018/19|Wolves|Tottenham,2018/19,True,True,False
+2018/19|Chelsea|Crystal Palace,2018/19,True,True,False
+2018/19|Man City|Southampton,2018/19,True,True,False
+2018/19|Huddersfield|Fulham,2018/19,True,True,False
+2018/19|Cardiff|Brighton,2018/19,True,True,False
+2018/19|Crystal Palace|Tottenham,2018/19,True,True,False
+2018/19|Huddersfield|West Ham,2018/19,True,True,False
+2018/19|Leicester|Burnley,2018/19,True,True,False
+2018/19|Newcastle|Bournemouth,2018/19,True,True,False
+2018/19|Southampton|Watford,2018/19,True,True,False
+2018/19|Arsenal|Wolves,2018/19,True,True,False
+2018/19|Chelsea|Everton,2018/19,True,True,False
+2018/19|Liverpool|Fulham,2018/19,True,True,False
+2018/19|Man City|Man United,2018/19,True,True,False
+2018/19|Brighton|Leicester,2018/19,True,True,False
+2018/19|Everton|Cardiff,2018/19,True,True,False
+2018/19|Fulham|Southampton,2018/19,True,True,False
+2018/19|Man United|Crystal Palace,2018/19,True,True,False
+2018/19|Tottenham|Chelsea,2018/19,True,True,False
+2018/19|Watford|Liverpool,2018/19,True,True,False
+2018/19|West Ham|Man City,2018/19,True,True,False
+2018/19|Bournemouth|Arsenal,2018/19,True,True,False
+2018/19|Wolves|Huddersfield,2018/19,True,True,False
+2018/19|Burnley|Newcastle,2018/19,True,True,False
+2018/19|Cardiff|Wolves,2018/19,True,True,False
+2018/19|Crystal Palace|Burnley,2018/19,True,True,False
+2018/19|Huddersfield|Brighton,2018/19,True,True,False
+2018/19|Leicester|Watford,2018/19,True,True,False
+2018/19|Man City|Bournemouth,2018/19,True,True,False
+2018/19|Newcastle|West Ham,2018/19,True,True,False
+2018/19|Southampton|Man United,2018/19,True,True,False
+2018/19|Arsenal|Tottenham,2018/19,True,True,False
+2018/19|Chelsea|Fulham,2018/19,True,True,False
+2018/19|Liverpool|Everton,2018/19,True,True,False
+2018/19|Bournemouth|Huddersfield,2018/19,True,True,False
+2018/19|Brighton|Crystal Palace,2018/19,True,True,False
+2018/19|Watford|Man City,2018/19,True,True,False
+2018/19|West Ham|Cardiff,2018/19,True,True,False
+2018/19|Burnley|Liverpool,2018/19,True,True,False
+2018/19|Everton|Newcastle,2018/19,True,True,False
+2018/19|Fulham|Leicester,2018/19,True,True,False
+2018/19|Man United|Arsenal,2018/19,True,True,False
+2018/19|Tottenham|Southampton,2018/19,True,True,False
+2018/19|Wolves|Chelsea,2018/19,True,True,False
+2018/19|Arsenal|Huddersfield,2018/19,True,True,False
+2018/19|Bournemouth|Liverpool,2018/19,True,True,False
+2018/19|Burnley|Brighton,2018/19,True,True,False
+2018/19|Cardiff|Southampton,2018/19,True,True,False
+2018/19|Chelsea|Man City,2018/19,True,True,False
+2018/19|Leicester|Tottenham,2018/19,True,True,False
+2018/19|Man United|Fulham,2018/19,True,True,False
+2018/19|West Ham|Crystal Palace,2018/19,True,True,False
+2018/19|Newcastle|Wolves,2018/19,True,True,False
+2018/19|Everton|Watford,2018/19,True,True,False
+2018/19|Crystal Palace|Leicester,2018/19,True,True,False
+2018/19|Fulham|West Ham,2018/19,True,True,False
+2018/19|Huddersfield|Newcastle,2018/19,True,True,False
+2018/19|Man City|Everton,2018/19,True,True,False
+2018/19|Tottenham|Burnley,2018/19,True,True,False
+2018/19|Watford|Cardiff,2018/19,True,True,False
+2018/19|Wolves|Bournemouth,2018/19,True,True,False
+2018/19|Brighton|Chelsea,2018/19,True,True,False
+2018/19|Liverpool|Man United,2018/19,True,True,False
+2018/19|Southampton|Arsenal,2018/19,True,True,False
+2018/19|Wolves|Liverpool,2018/19,True,True,False
+2018/19|Arsenal|Burnley,2018/19,True,True,False
+2018/19|Bournemouth|Brighton,2018/19,True,True,False
+2018/19|Cardiff|Man United,2018/19,True,True,False
+2018/19|Chelsea|Leicester,2018/19,True,True,False
+2018/19|Huddersfield|Southampton,2018/19,True,True,False
+2018/19|Man City|Crystal Palace,2018/19,True,True,False
+2018/19|Newcastle|Fulham,2018/19,True,True,False
+2018/19|West Ham|Watford,2018/19,True,True,False
+2018/19|Everton|Tottenham,2018/19,True,True,False
+2018/19|Brighton|Arsenal,2018/19,True,True,False
+2018/19|Burnley|Everton,2018/19,True,True,False
+2018/19|Crystal Palace|Cardiff,2018/19,True,True,False
+2018/19|Fulham|Wolves,2018/19,True,True,False
+2018/19|Leicester|Man City,2018/19,True,True,False
+2018/19|Liverpool|Newcastle,2018/19,True,True,False
+2018/19|Man United|Huddersfield,2018/19,True,True,False
+2018/19|Tottenham|Bournemouth,2018/19,True,True,False
+2018/19|Watford|Chelsea,2018/19,True,True,False
+2018/19|Southampton|West Ham,2018/19,True,True,False
+2018/19|Brighton|Everton,2018/19,True,True,False
+2018/19|Fulham|Huddersfield,2018/19,True,True,False
+2018/19|Leicester|Cardiff,2018/19,True,True,False
+2018/19|Liverpool|Arsenal,2018/19,True,True,False
+2018/19|Tottenham|Wolves,2018/19,True,True,False
+2018/19|Watford|Newcastle,2018/19,True,True,False
+2018/19|Burnley|West Ham,2018/19,True,True,False
+2018/19|Crystal Palace|Chelsea,2018/19,True,True,False
+2018/19|Man United|Bournemouth,2018/19,True,True,False
+2018/19|Southampton|Man City,2018/19,True,True,False
+2018/19|Arsenal|Fulham,2018/19,True,True,False
+2018/19|Cardiff|Tottenham,2018/19,True,True,False
+2018/19|Everton|Leicester,2018/19,True,True,False
+2018/19|Bournemouth|Watford,2018/19,True,True,False
+2018/19|Chelsea|Southampton,2018/19,True,True,False
+2018/19|Huddersfield|Burnley,2018/19,True,True,False
+2018/19|Newcastle|Man United,2018/19,True,True,False
+2018/19|West Ham|Brighton,2018/19,True,True,False
+2018/19|Wolves|Crystal Palace,2018/19,True,True,False
+2018/19|Man City|Liverpool,2018/19,True,True,False
+2018/19|Brighton|Liverpool,2018/19,True,True,False
+2018/19|Burnley|Fulham,2018/19,True,True,False
+2018/19|Cardiff|Huddersfield,2018/19,True,True,False
+2018/19|Chelsea|Newcastle,2018/19,True,True,False
+2018/19|Crystal Palace|Watford,2018/19,True,True,False
+2018/19|Leicester|Southampton,2018/19,True,True,False
+2018/19|West Ham|Arsenal,2018/19,True,True,False
+2018/19|Everton|Bournemouth,2018/19,True,True,False
+2018/19|Tottenham|Man United,2018/19,True,True,False
+2018/19|Man City|Wolves,2018/19,True,True,False
+2018/19|Arsenal|Chelsea,2018/19,True,True,False
+2018/19|Bournemouth|West Ham,2018/19,True,True,False
+2018/19|Liverpool|Crystal Palace,2018/19,True,True,False
+2018/19|Man United|Brighton,2018/19,True,True,False
+2018/19|Newcastle|Cardiff,2018/19,True,True,False
+2018/19|Southampton|Everton,2018/19,True,True,False
+2018/19|Watford|Burnley,2018/19,True,True,False
+2018/19|Wolves|Leicester,2018/19,True,True,False
+2018/19|Fulham|Tottenham,2018/19,True,True,False
+2018/19|Huddersfield|Man City,2018/19,True,True,False
+2018/19|Arsenal|Cardiff,2018/19,True,True,False
+2018/19|Fulham|Brighton,2018/19,True,True,False
+2018/19|Huddersfield|Everton,2018/19,True,True,False
+2018/19|Man United|Burnley,2018/19,True,True,False
+2018/19|Newcastle|Man City,2018/19,True,True,False
+2018/19|Wolves|West Ham,2018/19,True,True,False
+2018/19|Bournemouth|Chelsea,2018/19,True,True,False
+2018/19|Liverpool|Leicester,2018/19,True,True,False
+2018/19|Southampton|Crystal Palace,2018/19,True,True,False
+2018/19|Tottenham|Watford,2018/19,True,True,False
+2018/19|Brighton|Watford,2018/19,True,True,False
+2018/19|Burnley|Southampton,2018/19,True,True,False
+2018/19|Cardiff|Bournemouth,2018/19,True,True,False
+2018/19|Chelsea|Huddersfield,2018/19,True,True,False
+2018/19|Crystal Palace|Fulham,2018/19,True,True,False
+2018/19|Everton|Wolves,2018/19,True,True,False
+2018/19|Tottenham|Newcastle,2018/19,True,True,False
+2018/19|Leicester|Man United,2018/19,True,True,False
+2018/19|Man City|Arsenal,2018/19,True,True,False
+2018/19|West Ham|Liverpool,2018/19,True,True,False
+2018/19|Everton|Man City,2018/19,True,True,False
+2018/19|Brighton|Burnley,2018/19,True,True,False
+2018/19|Crystal Palace|West Ham,2018/19,True,True,False
+2018/19|Fulham|Man United,2018/19,True,True,False
+2018/19|Huddersfield|Arsenal,2018/19,True,True,False
+2018/19|Liverpool|Bournemouth,2018/19,True,True,False
+2018/19|Southampton|Cardiff,2018/19,True,True,False
+2018/19|Watford|Everton,2018/19,True,True,False
+2018/19|Man City|Chelsea,2018/19,True,True,False
+2018/19|Tottenham|Leicester,2018/19,True,True,False
+2018/19|Wolves|Newcastle,2018/19,True,True,False
+2018/19|Cardiff|Watford,2018/19,True,True,False
+2018/19|West Ham|Fulham,2018/19,True,True,False
+2018/19|Bournemouth|Wolves,2018/19,True,True,False
+2018/19|Burnley|Tottenham,2018/19,True,True,False
+2018/19|Leicester|Crystal Palace,2018/19,True,True,False
+2018/19|Newcastle|Huddersfield,2018/19,True,True,False
+2018/19|Arsenal|Southampton,2018/19,True,True,False
+2018/19|Man United|Liverpool,2018/19,True,True,False
+2018/19|Cardiff|Everton,2018/19,True,True,False
+2018/19|Huddersfield|Wolves,2018/19,True,True,False
+2018/19|Leicester|Brighton,2018/19,True,True,False
+2018/19|Newcastle|Burnley,2018/19,True,True,False
+2018/19|Arsenal|Bournemouth,2018/19,True,True,False
+2018/19|Chelsea|Tottenham,2018/19,True,True,False
+2018/19|Crystal Palace|Man United,2018/19,True,True,False
+2018/19|Liverpool|Watford,2018/19,True,True,False
+2018/19|Man City|West Ham,2018/19,True,True,False
+2018/19|Southampton|Fulham,2018/19,True,True,False
+2018/19|Bournemouth|Man City,2018/19,True,True,False
+2018/19|Brighton|Huddersfield,2018/19,True,True,False
+2018/19|Burnley|Crystal Palace,2018/19,True,True,False
+2018/19|Man United|Southampton,2018/19,True,True,False
+2018/19|Tottenham|Arsenal,2018/19,True,True,False
+2018/19|West Ham|Newcastle,2018/19,True,True,False
+2018/19|Wolves|Cardiff,2018/19,True,True,False
+2018/19|Everton|Liverpool,2018/19,True,True,False
+2018/19|Fulham|Chelsea,2018/19,True,True,False
+2018/19|Watford|Leicester,2018/19,True,True,False
+2018/19|Cardiff|West Ham,2018/19,True,True,False
+2018/19|Crystal Palace|Brighton,2018/19,True,True,False
+2018/19|Huddersfield|Bournemouth,2018/19,True,True,False
+2018/19|Leicester|Fulham,2018/19,True,True,False
+2018/19|Man City|Watford,2018/19,True,True,False
+2018/19|Newcastle|Everton,2018/19,True,True,False
+2018/19|Southampton|Tottenham,2018/19,True,True,False
+2018/19|Arsenal|Man United,2018/19,True,True,False
+2018/19|Chelsea|Wolves,2018/19,True,True,False
+2018/19|Liverpool|Burnley,2018/19,True,True,False
+2018/19|Bournemouth|Newcastle,2018/19,True,True,False
+2018/19|Burnley|Leicester,2018/19,True,True,False
+2018/19|West Ham|Huddersfield,2018/19,True,True,False
+2018/19|Everton|Chelsea,2018/19,True,True,False
+2018/19|Fulham|Liverpool,2018/19,True,True,False
+2018/19|Brighton|Southampton,2018/19,True,True,False
+2018/19|Burnley|Wolves,2018/19,True,True,False
+2018/19|Crystal Palace|Huddersfield,2018/19,True,True,False
+2018/19|Fulham|Man City,2018/19,True,True,False
+2018/19|Leicester|Bournemouth,2018/19,True,True,False
+2018/19|Man United|Watford,2018/19,True,True,False
+2018/19|West Ham|Everton,2018/19,True,True,False
+2018/19|Cardiff|Chelsea,2018/19,True,True,False
+2018/19|Liverpool|Tottenham,2018/19,True,True,False
+2018/19|Arsenal|Newcastle,2018/19,True,True,False
+2018/19|Watford|Fulham,2018/19,True,True,False
+2018/19|Wolves|Man United,2018/19,True,True,False
+2018/19|Chelsea|Brighton,2018/19,True,True,False
+2018/19|Man City|Cardiff,2018/19,True,True,False
+2018/19|Tottenham|Crystal Palace,2018/19,True,True,False
+2018/19|Southampton|Liverpool,2018/19,True,True,False
+2018/19|Bournemouth|Burnley,2018/19,True,True,False
+2018/19|Huddersfield|Leicester,2018/19,True,True,False
+2018/19|Newcastle|Crystal Palace,2018/19,True,True,False
+2018/19|Everton|Arsenal,2018/19,True,True,False
+2018/19|Chelsea|West Ham,2018/19,True,True,False
+2018/19|Leicester|Newcastle,2018/19,True,True,False
+2018/19|Brighton|Bournemouth,2018/19,True,True,False
+2018/19|Burnley|Cardiff,2018/19,True,True,False
+2018/19|Fulham|Everton,2018/19,True,True,False
+2018/19|Man United|West Ham,2018/19,True,True,False
+2018/19|Southampton|Wolves,2018/19,True,True,False
+2018/19|Tottenham|Huddersfield,2018/19,True,True,False
+2018/19|Crystal Palace|Man City,2018/19,True,True,False
+2018/19|Liverpool|Chelsea,2018/19,True,True,False
+2018/19|Watford|Arsenal,2018/19,True,True,False
+2018/19|Brighton|Cardiff,2018/19,True,True,False
+2018/19|Bournemouth|Fulham,2018/19,True,True,False
+2018/19|Huddersfield|Watford,2018/19,True,True,False
+2018/19|Man City|Tottenham,2018/19,True,True,False
+2018/19|Newcastle|Southampton,2018/19,True,True,False
+2018/19|West Ham|Leicester,2018/19,True,True,False
+2018/19|Wolves|Brighton,2018/19,True,True,False
+2018/19|Arsenal|Crystal Palace,2018/19,True,True,False
+2018/19|Cardiff|Liverpool,2018/19,True,True,False
+2018/19|Everton|Man United,2018/19,True,True,False
+2018/19|Chelsea|Burnley,2018/19,True,True,False
+2018/19|Tottenham|Brighton,2018/19,True,True,False
+2018/19|Watford|Southampton,2018/19,True,True,False
+2018/19|Man United|Man City,2018/19,True,True,False
+2018/19|Wolves|Arsenal,2018/19,True,True,False
+2018/19|Liverpool|Huddersfield,2018/19,True,True,False
+2018/19|Brighton|Newcastle,2018/19,True,True,False
+2018/19|Crystal Palace|Everton,2018/19,True,True,False
+2018/19|Fulham|Cardiff,2018/19,True,True,False
+2018/19|Southampton|Bournemouth,2018/19,True,True,False
+2018/19|Tottenham|West Ham,2018/19,True,True,False
+2018/19|Watford|Wolves,2018/19,True,True,False
+2018/19|Burnley|Man City,2018/19,True,True,False
+2018/19|Leicester|Arsenal,2018/19,True,True,False
+2018/19|Man United|Chelsea,2018/19,True,True,False
+2018/19|Everton|Burnley,2018/19,True,True,False
+2018/19|Bournemouth|Tottenham,2018/19,True,True,False
+2018/19|Cardiff|Crystal Palace,2018/19,True,True,False
+2018/19|Newcastle|Liverpool,2018/19,True,True,False
+2018/19|West Ham|Southampton,2018/19,True,True,False
+2018/19|Wolves|Fulham,2018/19,True,True,False
+2018/19|Arsenal|Brighton,2018/19,True,True,False
+2018/19|Chelsea|Watford,2018/19,True,True,False
+2018/19|Huddersfield|Man United,2018/19,True,True,False
+2018/19|Man City|Leicester,2018/19,True,True,False
+2018/19|Brighton|Man City,2018/19,True,True,False
+2018/19|Burnley|Arsenal,2018/19,True,True,False
+2018/19|Crystal Palace|Bournemouth,2018/19,True,True,False
+2018/19|Fulham|Newcastle,2018/19,True,True,False
+2018/19|Leicester|Chelsea,2018/19,True,True,False
+2018/19|Liverpool|Wolves,2018/19,True,True,False
+2018/19|Man United|Cardiff,2018/19,True,True,False
+2018/19|Southampton|Huddersfield,2018/19,True,True,False
+2018/19|Tottenham|Everton,2018/19,True,True,False
+2018/19|Watford|West Ham,2018/19,True,True,False
+2019/20|Liverpool|Norwich,2019/20,False,False,False
+2019/20|Bournemouth|Sheffield United,2019/20,False,False,False
+2019/20|Burnley|Southampton,2019/20,True,True,False
+2019/20|Crystal Palace|Everton,2019/20,True,True,False
+2019/20|Tottenham|Aston Villa,2019/20,False,False,False
+2019/20|Watford|Brighton,2019/20,True,True,False
+2019/20|West Ham|Man City,2019/20,True,True,False
+2019/20|Leicester|Wolves,2019/20,True,True,False
+2019/20|Man United|Chelsea,2019/20,True,True,False
+2019/20|Newcastle|Arsenal,2019/20,True,True,False
+2019/20|Arsenal|Burnley,2019/20,True,True,False
+2019/20|Aston Villa|Bournemouth,2019/20,True,True,False
+2019/20|Brighton|West Ham,2019/20,True,True,False
+2019/20|Everton|Watford,2019/20,True,True,False
+2019/20|Man City|Tottenham,2019/20,True,True,False
+2019/20|Norwich|Newcastle,2019/20,True,True,False
+2019/20|Southampton|Liverpool,2019/20,True,True,False
+2019/20|Chelsea|Leicester,2019/20,True,True,False
+2019/20|Sheffield United|Crystal Palace,2019/20,True,True,False
+2019/20|Wolves|Man United,2019/20,True,True,False
+2019/20|Aston Villa|Everton,2019/20,True,True,False
+2019/20|Brighton|Southampton,2019/20,True,True,False
+2019/20|Liverpool|Arsenal,2019/20,True,True,False
+2019/20|Man United|Crystal Palace,2019/20,True,True,False
+2019/20|Norwich|Chelsea,2019/20,True,True,False
+2019/20|Sheffield United|Leicester,2019/20,True,True,False
+2019/20|Watford|West Ham,2019/20,True,True,False
+2019/20|Bournemouth|Man City,2019/20,True,True,False
+2019/20|Tottenham|Newcastle,2019/20,True,True,False
+2019/20|Wolves|Burnley,2019/20,True,True,False
+2019/20|Burnley|Liverpool,2019/20,True,True,False
+2019/20|Chelsea|Sheffield United,2019/20,True,True,False
+2019/20|Crystal Palace|Aston Villa,2019/20,True,True,False
+2019/20|Leicester|Bournemouth,2019/20,True,True,False
+2019/20|Man City|Brighton,2019/20,True,True,False
+2019/20|Newcastle|Watford,2019/20,True,True,False
+2019/20|Southampton|Man United,2019/20,True,True,False
+2019/20|West Ham|Norwich,2019/20,True,True,False
+2019/20|Arsenal|Tottenham,2019/20,True,True,False
+2019/20|Everton|Wolves,2019/20,True,True,False
+2019/20|Brighton|Burnley,2019/20,True,True,False
+2019/20|Liverpool|Newcastle,2019/20,True,True,False
+2019/20|Man United|Leicester,2019/20,True,True,False
+2019/20|Norwich|Man City,2019/20,True,True,False
+2019/20|Sheffield United|Southampton,2019/20,True,True,False
+2019/20|Tottenham|Crystal Palace,2019/20,True,True,False
+2019/20|Wolves|Chelsea,2019/20,True,True,False
+2019/20|Bournemouth|Everton,2019/20,True,True,False
+2019/20|Watford|Arsenal,2019/20,True,True,False
+2019/20|Aston Villa|West Ham,2019/20,True,True,False
+2019/20|Southampton|Bournemouth,2019/20,True,True,False
+2019/20|Burnley|Norwich,2019/20,True,True,False
+2019/20|Everton|Sheffield United,2019/20,True,True,False
+2019/20|Leicester|Tottenham,2019/20,True,True,False
+2019/20|Man City|Watford,2019/20,True,True,False
+2019/20|Newcastle|Brighton,2019/20,True,True,False
+2019/20|Arsenal|Aston Villa,2019/20,True,True,False
+2019/20|Chelsea|Liverpool,2019/20,True,True,False
+2019/20|Crystal Palace|Wolves,2019/20,True,True,False
+2019/20|West Ham|Man United,2019/20,True,True,False
+2019/20|Aston Villa|Burnley,2019/20,True,True,False
+2019/20|Bournemouth|West Ham,2019/20,True,True,False
+2019/20|Chelsea|Brighton,2019/20,True,True,False
+2019/20|Crystal Palace|Norwich,2019/20,True,True,False
+2019/20|Everton|Man City,2019/20,True,True,False
+2019/20|Sheffield United|Liverpool,2019/20,True,True,False
+2019/20|Tottenham|Southampton,2019/20,True,True,False
+2019/20|Wolves|Watford,2019/20,True,True,False
+2019/20|Leicester|Newcastle,2019/20,True,True,False
+2019/20|Man United|Arsenal,2019/20,True,True,False
+2019/20|Brighton|Tottenham,2019/20,True,True,False
+2019/20|Burnley|Everton,2019/20,True,True,False
+2019/20|Liverpool|Leicester,2019/20,True,True,False
+2019/20|Norwich|Aston Villa,2019/20,True,True,False
+2019/20|Watford|Sheffield United,2019/20,True,True,False
+2019/20|West Ham|Crystal Palace,2019/20,True,True,False
+2019/20|Arsenal|Bournemouth,2019/20,True,True,False
+2019/20|Man City|Wolves,2019/20,True,True,False
+2019/20|Newcastle|Man United,2019/20,True,True,False
+2019/20|Southampton|Chelsea,2019/20,True,True,False
+2019/20|Aston Villa|Brighton,2019/20,True,True,False
+2019/20|Bournemouth|Norwich,2019/20,True,True,False
+2019/20|Chelsea|Newcastle,2019/20,True,True,False
+2019/20|Crystal Palace|Man City,2019/20,True,True,False
+2019/20|Everton|West Ham,2019/20,True,True,False
+2019/20|Leicester|Burnley,2019/20,True,True,False
+2019/20|Tottenham|Watford,2019/20,True,True,False
+2019/20|Wolves|Southampton,2019/20,True,True,False
+2019/20|Man United|Liverpool,2019/20,True,True,False
+2019/20|Sheffield United|Arsenal,2019/20,True,True,False
+2019/20|Southampton|Leicester,2019/20,True,True,False
+2019/20|Brighton|Everton,2019/20,True,True,False
+2019/20|Burnley|Chelsea,2019/20,True,True,False
+2019/20|Man City|Aston Villa,2019/20,True,True,False
+2019/20|Watford|Bournemouth,2019/20,True,True,False
+2019/20|West Ham|Sheffield United,2019/20,True,True,False
+2019/20|Arsenal|Crystal Palace,2019/20,True,True,False
+2019/20|Liverpool|Tottenham,2019/20,True,True,False
+2019/20|Newcastle|Wolves,2019/20,True,True,False
+2019/20|Norwich|Man United,2019/20,True,True,False
+2019/20|Arsenal|Wolves,2019/20,True,True,False
+2019/20|Aston Villa|Liverpool,2019/20,True,True,False
+2019/20|Bournemouth|Man United,2019/20,True,True,False
+2019/20|Brighton|Norwich,2019/20,True,True,False
+2019/20|Man City|Southampton,2019/20,True,True,False
+2019/20|Sheffield United|Burnley,2019/20,True,True,False
+2019/20|Watford|Chelsea,2019/20,True,True,False
+2019/20|West Ham|Newcastle,2019/20,True,True,False
+2019/20|Crystal Palace|Leicester,2019/20,True,True,False
+2019/20|Everton|Tottenham,2019/20,True,True,False
+2019/20|Norwich|Watford,2019/20,True,True,False
+2019/20|Burnley|West Ham,2019/20,True,True,False
+2019/20|Chelsea|Crystal Palace,2019/20,True,True,False
+2019/20|Leicester|Arsenal,2019/20,True,True,False
+2019/20|Newcastle|Bournemouth,2019/20,True,True,False
+2019/20|Southampton|Everton,2019/20,True,True,False
+2019/20|Tottenham|Sheffield United,2019/20,True,True,False
+2019/20|Liverpool|Man City,2019/20,True,True,False
+2019/20|Man United|Brighton,2019/20,True,True,False
+2019/20|Wolves|Aston Villa,2019/20,True,True,False
+2019/20|Arsenal|Southampton,2019/20,True,True,False
+2019/20|Bournemouth|Wolves,2019/20,True,True,False
+2019/20|Brighton|Leicester,2019/20,True,True,False
+2019/20|Crystal Palace|Liverpool,2019/20,True,True,False
+2019/20|Everton|Norwich,2019/20,True,True,False
+2019/20|Man City|Chelsea,2019/20,True,True,False
+2019/20|Watford|Burnley,2019/20,True,True,False
+2019/20|West Ham|Tottenham,2019/20,True,True,False
+2019/20|Sheffield United|Man United,2019/20,True,True,False
+2019/20|Aston Villa|Newcastle,2019/20,True,True,False
+2019/20|Burnley|Crystal Palace,2019/20,True,True,False
+2019/20|Chelsea|West Ham,2019/20,True,True,False
+2019/20|Liverpool|Brighton,2019/20,True,True,False
+2019/20|Newcastle|Man City,2019/20,True,True,False
+2019/20|Southampton|Watford,2019/20,True,True,False
+2019/20|Tottenham|Bournemouth,2019/20,True,True,False
+2019/20|Leicester|Everton,2019/20,True,True,False
+2019/20|Man United|Aston Villa,2019/20,True,True,False
+2019/20|Norwich|Arsenal,2019/20,True,True,False
+2019/20|Wolves|Sheffield United,2019/20,True,True,False
+2019/20|Burnley|Man City,2019/20,True,True,False
+2019/20|Crystal Palace|Bournemouth,2019/20,True,True,False
+2019/20|Chelsea|Aston Villa,2019/20,True,True,False
+2019/20|Leicester|Watford,2019/20,True,True,False
+2019/20|Liverpool|Everton,2019/20,True,True,False
+2019/20|Man United|Tottenham,2019/20,True,True,False
+2019/20|Southampton|Norwich,2019/20,True,True,False
+2019/20|Wolves|West Ham,2019/20,True,True,False
+2019/20|Arsenal|Brighton,2019/20,True,True,False
+2019/20|Sheffield United|Newcastle,2019/20,True,True,False
+2019/20|Bournemouth|Liverpool,2019/20,True,True,False
+2019/20|Everton|Chelsea,2019/20,True,True,False
+2019/20|Man City|Man United,2019/20,True,True,False
+2019/20|Tottenham|Burnley,2019/20,True,True,False
+2019/20|Watford|Crystal Palace,2019/20,True,True,False
+2019/20|Aston Villa|Leicester,2019/20,True,True,False
+2019/20|Brighton|Wolves,2019/20,True,True,False
+2019/20|Newcastle|Southampton,2019/20,True,True,False
+2019/20|Norwich|Sheffield United,2019/20,True,True,False
+2019/20|West Ham|Arsenal,2019/20,True,True,False
+2019/20|Burnley|Newcastle,2019/20,True,True,False
+2019/20|Chelsea|Bournemouth,2019/20,True,True,False
+2019/20|Leicester|Norwich,2019/20,True,True,False
+2019/20|Liverpool|Watford,2019/20,True,True,False
+2019/20|Sheffield United|Aston Villa,2019/20,True,True,False
+2019/20|Southampton|West Ham,2019/20,True,True,False
+2019/20|Arsenal|Man City,2019/20,True,True,False
+2019/20|Man United|Everton,2019/20,True,True,False
+2019/20|Wolves|Tottenham,2019/20,True,True,False
+2019/20|Crystal Palace|Brighton,2019/20,True,True,False
+2019/20|Aston Villa|Southampton,2019/20,True,True,False
+2019/20|Bournemouth|Burnley,2019/20,True,True,False
+2019/20|Brighton|Sheffield United,2019/20,True,True,False
+2019/20|Everton|Arsenal,2019/20,True,True,False
+2019/20|Man City|Leicester,2019/20,True,True,False
+2019/20|Newcastle|Crystal Palace,2019/20,True,True,False
+2019/20|Norwich|Wolves,2019/20,True,True,False
+2019/20|Tottenham|Chelsea,2019/20,True,True,False
+2019/20|Watford|Man United,2019/20,True,True,False
+2019/20|Aston Villa|Norwich,2019/20,True,True,False
+2019/20|Bournemouth|Arsenal,2019/20,True,True,False
+2019/20|Chelsea|Southampton,2019/20,True,True,False
+2019/20|Crystal Palace|West Ham,2019/20,True,True,False
+2019/20|Everton|Burnley,2019/20,True,True,False
+2019/20|Leicester|Liverpool,2019/20,True,True,False
+2019/20|Man United|Newcastle,2019/20,True,True,False
+2019/20|Sheffield United|Watford,2019/20,True,True,False
+2019/20|Tottenham|Brighton,2019/20,True,True,False
+2019/20|Wolves|Man City,2019/20,True,True,False
+2019/20|Brighton|Bournemouth,2019/20,True,True,False
+2019/20|Burnley|Man United,2019/20,True,True,False
+2019/20|Newcastle|Everton,2019/20,True,True,False
+2019/20|Norwich|Tottenham,2019/20,True,True,False
+2019/20|Southampton|Crystal Palace,2019/20,True,True,False
+2019/20|Watford|Aston Villa,2019/20,True,True,False
+2019/20|West Ham|Leicester,2019/20,True,True,False
+2019/20|Arsenal|Chelsea,2019/20,True,True,False
+2019/20|Liverpool|Wolves,2019/20,True,True,False
+2019/20|Man City|Sheffield United,2019/20,True,True,False
+2019/20|Arsenal|Man United,2019/20,True,True,False
+2019/20|Brighton|Chelsea,2019/20,True,True,False
+2019/20|Burnley|Aston Villa,2019/20,True,True,False
+2019/20|Man City|Everton,2019/20,True,True,False
+2019/20|Newcastle|Leicester,2019/20,True,True,False
+2019/20|Norwich|Crystal Palace,2019/20,True,True,False
+2019/20|Southampton|Tottenham,2019/20,True,True,False
+2019/20|Watford|Wolves,2019/20,True,True,False
+2019/20|West Ham|Bournemouth,2019/20,True,True,False
+2019/20|Liverpool|Sheffield United,2019/20,True,True,False
+2019/20|Sheffield United|West Ham,2019/20,True,True,False
+2019/20|Chelsea|Burnley,2019/20,True,True,False
+2019/20|Crystal Palace|Arsenal,2019/20,True,True,False
+2019/20|Everton|Brighton,2019/20,True,True,False
+2019/20|Leicester|Southampton,2019/20,True,True,False
+2019/20|Man United|Norwich,2019/20,True,True,False
+2019/20|Tottenham|Liverpool,2019/20,True,True,False
+2019/20|Wolves|Newcastle,2019/20,True,True,False
+2019/20|Aston Villa|Man City,2019/20,True,True,False
+2019/20|Bournemouth|Watford,2019/20,True,True,False
+2019/20|Arsenal|Sheffield United,2019/20,True,True,False
+2019/20|Brighton|Aston Villa,2019/20,True,True,False
+2019/20|Man City|Crystal Palace,2019/20,True,True,False
+2019/20|Newcastle|Chelsea,2019/20,True,True,False
+2019/20|Norwich|Bournemouth,2019/20,True,True,False
+2019/20|Southampton|Wolves,2019/20,True,True,False
+2019/20|Watford|Tottenham,2019/20,True,True,False
+2019/20|West Ham|Everton,2019/20,True,True,False
+2019/20|Burnley|Leicester,2019/20,True,True,False
+2019/20|Liverpool|Man United,2019/20,True,True,False
+2019/20|Aston Villa|Watford,2019/20,True,True,False
+2019/20|Bournemouth|Brighton,2019/20,True,True,False
+2019/20|Chelsea|Arsenal,2019/20,True,True,False
+2019/20|Crystal Palace|Southampton,2019/20,True,True,False
+2019/20|Everton|Newcastle,2019/20,True,True,False
+2019/20|Sheffield United|Man City,2019/20,True,True,False
+2019/20|Leicester|West Ham,2019/20,True,True,False
+2019/20|Man United|Burnley,2019/20,True,True,False
+2019/20|Tottenham|Norwich,2019/20,True,True,False
+2019/20|Wolves|Liverpool,2019/20,True,True,False
+2019/20|West Ham|Liverpool,2019/20,True,True,False
+2019/20|Bournemouth|Aston Villa,2019/20,True,True,False
+2019/20|Crystal Palace|Sheffield United,2019/20,True,True,False
+2019/20|Leicester|Chelsea,2019/20,True,True,False
+2019/20|Liverpool|Southampton,2019/20,True,True,False
+2019/20|Man United|Wolves,2019/20,True,True,False
+2019/20|Newcastle|Norwich,2019/20,True,True,False
+2019/20|Watford|Everton,2019/20,True,True,False
+2019/20|West Ham|Brighton,2019/20,True,True,False
+2019/20|Burnley|Arsenal,2019/20,True,True,False
+2019/20|Tottenham|Man City,2019/20,True,True,False
+2019/20|Brighton|Watford,2019/20,True,True,False
+2019/20|Everton|Crystal Palace,2019/20,True,True,False
+2019/20|Sheffield United|Bournemouth,2019/20,True,True,False
+2019/20|Wolves|Leicester,2019/20,True,True,False
+2019/20|Norwich|Liverpool,2019/20,True,True,False
+2019/20|Southampton|Burnley,2019/20,True,True,False
+2019/20|Arsenal|Newcastle,2019/20,True,True,False
+2019/20|Aston Villa|Tottenham,2019/20,True,True,False
+2019/20|Chelsea|Man United,2019/20,True,True,False
+2019/20|Man City|West Ham,2019/20,True,True,False
+2019/20|Burnley|Bournemouth,2019/20,True,True,False
+2019/20|Chelsea|Tottenham,2019/20,True,True,False
+2019/20|Crystal Palace|Newcastle,2019/20,True,True,False
+2019/20|Leicester|Man City,2019/20,True,True,False
+2019/20|Sheffield United|Brighton,2019/20,True,True,False
+2019/20|Southampton|Aston Villa,2019/20,True,True,False
+2019/20|Arsenal|Everton,2019/20,True,True,False
+2019/20|Man United|Watford,2019/20,True,True,False
+2019/20|Wolves|Norwich,2019/20,True,True,False
+2019/20|Liverpool|West Ham,2019/20,True,True,False
+2019/20|Norwich|Leicester,2019/20,True,True,False
+2019/20|Bournemouth|Chelsea,2019/20,True,True,False
+2019/20|Brighton|Crystal Palace,2019/20,True,True,False
+2019/20|Newcastle|Burnley,2019/20,True,True,False
+2019/20|Watford|Liverpool,2019/20,True,True,False
+2019/20|West Ham|Southampton,2019/20,True,True,False
+2019/20|Everton|Man United,2019/20,True,True,False
+2019/20|Tottenham|Wolves,2019/20,True,True,False
+2019/20|Arsenal|West Ham,2019/20,True,True,False
+2019/20|Burnley|Tottenham,2019/20,True,True,False
+2019/20|Crystal Palace|Watford,2019/20,True,True,False
+2019/20|Liverpool|Bournemouth,2019/20,True,True,False
+2019/20|Sheffield United|Norwich,2019/20,True,True,False
+2019/20|Southampton|Newcastle,2019/20,True,True,False
+2019/20|Wolves|Brighton,2019/20,True,True,False
+2019/20|Chelsea|Everton,2019/20,True,True,False
+2019/20|Man United|Man City,2019/20,True,True,False
+2019/20|Leicester|Aston Villa,2019/20,True,True,False
+2019/20|Aston Villa|Sheffield United,2019/20,True,True,False
+2019/20|Man City|Arsenal,2019/20,True,True,False
+2019/20|Norwich|Southampton,2019/20,True,True,False
+2019/20|Tottenham|Man United,2019/20,True,True,False
+2019/20|Bournemouth|Crystal Palace,2019/20,True,True,False
+2019/20|Brighton|Arsenal,2019/20,True,True,False
+2019/20|Watford|Leicester,2019/20,True,True,False
+2019/20|West Ham|Wolves,2019/20,True,True,False
+2019/20|Aston Villa|Chelsea,2019/20,True,True,False
+2019/20|Everton|Liverpool,2019/20,True,True,False
+2019/20|Newcastle|Sheffield United,2019/20,True,True,False
+2019/20|Man City|Burnley,2019/20,True,True,False
+2019/20|Leicester|Brighton,2019/20,True,True,False
+2019/20|Tottenham|West Ham,2019/20,True,True,False
+2019/20|Liverpool|Crystal Palace,2019/20,True,True,False
+2019/20|Man United|Sheffield United,2019/20,True,True,False
+2019/20|Newcastle|Aston Villa,2019/20,True,True,False
+2019/20|Norwich|Everton,2019/20,True,True,False
+2019/20|Wolves|Bournemouth,2019/20,True,True,False
+2019/20|Burnley|Watford,2019/20,True,True,False
+2019/20|Chelsea|Man City,2019/20,True,True,False
+2019/20|Southampton|Arsenal,2019/20,True,True,False
+2019/20|Aston Villa|Wolves,2019/20,True,True,False
+2019/20|Watford|Southampton,2019/20,True,True,False
+2019/20|Crystal Palace|Burnley,2019/20,True,True,False
+2019/20|Brighton|Man United,2019/20,True,True,False
+2019/20|Arsenal|Norwich,2019/20,True,True,False
+2019/20|Bournemouth|Newcastle,2019/20,True,True,False
+2019/20|Everton|Leicester,2019/20,True,True,False
+2019/20|West Ham|Chelsea,2019/20,True,True,False
+2019/20|Man City|Liverpool,2019/20,True,True,False
+2019/20|Sheffield United|Tottenham,2019/20,True,True,False
+2019/20|Chelsea|Watford,2019/20,True,True,False
+2019/20|Leicester|Crystal Palace,2019/20,True,True,False
+2019/20|Man United|Bournemouth,2019/20,True,True,False
+2019/20|Norwich|Brighton,2019/20,True,True,False
+2019/20|Wolves|Arsenal,2019/20,True,True,False
+2019/20|Burnley|Sheffield United,2019/20,True,True,False
+2019/20|Liverpool|Aston Villa,2019/20,True,True,False
+2019/20|Newcastle|West Ham,2019/20,True,True,False
+2019/20|Southampton|Man City,2019/20,True,True,False
+2019/20|Tottenham|Everton,2019/20,True,True,False
+2019/20|Arsenal|Leicester,2019/20,True,True,False
+2019/20|Crystal Palace|Chelsea,2019/20,True,True,False
+2019/20|Watford|Norwich,2019/20,True,True,False
+2019/20|Brighton|Liverpool,2019/20,True,True,False
+2019/20|Man City|Newcastle,2019/20,True,True,False
+2019/20|Sheffield United|Wolves,2019/20,True,True,False
+2019/20|West Ham|Burnley,2019/20,True,True,False
+2019/20|Aston Villa|Man United,2019/20,True,True,False
+2019/20|Bournemouth|Tottenham,2019/20,True,True,False
+2019/20|Everton|Southampton,2019/20,True,True,False
+2019/20|Brighton|Man City,2019/20,True,True,False
+2019/20|Liverpool|Burnley,2019/20,True,True,False
+2019/20|Norwich|West Ham,2019/20,True,True,False
+2019/20|Sheffield United|Chelsea,2019/20,True,True,False
+2019/20|Watford|Newcastle,2019/20,True,True,False
+2019/20|Aston Villa|Crystal Palace,2019/20,True,True,False
+2019/20|Bournemouth|Leicester,2019/20,True,True,False
+2019/20|Tottenham|Arsenal,2019/20,True,True,False
+2019/20|Wolves|Everton,2019/20,True,True,False
+2019/20|Man United|Southampton,2019/20,True,True,False
+2019/20|Chelsea|Norwich,2019/20,True,True,False
+2019/20|Arsenal|Liverpool,2019/20,True,True,False
+2019/20|Burnley|Wolves,2019/20,True,True,False
+2019/20|Man City|Bournemouth,2019/20,True,True,False
+2019/20|Newcastle|Tottenham,2019/20,True,True,False
+2019/20|Crystal Palace|Man United,2019/20,True,True,False
+2019/20|Everton|Aston Villa,2019/20,True,True,False
+2019/20|Leicester|Sheffield United,2019/20,True,True,False
+2019/20|Southampton|Brighton,2019/20,True,True,False
+2019/20|West Ham|Watford,2019/20,True,True,False
+2019/20|Norwich|Burnley,2019/20,True,True,False
+2019/20|Bournemouth|Southampton,2019/20,True,True,False
+2019/20|Tottenham|Leicester,2019/20,True,True,False
+2019/20|Brighton|Newcastle,2019/20,True,True,False
+2019/20|Sheffield United|Everton,2019/20,True,True,False
+2019/20|Wolves|Crystal Palace,2019/20,True,True,False
+2019/20|Aston Villa|Arsenal,2019/20,True,True,False
+2019/20|Watford|Man City,2019/20,True,True,False
+2019/20|Liverpool|Chelsea,2019/20,True,True,False
+2019/20|Man United|West Ham,2019/20,True,True,False
+2019/20|Arsenal|Watford,2019/20,True,True,False
+2019/20|Burnley|Brighton,2019/20,True,True,False
+2019/20|Chelsea|Wolves,2019/20,True,True,False
+2019/20|Crystal Palace|Tottenham,2019/20,True,True,False
+2019/20|Everton|Bournemouth,2019/20,True,True,False
+2019/20|Leicester|Man United,2019/20,True,True,False
+2019/20|Man City|Norwich,2019/20,True,True,False
+2019/20|Newcastle|Liverpool,2019/20,True,True,False
+2019/20|Southampton|Sheffield United,2019/20,True,True,False
+2019/20|West Ham|Aston Villa,2019/20,True,True,False
+2020/21|Crystal Palace|Southampton,2020/21,True,True,False
+2020/21|Fulham|Arsenal,2020/21,False,False,False
+2020/21|Liverpool|Leeds,2020/21,False,False,False
+2020/21|West Ham|Newcastle,2020/21,True,True,False
+2020/21|Tottenham|Everton,2020/21,True,True,False
+2020/21|West Brom|Leicester,2020/21,False,False,False
+2020/21|Brighton|Chelsea,2020/21,True,True,False
+2020/21|Sheffield United|Wolves,2020/21,True,True,False
+2020/21|Arsenal|West Ham,2020/21,True,True,False
+2020/21|Everton|West Brom,2020/21,True,True,False
+2020/21|Leeds|Fulham,2020/21,True,True,False
+2020/21|Man United|Crystal Palace,2020/21,True,True,False
+2020/21|Chelsea|Liverpool,2020/21,True,True,False
+2020/21|Leicester|Burnley,2020/21,True,True,False
+2020/21|Newcastle|Brighton,2020/21,True,True,False
+2020/21|Southampton|Tottenham,2020/21,True,True,False
+2020/21|Aston Villa|Sheffield United,2020/21,True,True,False
+2020/21|Wolves|Man City,2020/21,True,True,False
+2020/21|Brighton|Man United,2020/21,True,True,False
+2020/21|Burnley|Southampton,2020/21,True,True,False
+2020/21|Crystal Palace|Everton,2020/21,True,True,False
+2020/21|West Brom|Chelsea,2020/21,True,True,False
+2020/21|Man City|Leicester,2020/21,True,True,False
+2020/21|Sheffield United|Leeds,2020/21,True,True,False
+2020/21|Tottenham|Newcastle,2020/21,True,True,False
+2020/21|West Ham|Wolves,2020/21,True,True,False
+2020/21|Fulham|Aston Villa,2020/21,True,True,False
+2020/21|Liverpool|Arsenal,2020/21,True,True,False
+2020/21|Chelsea|Crystal Palace,2020/21,True,True,False
+2020/21|Everton|Brighton,2020/21,True,True,False
+2020/21|Leeds|Man City,2020/21,True,True,False
+2020/21|Newcastle|Burnley,2020/21,True,True,False
+2020/21|Arsenal|Sheffield United,2020/21,True,True,False
+2020/21|Aston Villa|Liverpool,2020/21,True,True,False
+2020/21|Leicester|West Ham,2020/21,True,True,False
+2020/21|Man United|Tottenham,2020/21,True,True,False
+2020/21|Southampton|West Brom,2020/21,True,True,False
+2020/21|Wolves|Fulham,2020/21,True,True,False
+2020/21|Chelsea|Southampton,2020/21,True,True,False
+2020/21|Everton|Liverpool,2020/21,True,True,False
+2020/21|Man City|Arsenal,2020/21,True,True,False
+2020/21|Newcastle|Man United,2020/21,True,True,False
+2020/21|Crystal Palace|Brighton,2020/21,True,True,False
+2020/21|Leicester|Aston Villa,2020/21,True,True,False
+2020/21|Sheffield United|Fulham,2020/21,True,True,False
+2020/21|Tottenham|West Ham,2020/21,True,True,False
+2020/21|Leeds|Wolves,2020/21,True,True,False
+2020/21|West Brom|Burnley,2020/21,True,True,False
+2020/21|Aston Villa|Leeds,2020/21,True,True,False
+2020/21|Fulham|Crystal Palace,2020/21,True,True,False
+2020/21|Liverpool|Sheffield United,2020/21,True,True,False
+2020/21|Man United|Chelsea,2020/21,True,True,False
+2020/21|West Ham|Man City,2020/21,True,True,False
+2020/21|Arsenal|Leicester,2020/21,True,True,False
+2020/21|Southampton|Everton,2020/21,True,True,False
+2020/21|Wolves|Newcastle,2020/21,True,True,False
+2020/21|Brighton|West Brom,2020/21,True,True,False
+2020/21|Burnley|Tottenham,2020/21,True,True,False
+2020/21|Wolves|Crystal Palace,2020/21,True,True,False
+2020/21|Burnley|Chelsea,2020/21,True,True,False
+2020/21|Liverpool|West Ham,2020/21,True,True,False
+2020/21|Sheffield United|Man City,2020/21,True,True,False
+2020/21|Aston Villa|Southampton,2020/21,True,True,False
+2020/21|Man United|Arsenal,2020/21,True,True,False
+2020/21|Newcastle|Everton,2020/21,True,True,False
+2020/21|Tottenham|Brighton,2020/21,True,True,False
+2020/21|Fulham|West Brom,2020/21,True,True,False
+2020/21|Leeds|Leicester,2020/21,True,True,False
+2020/21|Brighton|Burnley,2020/21,True,True,False
+2020/21|Southampton|Newcastle,2020/21,True,True,False
+2020/21|Chelsea|Sheffield United,2020/21,True,True,False
+2020/21|Crystal Palace|Leeds,2020/21,True,True,False
+2020/21|Everton|Man United,2020/21,True,True,False
+2020/21|West Ham|Fulham,2020/21,True,True,False
+2020/21|Arsenal|Aston Villa,2020/21,True,True,False
+2020/21|Leicester|Wolves,2020/21,True,True,False
+2020/21|Man City|Liverpool,2020/21,True,True,False
+2020/21|West Brom|Tottenham,2020/21,True,True,False
+2020/21|Aston Villa|Brighton,2020/21,True,True,False
+2020/21|Man United|West Brom,2020/21,True,True,False
+2020/21|Newcastle|Chelsea,2020/21,True,True,False
+2020/21|Tottenham|Man City,2020/21,True,True,False
+2020/21|Fulham|Everton,2020/21,True,True,False
+2020/21|Leeds|Arsenal,2020/21,True,True,False
+2020/21|Liverpool|Leicester,2020/21,True,True,False
+2020/21|Sheffield United|West Ham,2020/21,True,True,False
+2020/21|Burnley|Crystal Palace,2020/21,True,True,False
+2020/21|Wolves|Southampton,2020/21,True,True,False
+2020/21|Crystal Palace|Newcastle,2020/21,True,True,False
+2020/21|Brighton|Liverpool,2020/21,True,True,False
+2020/21|Everton|Leeds,2020/21,True,True,False
+2020/21|Man City|Burnley,2020/21,True,True,False
+2020/21|West Brom|Sheffield United,2020/21,True,True,False
+2020/21|Arsenal|Wolves,2020/21,True,True,False
+2020/21|Chelsea|Tottenham,2020/21,True,True,False
+2020/21|Southampton|Man United,2020/21,True,True,False
+2020/21|Leicester|Fulham,2020/21,True,True,False
+2020/21|West Ham|Aston Villa,2020/21,True,True,False
+2020/21|Burnley|Everton,2020/21,True,True,False
+2020/21|Chelsea|Leeds,2020/21,True,True,False
+2020/21|Man City|Fulham,2020/21,True,True,False
+2020/21|West Ham|Man United,2020/21,True,True,False
+2020/21|Liverpool|Wolves,2020/21,True,True,False
+2020/21|Sheffield United|Leicester,2020/21,True,True,False
+2020/21|Tottenham|Arsenal,2020/21,True,True,False
+2020/21|West Brom|Crystal Palace,2020/21,True,True,False
+2020/21|Brighton|Southampton,2020/21,True,True,False
+2020/21|Leeds|West Ham,2020/21,True,True,False
+2020/21|Everton|Chelsea,2020/21,True,True,False
+2020/21|Man United|Man City,2020/21,True,True,False
+2020/21|Newcastle|West Brom,2020/21,True,True,False
+2020/21|Wolves|Aston Villa,2020/21,True,True,False
+2020/21|Arsenal|Burnley,2020/21,True,True,False
+2020/21|Crystal Palace|Tottenham,2020/21,True,True,False
+2020/21|Fulham|Liverpool,2020/21,True,True,False
+2020/21|Leicester|Brighton,2020/21,True,True,False
+2020/21|Southampton|Sheffield United,2020/21,True,True,False
+2020/21|Man City|West Brom,2020/21,True,True,False
+2020/21|Wolves|Chelsea,2020/21,True,True,False
+2020/21|Arsenal|Southampton,2020/21,True,True,False
+2020/21|Fulham|Brighton,2020/21,True,True,False
+2020/21|Leeds|Newcastle,2020/21,True,True,False
+2020/21|Leicester|Everton,2020/21,True,True,False
+2020/21|Liverpool|Tottenham,2020/21,True,True,False
+2020/21|West Ham|Crystal Palace,2020/21,True,True,False
+2020/21|Aston Villa|Burnley,2020/21,True,True,False
+2020/21|Sheffield United|Man United,2020/21,True,True,False
+2020/21|Crystal Palace|Liverpool,2020/21,True,True,False
+2020/21|Everton|Arsenal,2020/21,True,True,False
+2020/21|Newcastle|Fulham,2020/21,True,True,False
+2020/21|Southampton|Man City,2020/21,True,True,False
+2020/21|Brighton|Sheffield United,2020/21,True,True,False
+2020/21|Man United|Leeds,2020/21,True,True,False
+2020/21|Tottenham|Leicester,2020/21,True,True,False
+2020/21|West Brom|Aston Villa,2020/21,True,True,False
+2020/21|Burnley|Wolves,2020/21,True,True,False
+2020/21|Chelsea|West Ham,2020/21,True,True,False
+2020/21|Arsenal|Chelsea,2020/21,True,True,False
+2020/21|Aston Villa|Crystal Palace,2020/21,True,True,False
+2020/21|Fulham|Southampton,2020/21,True,True,False
+2020/21|Leicester|Man United,2020/21,True,True,False
+2020/21|Man City|Newcastle,2020/21,True,True,False
+2020/21|Sheffield United|Everton,2020/21,True,True,False
+2020/21|Leeds|Burnley,2020/21,True,True,False
+2020/21|Liverpool|West Brom,2020/21,True,True,False
+2020/21|West Ham|Brighton,2020/21,True,True,False
+2020/21|Wolves|Tottenham,2020/21,True,True,False
+2020/21|Chelsea|Aston Villa,2020/21,True,True,False
+2020/21|Crystal Palace|Leicester,2020/21,True,True,False
+2020/21|Brighton|Arsenal,2020/21,True,True,False
+2020/21|Burnley|Sheffield United,2020/21,True,True,False
+2020/21|Man United|Wolves,2020/21,True,True,False
+2020/21|Southampton|West Ham,2020/21,True,True,False
+2020/21|West Brom|Leeds,2020/21,True,True,False
+2020/21|Newcastle|Liverpool,2020/21,True,True,False
+2020/21|Everton|West Ham,2020/21,True,True,False
+2020/21|Man United|Aston Villa,2020/21,True,True,False
+2020/21|Brighton|Wolves,2020/21,True,True,False
+2020/21|Crystal Palace|Sheffield United,2020/21,True,True,False
+2020/21|Tottenham|Leeds,2020/21,True,True,False
+2020/21|West Brom|Arsenal,2020/21,True,True,False
+2020/21|Chelsea|Man City,2020/21,True,True,False
+2020/21|Newcastle|Leicester,2020/21,True,True,False
+2020/21|Southampton|Liverpool,2020/21,True,True,False
+2020/21|Burnley|Man United,2020/21,True,True,False
+2020/21|Sheffield United|Newcastle,2020/21,True,True,False
+2020/21|Wolves|Everton,2020/21,True,True,False
+2020/21|Man City|Brighton,2020/21,True,True,False
+2020/21|Tottenham|Fulham,2020/21,True,True,False
+2020/21|Arsenal|Crystal Palace,2020/21,True,True,False
+2020/21|Fulham|Chelsea,2020/21,True,True,False
+2020/21|Leeds|Brighton,2020/21,True,True,False
+2020/21|Leicester|Southampton,2020/21,True,True,False
+2020/21|West Ham|Burnley,2020/21,True,True,False
+2020/21|Wolves|West Brom,2020/21,True,True,False
+2020/21|Liverpool|Man United,2020/21,True,True,False
+2020/21|Man City|Crystal Palace,2020/21,True,True,False
+2020/21|Sheffield United|Tottenham,2020/21,True,True,False
+2020/21|Arsenal|Newcastle,2020/21,True,True,False
+2020/21|Leicester|Chelsea,2020/21,True,True,False
+2020/21|West Ham|West Brom,2020/21,True,True,False
+2020/21|Fulham|Man United,2020/21,True,True,False
+2020/21|Man City|Aston Villa,2020/21,True,True,False
+2020/21|Liverpool|Burnley,2020/21,True,True,False
+2020/21|Aston Villa|Newcastle,2020/21,True,True,False
+2020/21|Crystal Palace|West Ham,2020/21,True,True,False
+2020/21|Newcastle|Leeds,2020/21,True,True,False
+2020/21|Southampton|Arsenal,2020/21,True,True,False
+2020/21|West Brom|Man City,2020/21,True,True,False
+2020/21|Brighton|Fulham,2020/21,True,True,False
+2020/21|Burnley|Aston Villa,2020/21,True,True,False
+2020/21|Chelsea|Wolves,2020/21,True,True,False
+2020/21|Everton|Leicester,2020/21,True,True,False
+2020/21|Man United|Sheffield United,2020/21,True,True,False
+2020/21|Tottenham|Liverpool,2020/21,True,True,False
+2020/21|Arsenal|Man United,2020/21,True,True,False
+2020/21|Crystal Palace|Wolves,2020/21,True,True,False
+2020/21|Everton|Newcastle,2020/21,True,True,False
+2020/21|Man City|Sheffield United,2020/21,True,True,False
+2020/21|Southampton|Aston Villa,2020/21,True,True,False
+2020/21|West Brom|Fulham,2020/21,True,True,False
+2020/21|Brighton|Tottenham,2020/21,True,True,False
+2020/21|Chelsea|Burnley,2020/21,True,True,False
+2020/21|Leicester|Leeds,2020/21,True,True,False
+2020/21|West Ham|Liverpool,2020/21,True,True,False
+2020/21|Man United|Southampton,2020/21,True,True,False
+2020/21|Newcastle|Crystal Palace,2020/21,True,True,False
+2020/21|Sheffield United|West Brom,2020/21,True,True,False
+2020/21|Wolves|Arsenal,2020/21,True,True,False
+2020/21|Aston Villa|West Ham,2020/21,True,True,False
+2020/21|Burnley|Man City,2020/21,True,True,False
+2020/21|Fulham|Leicester,2020/21,True,True,False
+2020/21|Leeds|Everton,2020/21,True,True,False
+2020/21|Liverpool|Brighton,2020/21,True,True,False
+2020/21|Tottenham|Chelsea,2020/21,True,True,False
+2020/21|Aston Villa|Arsenal,2020/21,True,True,False
+2020/21|Burnley|Brighton,2020/21,True,True,False
+2020/21|Fulham|West Ham,2020/21,True,True,False
+2020/21|Man United|Everton,2020/21,True,True,False
+2020/21|Newcastle|Southampton,2020/21,True,True,False
+2020/21|Liverpool|Man City,2020/21,True,True,False
+2020/21|Sheffield United|Chelsea,2020/21,True,True,False
+2020/21|Tottenham|West Brom,2020/21,True,True,False
+2020/21|Wolves|Leicester,2020/21,True,True,False
+2020/21|Leeds|Crystal Palace,2020/21,True,True,False
+2020/21|Brighton|Aston Villa,2020/21,True,True,False
+2020/21|Crystal Palace|Burnley,2020/21,True,True,False
+2020/21|Leicester|Liverpool,2020/21,True,True,False
+2020/21|Man City|Tottenham,2020/21,True,True,False
+2020/21|Arsenal|Leeds,2020/21,True,True,False
+2020/21|Everton|Fulham,2020/21,True,True,False
+2020/21|Southampton|Wolves,2020/21,True,True,False
+2020/21|West Brom|Man United,2020/21,True,True,False
+2020/21|Chelsea|Newcastle,2020/21,True,True,False
+2020/21|West Ham|Sheffield United,2020/21,True,True,False
+2020/21|Burnley|Fulham,2020/21,True,True,False
+2020/21|Everton|Man City,2020/21,True,True,False
+2020/21|Wolves|Leeds,2020/21,True,True,False
+2020/21|Burnley|West Brom,2020/21,True,True,False
+2020/21|Fulham|Sheffield United,2020/21,True,True,False
+2020/21|Liverpool|Everton,2020/21,True,True,False
+2020/21|Southampton|Chelsea,2020/21,True,True,False
+2020/21|Arsenal|Man City,2020/21,True,True,False
+2020/21|Aston Villa|Leicester,2020/21,True,True,False
+2020/21|Man United|Newcastle,2020/21,True,True,False
+2020/21|West Ham|Tottenham,2020/21,True,True,False
+2020/21|Brighton|Crystal Palace,2020/21,True,True,False
+2020/21|Leeds|Southampton,2020/21,True,True,False
+2020/21|Leeds|Aston Villa,2020/21,True,True,False
+2020/21|Man City|West Ham,2020/21,True,True,False
+2020/21|Newcastle|Wolves,2020/21,True,True,False
+2020/21|West Brom|Brighton,2020/21,True,True,False
+2020/21|Chelsea|Man United,2020/21,True,True,False
+2020/21|Crystal Palace|Fulham,2020/21,True,True,False
+2020/21|Leicester|Arsenal,2020/21,True,True,False
+2020/21|Sheffield United|Liverpool,2020/21,True,True,False
+2020/21|Tottenham|Burnley,2020/21,True,True,False
+2020/21|Everton|Southampton,2020/21,True,True,False
+2020/21|Man City|Wolves,2020/21,True,True,False
+2020/21|Burnley|Leicester,2020/21,True,True,False
+2020/21|Crystal Palace|Man United,2020/21,True,True,False
+2020/21|Sheffield United|Aston Villa,2020/21,True,True,False
+2020/21|Fulham|Tottenham,2020/21,True,True,False
+2020/21|Liverpool|Chelsea,2020/21,True,True,False
+2020/21|West Brom|Everton,2020/21,True,True,False
+2020/21|Aston Villa|Wolves,2020/21,True,True,False
+2020/21|Brighton|Leicester,2020/21,True,True,False
+2020/21|Burnley|Arsenal,2020/21,True,True,False
+2020/21|Sheffield United|Southampton,2020/21,True,True,False
+2020/21|Liverpool|Fulham,2020/21,True,True,False
+2020/21|Man City|Man United,2020/21,True,True,False
+2020/21|Tottenham|Crystal Palace,2020/21,True,True,False
+2020/21|West Brom|Newcastle,2020/21,True,True,False
+2020/21|Chelsea|Everton,2020/21,True,True,False
+2020/21|West Ham|Leeds,2020/21,True,True,False
+2020/21|Man City|Southampton,2020/21,True,True,False
+2020/21|Newcastle|Aston Villa,2020/21,True,True,False
+2020/21|Crystal Palace|West Brom,2020/21,True,True,False
+2020/21|Everton|Burnley,2020/21,True,True,False
+2020/21|Fulham|Man City,2020/21,True,True,False
+2020/21|Leeds|Chelsea,2020/21,True,True,False
+2020/21|Arsenal|Tottenham,2020/21,True,True,False
+2020/21|Leicester|Sheffield United,2020/21,True,True,False
+2020/21|Man United|West Ham,2020/21,True,True,False
+2020/21|Southampton|Brighton,2020/21,True,True,False
+2020/21|Wolves|Liverpool,2020/21,True,True,False
+2020/21|Fulham|Leeds,2020/21,True,True,False
+2020/21|Brighton|Newcastle,2020/21,True,True,False
+2020/21|Aston Villa|Tottenham,2020/21,True,True,False
+2020/21|West Ham|Arsenal,2020/21,True,True,False
+2020/21|Arsenal|Liverpool,2020/21,True,True,False
+2020/21|Chelsea|West Brom,2020/21,True,True,False
+2020/21|Leeds|Sheffield United,2020/21,True,True,False
+2020/21|Leicester|Man City,2020/21,True,True,False
+2020/21|Aston Villa|Fulham,2020/21,True,True,False
+2020/21|Man United|Brighton,2020/21,True,True,False
+2020/21|Newcastle|Tottenham,2020/21,True,True,False
+2020/21|Southampton|Burnley,2020/21,True,True,False
+2020/21|Everton|Crystal Palace,2020/21,True,True,False
+2020/21|Wolves|West Ham,2020/21,True,True,False
+2020/21|Fulham|Wolves,2020/21,True,True,False
+2020/21|Crystal Palace|Chelsea,2020/21,True,True,False
+2020/21|Liverpool|Aston Villa,2020/21,True,True,False
+2020/21|Man City|Leeds,2020/21,True,True,False
+2020/21|Burnley|Newcastle,2020/21,True,True,False
+2020/21|Sheffield United|Arsenal,2020/21,True,True,False
+2020/21|Tottenham|Man United,2020/21,True,True,False
+2020/21|West Ham|Leicester,2020/21,True,True,False
+2020/21|Brighton|Everton,2020/21,True,True,False
+2020/21|West Brom|Southampton,2020/21,True,True,False
+2020/21|Everton|Tottenham,2020/21,True,True,False
+2020/21|Newcastle|West Ham,2020/21,True,True,False
+2020/21|Wolves|Sheffield United,2020/21,True,True,False
+2020/21|Arsenal|Fulham,2020/21,True,True,False
+2020/21|Man United|Burnley,2020/21,True,True,False
+2020/21|Leeds|Liverpool,2020/21,True,True,False
+2020/21|Chelsea|Brighton,2020/21,True,True,False
+2020/21|Aston Villa|Man City,2020/21,True,True,False
+2020/21|Tottenham|Southampton,2020/21,True,True,False
+2020/21|Leicester|West Brom,2020/21,True,True,False
+2020/21|Arsenal|Everton,2020/21,True,True,False
+2020/21|Liverpool|Newcastle,2020/21,True,True,False
+2020/21|Sheffield United|Brighton,2020/21,True,True,False
+2020/21|West Ham|Chelsea,2020/21,True,True,False
+2020/21|Aston Villa|West Brom,2020/21,True,True,False
+2020/21|Leeds|Man United,2020/21,True,True,False
+2020/21|Wolves|Burnley,2020/21,True,True,False
+2020/21|Leicester|Crystal Palace,2020/21,True,True,False
+2020/21|Southampton|Leicester,2020/21,True,True,False
+2020/21|Brighton|Leeds,2020/21,True,True,False
+2020/21|Chelsea|Fulham,2020/21,True,True,False
+2020/21|Crystal Palace|Man City,2020/21,True,True,False
+2020/21|Everton|Aston Villa,2020/21,True,True,False
+2020/21|Newcastle|Arsenal,2020/21,True,True,False
+2020/21|Tottenham|Sheffield United,2020/21,True,True,False
+2020/21|Burnley|West Ham,2020/21,True,True,False
+2020/21|West Brom|Wolves,2020/21,True,True,False
+2020/21|Leicester|Newcastle,2020/21,True,True,False
+2020/21|Leeds|Tottenham,2020/21,True,True,False
+2020/21|Liverpool|Southampton,2020/21,True,True,False
+2020/21|Man City|Chelsea,2020/21,True,True,False
+2020/21|Sheffield United|Crystal Palace,2020/21,True,True,False
+2020/21|Arsenal|West Brom,2020/21,True,True,False
+2020/21|Aston Villa|Man United,2020/21,True,True,False
+2020/21|West Ham|Everton,2020/21,True,True,False
+2020/21|Wolves|Brighton,2020/21,True,True,False
+2020/21|Fulham|Burnley,2020/21,True,True,False
+2020/21|Man United|Leicester,2020/21,True,True,False
+2020/21|Southampton|Crystal Palace,2020/21,True,True,False
+2020/21|Chelsea|Arsenal,2020/21,True,True,False
+2020/21|Aston Villa|Everton,2020/21,True,True,False
+2020/21|Man United|Liverpool,2020/21,True,True,False
+2020/21|Newcastle|Man City,2020/21,True,True,False
+2020/21|Brighton|West Ham,2020/21,True,True,False
+2020/21|Burnley|Leeds,2020/21,True,True,False
+2020/21|Southampton|Fulham,2020/21,True,True,False
+2020/21|Crystal Palace|Aston Villa,2020/21,True,True,False
+2020/21|Everton|Sheffield United,2020/21,True,True,False
+2020/21|Tottenham|Wolves,2020/21,True,True,False
+2020/21|West Brom|Liverpool,2020/21,True,True,False
+2020/21|Brighton|Man City,2020/21,True,True,False
+2020/21|Chelsea|Leicester,2020/21,True,True,False
+2020/21|Man United|Fulham,2020/21,True,True,False
+2020/21|Southampton|Leeds,2020/21,True,True,False
+2020/21|Burnley|Liverpool,2020/21,True,True,False
+2020/21|Crystal Palace|Arsenal,2020/21,True,True,False
+2020/21|Everton|Wolves,2020/21,True,True,False
+2020/21|Newcastle|Sheffield United,2020/21,True,True,False
+2020/21|Tottenham|Aston Villa,2020/21,True,True,False
+2020/21|West Brom|West Ham,2020/21,True,True,False
+2020/21|Arsenal|Brighton,2020/21,True,True,False
+2020/21|Aston Villa|Chelsea,2020/21,True,True,False
+2020/21|Fulham|Newcastle,2020/21,True,True,False
+2020/21|Leeds|West Brom,2020/21,True,True,False
+2020/21|Leicester|Tottenham,2020/21,True,True,False
+2020/21|Liverpool|Crystal Palace,2020/21,True,True,False
+2020/21|Man City|Everton,2020/21,True,True,False
+2020/21|Sheffield United|Burnley,2020/21,True,True,False
+2020/21|West Ham|Southampton,2020/21,True,True,False
+2020/21|Wolves|Man United,2020/21,True,True,False
+2021/22|Brentford|Arsenal,2021/22,False,False,False
+2021/22|Burnley|Brighton,2021/22,True,True,False
+2021/22|Chelsea|Crystal Palace,2021/22,True,True,False
+2021/22|Everton|Southampton,2021/22,True,True,False
+2021/22|Leicester|Wolves,2021/22,True,True,False
+2021/22|Man United|Leeds,2021/22,True,True,False
+2021/22|Norwich|Liverpool,2021/22,False,False,False
+2021/22|Watford|Aston Villa,2021/22,False,False,False
+2021/22|Newcastle|West Ham,2021/22,True,True,False
+2021/22|Tottenham|Man City,2021/22,True,True,False
+2021/22|Aston Villa|Newcastle,2021/22,True,True,False
+2021/22|Brighton|Watford,2021/22,True,True,False
+2021/22|Crystal Palace|Brentford,2021/22,True,True,False
+2021/22|Leeds|Everton,2021/22,True,True,False
+2021/22|Liverpool|Burnley,2021/22,True,True,False
+2021/22|Man City|Norwich,2021/22,True,True,False
+2021/22|Arsenal|Chelsea,2021/22,True,True,False
+2021/22|Southampton|Man United,2021/22,True,True,False
+2021/22|Wolves|Tottenham,2021/22,True,True,False
+2021/22|West Ham|Leicester,2021/22,True,True,False
+2021/22|Aston Villa|Brentford,2021/22,True,True,False
+2021/22|Brighton|Everton,2021/22,True,True,False
+2021/22|Liverpool|Chelsea,2021/22,True,True,False
+2021/22|Man City|Arsenal,2021/22,True,True,False
+2021/22|Newcastle|Southampton,2021/22,True,True,False
+2021/22|Norwich|Leicester,2021/22,True,True,False
+2021/22|West Ham|Crystal Palace,2021/22,True,True,False
+2021/22|Burnley|Leeds,2021/22,True,True,False
+2021/22|Tottenham|Watford,2021/22,True,True,False
+2021/22|Wolves|Man United,2021/22,True,True,False
+2021/22|Arsenal|Norwich,2021/22,True,True,False
+2021/22|Brentford|Brighton,2021/22,True,True,False
+2021/22|Chelsea|Aston Villa,2021/22,True,True,False
+2021/22|Crystal Palace|Tottenham,2021/22,True,True,False
+2021/22|Leicester|Man City,2021/22,True,True,False
+2021/22|Man United|Newcastle,2021/22,True,True,False
+2021/22|Southampton|West Ham,2021/22,True,True,False
+2021/22|Watford|Wolves,2021/22,True,True,False
+2021/22|Leeds|Liverpool,2021/22,True,True,False
+2021/22|Everton|Burnley,2021/22,True,True,False
+2021/22|Newcastle|Leeds,2021/22,True,True,False
+2021/22|Aston Villa|Everton,2021/22,True,True,False
+2021/22|Burnley|Arsenal,2021/22,True,True,False
+2021/22|Liverpool|Crystal Palace,2021/22,True,True,False
+2021/22|Man City|Southampton,2021/22,True,True,False
+2021/22|Norwich|Watford,2021/22,True,True,False
+2021/22|Wolves|Brentford,2021/22,True,True,False
+2021/22|Brighton|Leicester,2021/22,True,True,False
+2021/22|Tottenham|Chelsea,2021/22,True,True,False
+2021/22|West Ham|Man United,2021/22,True,True,False
+2021/22|Brentford|Liverpool,2021/22,True,True,False
+2021/22|Chelsea|Man City,2021/22,True,True,False
+2021/22|Everton|Norwich,2021/22,True,True,False
+2021/22|Leeds|West Ham,2021/22,True,True,False
+2021/22|Leicester|Burnley,2021/22,True,True,False
+2021/22|Man United|Aston Villa,2021/22,True,True,False
+2021/22|Watford|Newcastle,2021/22,True,True,False
+2021/22|Arsenal|Tottenham,2021/22,True,True,False
+2021/22|Southampton|Wolves,2021/22,True,True,False
+2021/22|Crystal Palace|Brighton,2021/22,True,True,False
+2021/22|Brighton|Arsenal,2021/22,True,True,False
+2021/22|Burnley|Norwich,2021/22,True,True,False
+2021/22|Chelsea|Southampton,2021/22,True,True,False
+2021/22|Leeds|Watford,2021/22,True,True,False
+2021/22|Man United|Everton,2021/22,True,True,False
+2021/22|Wolves|Newcastle,2021/22,True,True,False
+2021/22|Crystal Palace|Leicester,2021/22,True,True,False
+2021/22|Liverpool|Man City,2021/22,True,True,False
+2021/22|Tottenham|Aston Villa,2021/22,True,True,False
+2021/22|West Ham|Brentford,2021/22,True,True,False
+2021/22|Aston Villa|Wolves,2021/22,True,True,False
+2021/22|Brentford|Chelsea,2021/22,True,True,False
+2021/22|Leicester|Man United,2021/22,True,True,False
+2021/22|Man City|Burnley,2021/22,True,True,False
+2021/22|Norwich|Brighton,2021/22,True,True,False
+2021/22|Southampton|Leeds,2021/22,True,True,False
+2021/22|Watford|Liverpool,2021/22,True,True,False
+2021/22|Everton|West Ham,2021/22,True,True,False
+2021/22|Newcastle|Tottenham,2021/22,True,True,False
+2021/22|Arsenal|Crystal Palace,2021/22,True,True,False
+2021/22|Arsenal|Aston Villa,2021/22,True,True,False
+2021/22|Brighton|Man City,2021/22,True,True,False
+2021/22|Chelsea|Norwich,2021/22,True,True,False
+2021/22|Crystal Palace|Newcastle,2021/22,True,True,False
+2021/22|Everton|Watford,2021/22,True,True,False
+2021/22|Leeds|Wolves,2021/22,True,True,False
+2021/22|Southampton|Burnley,2021/22,True,True,False
+2021/22|Brentford|Leicester,2021/22,True,True,False
+2021/22|Man United|Liverpool,2021/22,True,True,False
+2021/22|West Ham|Tottenham,2021/22,True,True,False
+2021/22|Burnley|Brentford,2021/22,True,True,False
+2021/22|Leicester|Arsenal,2021/22,True,True,False
+2021/22|Liverpool|Brighton,2021/22,True,True,False
+2021/22|Man City|Crystal Palace,2021/22,True,True,False
+2021/22|Newcastle|Chelsea,2021/22,True,True,False
+2021/22|Tottenham|Man United,2021/22,True,True,False
+2021/22|Watford|Southampton,2021/22,True,True,False
+2021/22|Aston Villa|West Ham,2021/22,True,True,False
+2021/22|Norwich|Leeds,2021/22,True,True,False
+2021/22|Wolves|Everton,2021/22,True,True,False
+2021/22|Southampton|Aston Villa,2021/22,True,True,False
+2021/22|Brentford|Norwich,2021/22,True,True,False
+2021/22|Brighton|Newcastle,2021/22,True,True,False
+2021/22|Chelsea|Burnley,2021/22,True,True,False
+2021/22|Crystal Palace|Wolves,2021/22,True,True,False
+2021/22|Man United|Man City,2021/22,True,True,False
+2021/22|Arsenal|Watford,2021/22,True,True,False
+2021/22|Everton|Tottenham,2021/22,True,True,False
+2021/22|Leeds|Leicester,2021/22,True,True,False
+2021/22|West Ham|Liverpool,2021/22,True,True,False
+2021/22|Aston Villa|Brighton,2021/22,True,True,False
+2021/22|Burnley|Crystal Palace,2021/22,True,True,False
+2021/22|Leicester|Chelsea,2021/22,True,True,False
+2021/22|Liverpool|Arsenal,2021/22,True,True,False
+2021/22|Newcastle|Brentford,2021/22,True,True,False
+2021/22|Norwich|Southampton,2021/22,True,True,False
+2021/22|Watford|Man United,2021/22,True,True,False
+2021/22|Wolves|West Ham,2021/22,True,True,False
+2021/22|Man City|Everton,2021/22,True,True,False
+2021/22|Tottenham|Leeds,2021/22,True,True,False
+2021/22|Arsenal|Newcastle,2021/22,True,True,False
+2021/22|Brighton|Leeds,2021/22,True,True,False
+2021/22|Crystal Palace|Aston Villa,2021/22,True,True,False
+2021/22|Liverpool|Southampton,2021/22,True,True,False
+2021/22|Norwich|Wolves,2021/22,True,True,False
+2021/22|Brentford|Everton,2021/22,True,True,False
+2021/22|Chelsea|Man United,2021/22,True,True,False
+2021/22|Leicester|Watford,2021/22,True,True,False
+2021/22|Man City|West Ham,2021/22,True,True,False
+2021/22|Leeds|Crystal Palace,2021/22,True,True,False
+2021/22|Newcastle|Norwich,2021/22,True,True,False
+2021/22|Aston Villa|Man City,2021/22,True,True,False
+2021/22|Everton|Liverpool,2021/22,True,True,False
+2021/22|Southampton|Leicester,2021/22,True,True,False
+2021/22|Watford|Chelsea,2021/22,True,True,False
+2021/22|West Ham|Brighton,2021/22,True,True,False
+2021/22|Wolves|Burnley,2021/22,True,True,False
+2021/22|Man United|Arsenal,2021/22,True,True,False
+2021/22|Tottenham|Brentford,2021/22,True,True,False
+2021/22|Newcastle|Burnley,2021/22,True,True,False
+2021/22|Southampton|Brighton,2021/22,True,True,False
+2021/22|Watford|Man City,2021/22,True,True,False
+2021/22|West Ham|Chelsea,2021/22,True,True,False
+2021/22|Wolves|Liverpool,2021/22,True,True,False
+2021/22|Aston Villa|Leicester,2021/22,True,True,False
+2021/22|Leeds|Brentford,2021/22,True,True,False
+2021/22|Man United|Crystal Palace,2021/22,True,True,False
+2021/22|Tottenham|Norwich,2021/22,True,True,False
+2021/22|Everton|Arsenal,2021/22,True,True,False
+2021/22|Brentford|Watford,2021/22,True,True,False
+2021/22|Arsenal|Southampton,2021/22,True,True,False
+2021/22|Chelsea|Leeds,2021/22,True,True,False
+2021/22|Liverpool|Aston Villa,2021/22,True,True,False
+2021/22|Man City|Wolves,2021/22,True,True,False
+2021/22|Norwich|Man United,2021/22,True,True,False
+2021/22|Burnley|West Ham,2021/22,True,True,False
+2021/22|Crystal Palace|Everton,2021/22,True,True,False
+2021/22|Leicester|Newcastle,2021/22,True,True,False
+2021/22|Man City|Leeds,2021/22,True,True,False
+2021/22|Norwich|Aston Villa,2021/22,True,True,False
+2021/22|Arsenal|West Ham,2021/22,True,True,False
+2021/22|Brighton|Wolves,2021/22,True,True,False
+2021/22|Crystal Palace|Southampton,2021/22,True,True,False
+2021/22|Chelsea|Everton,2021/22,True,True,False
+2021/22|Liverpool|Newcastle,2021/22,True,True,False
+2021/22|Leeds|Arsenal,2021/22,True,True,False
+2021/22|Newcastle|Man City,2021/22,True,True,False
+2021/22|Tottenham|Liverpool,2021/22,True,True,False
+2021/22|Wolves|Chelsea,2021/22,True,True,False
+2021/22|Aston Villa|Chelsea,2021/22,True,True,False
+2021/22|Brighton|Brentford,2021/22,True,True,False
+2021/22|Man City|Leicester,2021/22,True,True,False
+2021/22|Norwich|Arsenal,2021/22,True,True,False
+2021/22|Tottenham|Crystal Palace,2021/22,True,True,False
+2021/22|West Ham|Southampton,2021/22,True,True,False
+2021/22|Newcastle|Man United,2021/22,True,True,False
+2021/22|Crystal Palace|Norwich,2021/22,True,True,False
+2021/22|Leicester|Liverpool,2021/22,True,True,False
+2021/22|Southampton|Tottenham,2021/22,True,True,False
+2021/22|Watford|West Ham,2021/22,True,True,False
+2021/22|Brentford|Man City,2021/22,True,True,False
+2021/22|Chelsea|Brighton,2021/22,True,True,False
+2021/22|Man United|Burnley,2021/22,True,True,False
+2021/22|Arsenal|Man City,2021/22,True,True,False
+2021/22|Crystal Palace|West Ham,2021/22,True,True,False
+2021/22|Watford|Tottenham,2021/22,True,True,False
+2021/22|Brentford|Aston Villa,2021/22,True,True,False
+2021/22|Chelsea|Liverpool,2021/22,True,True,False
+2021/22|Everton|Brighton,2021/22,True,True,False
+2021/22|Leeds|Burnley,2021/22,True,True,False
+2021/22|Man United|Wolves,2021/22,True,True,False
+2021/22|Southampton|Brentford,2021/22,True,True,False
+2021/22|West Ham|Norwich,2021/22,True,True,False
+2021/22|Brighton|Crystal Palace,2021/22,True,True,False
+2021/22|Aston Villa|Man United,2021/22,True,True,False
+2021/22|Man City|Chelsea,2021/22,True,True,False
+2021/22|Newcastle|Watford,2021/22,True,True,False
+2021/22|Norwich|Everton,2021/22,True,True,False
+2021/22|Wolves|Southampton,2021/22,True,True,False
+2021/22|Liverpool|Brentford,2021/22,True,True,False
+2021/22|West Ham|Leeds,2021/22,True,True,False
+2021/22|Brighton|Chelsea,2021/22,True,True,False
+2021/22|Brentford|Man United,2021/22,True,True,False
+2021/22|Leicester|Tottenham,2021/22,True,True,False
+2021/22|Watford|Norwich,2021/22,True,True,False
+2021/22|Brentford|Wolves,2021/22,True,True,False
+2021/22|Everton|Aston Villa,2021/22,True,True,False
+2021/22|Leeds|Newcastle,2021/22,True,True,False
+2021/22|Man United|West Ham,2021/22,True,True,False
+2021/22|Southampton|Man City,2021/22,True,True,False
+2021/22|Arsenal|Burnley,2021/22,True,True,False
+2021/22|Chelsea|Tottenham,2021/22,True,True,False
+2021/22|Crystal Palace|Liverpool,2021/22,True,True,False
+2021/22|Leicester|Brighton,2021/22,True,True,False
+2021/22|Burnley|Watford,2021/22,True,True,False
+2021/22|Burnley|Man United,2021/22,True,True,False
+2021/22|Newcastle|Everton,2021/22,True,True,False
+2021/22|West Ham|Watford,2021/22,True,True,False
+2021/22|Aston Villa|Leeds,2021/22,True,True,False
+2021/22|Man City|Brentford,2021/22,True,True,False
+2021/22|Norwich|Crystal Palace,2021/22,True,True,False
+2021/22|Tottenham|Southampton,2021/22,True,True,False
+2021/22|Liverpool|Leicester,2021/22,True,True,False
+2021/22|Wolves|Arsenal,2021/22,True,True,False
+2021/22|Brentford|Crystal Palace,2021/22,True,True,False
+2021/22|Everton|Leeds,2021/22,True,True,False
+2021/22|Man United|Southampton,2021/22,True,True,False
+2021/22|Norwich|Man City,2021/22,True,True,False
+2021/22|Watford|Brighton,2021/22,True,True,False
+2021/22|Burnley|Liverpool,2021/22,True,True,False
+2021/22|Leicester|West Ham,2021/22,True,True,False
+2021/22|Newcastle|Aston Villa,2021/22,True,True,False
+2021/22|Tottenham|Wolves,2021/22,True,True,False
+2021/22|Man United|Brighton,2021/22,True,True,False
+2021/22|Arsenal|Brentford,2021/22,True,True,False
+2021/22|Aston Villa|Watford,2021/22,True,True,False
+2021/22|Brighton|Burnley,2021/22,True,True,False
+2021/22|Crystal Palace|Chelsea,2021/22,True,True,False
+2021/22|Liverpool|Norwich,2021/22,True,True,False
+2021/22|Man City|Tottenham,2021/22,True,True,False
+2021/22|Southampton|Everton,2021/22,True,True,False
+2021/22|West Ham|Newcastle,2021/22,True,True,False
+2021/22|Leeds|Man United,2021/22,True,True,False
+2021/22|Wolves|Leicester,2021/22,True,True,False
+2021/22|Burnley|Tottenham,2021/22,True,True,False
+2021/22|Liverpool|Leeds,2021/22,True,True,False
+2021/22|Watford|Crystal Palace,2021/22,True,True,False
+2021/22|Arsenal|Wolves,2021/22,True,True,False
+2021/22|Southampton|Norwich,2021/22,True,True,False
+2021/22|Brentford|Newcastle,2021/22,True,True,False
+2021/22|Brighton|Aston Villa,2021/22,True,True,False
+2021/22|Crystal Palace|Burnley,2021/22,True,True,False
+2021/22|Everton|Man City,2021/22,True,True,False
+2021/22|Leeds|Tottenham,2021/22,True,True,False
+2021/22|Man United|Watford,2021/22,True,True,False
+2021/22|West Ham|Wolves,2021/22,True,True,False
+2021/22|Burnley|Leicester,2021/22,True,True,False
+2021/22|Aston Villa|Southampton,2021/22,True,True,False
+2021/22|Burnley|Chelsea,2021/22,True,True,False
+2021/22|Leicester|Leeds,2021/22,True,True,False
+2021/22|Liverpool|West Ham,2021/22,True,True,False
+2021/22|Newcastle|Brighton,2021/22,True,True,False
+2021/22|Norwich|Brentford,2021/22,True,True,False
+2021/22|Wolves|Crystal Palace,2021/22,True,True,False
+2021/22|Man City|Man United,2021/22,True,True,False
+2021/22|Watford|Arsenal,2021/22,True,True,False
+2021/22|Tottenham|Everton,2021/22,True,True,False
+2021/22|Leeds|Aston Villa,2021/22,True,True,False
+2021/22|Norwich|Chelsea,2021/22,True,True,False
+2021/22|Southampton|Newcastle,2021/22,True,True,False
+2021/22|Wolves|Watford,2021/22,True,True,False
+2021/22|Brentford|Burnley,2021/22,True,True,False
+2021/22|Brighton|Liverpool,2021/22,True,True,False
+2021/22|Man United|Tottenham,2021/22,True,True,False
+2021/22|Arsenal|Leicester,2021/22,True,True,False
+2021/22|Chelsea|Newcastle,2021/22,True,True,False
+2021/22|Everton|Wolves,2021/22,True,True,False
+2021/22|Leeds|Norwich,2021/22,True,True,False
+2021/22|Southampton|Watford,2021/22,True,True,False
+2021/22|West Ham|Aston Villa,2021/22,True,True,False
+2021/22|Crystal Palace|Man City,2021/22,True,True,False
+2021/22|Arsenal|Liverpool,2021/22,True,True,False
+2021/22|Brighton|Tottenham,2021/22,True,True,False
+2021/22|Everton|Newcastle,2021/22,True,True,False
+2021/22|Wolves|Leeds,2021/22,True,True,False
+2021/22|Aston Villa|Arsenal,2021/22,True,True,False
+2021/22|Leicester|Brentford,2021/22,True,True,False
+2021/22|Tottenham|West Ham,2021/22,True,True,False
+2021/22|Brighton|Norwich,2021/22,True,True,False
+2021/22|Burnley|Man City,2021/22,True,True,False
+2021/22|Chelsea|Brentford,2021/22,True,True,False
+2021/22|Leeds|Southampton,2021/22,True,True,False
+2021/22|Liverpool|Watford,2021/22,True,True,False
+2021/22|Man United|Leicester,2021/22,True,True,False
+2021/22|Wolves|Aston Villa,2021/22,True,True,False
+2021/22|Tottenham|Newcastle,2021/22,True,True,False
+2021/22|West Ham|Everton,2021/22,True,True,False
+2021/22|Crystal Palace|Arsenal,2021/22,True,True,False
+2021/22|Burnley|Everton,2021/22,True,True,False
+2021/22|Newcastle|Wolves,2021/22,True,True,False
+2021/22|Arsenal|Brighton,2021/22,True,True,False
+2021/22|Aston Villa|Tottenham,2021/22,True,True,False
+2021/22|Everton|Man United,2021/22,True,True,False
+2021/22|Southampton|Chelsea,2021/22,True,True,False
+2021/22|Watford|Leeds,2021/22,True,True,False
+2021/22|Brentford|West Ham,2021/22,True,True,False
+2021/22|Leicester|Crystal Palace,2021/22,True,True,False
+2021/22|Man City|Liverpool,2021/22,True,True,False
+2021/22|Norwich|Burnley,2021/22,True,True,False
+2021/22|Man United|Norwich,2021/22,True,True,False
+2021/22|Southampton|Arsenal,2021/22,True,True,False
+2021/22|Tottenham|Brighton,2021/22,True,True,False
+2021/22|Watford|Brentford,2021/22,True,True,False
+2021/22|Newcastle|Leicester,2021/22,True,True,False
+2021/22|West Ham|Burnley,2021/22,True,True,False
+2021/22|Liverpool|Man United,2021/22,True,True,False
+2021/22|Chelsea|Arsenal,2021/22,True,True,False
+2021/22|Everton|Leicester,2021/22,True,True,False
+2021/22|Man City|Brighton,2021/22,True,True,False
+2021/22|Newcastle|Crystal Palace,2021/22,True,True,False
+2021/22|Burnley|Southampton,2021/22,True,True,False
+2021/22|Arsenal|Man United,2021/22,True,True,False
+2021/22|Brentford|Tottenham,2021/22,True,True,False
+2021/22|Leicester|Aston Villa,2021/22,True,True,False
+2021/22|Man City|Watford,2021/22,True,True,False
+2021/22|Norwich|Newcastle,2021/22,True,True,False
+2021/22|Brighton|Southampton,2021/22,True,True,False
+2021/22|Burnley|Wolves,2021/22,True,True,False
+2021/22|Chelsea|West Ham,2021/22,True,True,False
+2021/22|Liverpool|Everton,2021/22,True,True,False
+2021/22|Crystal Palace|Leeds,2021/22,True,True,False
+2021/22|Man United|Chelsea,2021/22,True,True,False
+2021/22|Aston Villa|Norwich,2021/22,True,True,False
+2021/22|Leeds|Man City,2021/22,True,True,False
+2021/22|Newcastle|Liverpool,2021/22,True,True,False
+2021/22|Southampton|Crystal Palace,2021/22,True,True,False
+2021/22|Watford|Burnley,2021/22,True,True,False
+2021/22|Wolves|Brighton,2021/22,True,True,False
+2021/22|Everton|Chelsea,2021/22,True,True,False
+2021/22|Tottenham|Leicester,2021/22,True,True,False
+2021/22|West Ham|Arsenal,2021/22,True,True,False
+2021/22|Man United|Brentford,2021/22,True,True,False
+2021/22|Brentford|Southampton,2021/22,True,True,False
+2021/22|Brighton|Man United,2021/22,True,True,False
+2021/22|Burnley|Aston Villa,2021/22,True,True,False
+2021/22|Chelsea|Wolves,2021/22,True,True,False
+2021/22|Crystal Palace|Watford,2021/22,True,True,False
+2021/22|Liverpool|Tottenham,2021/22,True,True,False
+2021/22|Arsenal|Leeds,2021/22,True,True,False
+2021/22|Leicester|Everton,2021/22,True,True,False
+2021/22|Man City|Newcastle,2021/22,True,True,False
+2021/22|Norwich|West Ham,2021/22,True,True,False
+2021/22|Aston Villa|Liverpool,2021/22,True,True,False
+2021/22|Leeds|Chelsea,2021/22,True,True,False
+2021/22|Leicester|Norwich,2021/22,True,True,False
+2021/22|Watford|Everton,2021/22,True,True,False
+2021/22|Wolves|Man City,2021/22,True,True,False
+2021/22|Tottenham|Arsenal,2021/22,True,True,False
+2021/22|Aston Villa|Crystal Palace,2021/22,True,True,False
+2021/22|Everton|Brentford,2021/22,True,True,False
+2021/22|Leeds|Brighton,2021/22,True,True,False
+2021/22|Tottenham|Burnley,2021/22,True,True,False
+2021/22|Watford|Leicester,2021/22,True,True,False
+2021/22|West Ham|Man City,2021/22,True,True,False
+2021/22|Wolves|Norwich,2021/22,True,True,False
+2021/22|Newcastle|Arsenal,2021/22,True,True,False
+2021/22|Southampton|Liverpool,2021/22,True,True,False
+2021/22|Aston Villa|Burnley,2021/22,True,True,False
+2021/22|Chelsea|Leicester,2021/22,True,True,False
+2021/22|Everton|Crystal Palace,2021/22,True,True,False
+2021/22|Arsenal|Everton,2021/22,True,True,False
+2021/22|Brentford|Leeds,2021/22,True,True,False
+2021/22|Brighton|West Ham,2021/22,True,True,False
+2021/22|Burnley|Newcastle,2021/22,True,True,False
+2021/22|Chelsea|Watford,2021/22,True,True,False
+2021/22|Crystal Palace|Man United,2021/22,True,True,False
+2021/22|Leicester|Southampton,2021/22,True,True,False
+2021/22|Liverpool|Wolves,2021/22,True,True,False
+2021/22|Man City|Aston Villa,2021/22,True,True,False
+2021/22|Norwich|Tottenham,2021/22,True,True,False
+2022/23|Crystal Palace|Arsenal,2022/23,True,True,False
+2022/23|Bournemouth|Aston Villa,2022/23,False,False,False
+2022/23|Everton|Chelsea,2022/23,True,True,False
+2022/23|Fulham|Liverpool,2022/23,False,False,False
+2022/23|Leeds|Wolves,2022/23,True,True,False
+2022/23|Newcastle|Nott'm Forest,2022/23,False,False,False
+2022/23|Tottenham|Southampton,2022/23,True,True,False
+2022/23|Leicester|Brentford,2022/23,True,True,False
+2022/23|Man United|Brighton,2022/23,True,True,False
+2022/23|West Ham|Man City,2022/23,True,True,False
+2022/23|Arsenal|Leicester,2022/23,True,True,False
+2022/23|Aston Villa|Everton,2022/23,True,True,False
+2022/23|Brentford|Man United,2022/23,True,True,False
+2022/23|Brighton|Newcastle,2022/23,True,True,False
+2022/23|Man City|Bournemouth,2022/23,True,True,False
+2022/23|Southampton|Leeds,2022/23,True,True,False
+2022/23|Wolves|Fulham,2022/23,True,True,False
+2022/23|Chelsea|Tottenham,2022/23,True,True,False
+2022/23|Nott'm Forest|West Ham,2022/23,True,True,False
+2022/23|Liverpool|Crystal Palace,2022/23,True,True,False
+2022/23|Bournemouth|Arsenal,2022/23,True,True,False
+2022/23|Crystal Palace|Aston Villa,2022/23,True,True,False
+2022/23|Everton|Nott'm Forest,2022/23,True,True,False
+2022/23|Fulham|Brentford,2022/23,True,True,False
+2022/23|Leicester|Southampton,2022/23,True,True,False
+2022/23|Tottenham|Wolves,2022/23,True,True,False
+2022/23|Leeds|Chelsea,2022/23,True,True,False
+2022/23|Newcastle|Man City,2022/23,True,True,False
+2022/23|West Ham|Brighton,2022/23,True,True,False
+2022/23|Man United|Liverpool,2022/23,True,True,False
+2022/23|Arsenal|Fulham,2022/23,True,True,False
+2022/23|Brentford|Everton,2022/23,True,True,False
+2022/23|Brighton|Leeds,2022/23,True,True,False
+2022/23|Chelsea|Leicester,2022/23,True,True,False
+2022/23|Liverpool|Bournemouth,2022/23,True,True,False
+2022/23|Man City|Crystal Palace,2022/23,True,True,False
+2022/23|Southampton|Man United,2022/23,True,True,False
+2022/23|Aston Villa|West Ham,2022/23,True,True,False
+2022/23|Nott'm Forest|Tottenham,2022/23,True,True,False
+2022/23|Wolves|Newcastle,2022/23,True,True,False
+2022/23|Crystal Palace|Brentford,2022/23,True,True,False
+2022/23|Fulham|Brighton,2022/23,True,True,False
+2022/23|Leeds|Everton,2022/23,True,True,False
+2022/23|Southampton|Chelsea,2022/23,True,True,False
+2022/23|Arsenal|Aston Villa,2022/23,True,True,False
+2022/23|Bournemouth|Wolves,2022/23,True,True,False
+2022/23|Liverpool|Newcastle,2022/23,True,True,False
+2022/23|Man City|Nott'm Forest,2022/23,True,True,False
+2022/23|West Ham|Tottenham,2022/23,True,True,False
+2022/23|Leicester|Man United,2022/23,True,True,False
+2022/23|Aston Villa|Man City,2022/23,True,True,False
+2022/23|Brentford|Leeds,2022/23,True,True,False
+2022/23|Chelsea|West Ham,2022/23,True,True,False
+2022/23|Everton|Liverpool,2022/23,True,True,False
+2022/23|Newcastle|Crystal Palace,2022/23,True,True,False
+2022/23|Nott'm Forest|Bournemouth,2022/23,True,True,False
+2022/23|Tottenham|Fulham,2022/23,True,True,False
+2022/23|Wolves|Southampton,2022/23,True,True,False
+2022/23|Brighton|Leicester,2022/23,True,True,False
+2022/23|Man United|Arsenal,2022/23,True,True,False
+2022/23|Aston Villa|Southampton,2022/23,True,True,False
+2022/23|Nott'm Forest|Fulham,2022/23,True,True,False
+2022/23|Newcastle|Bournemouth,2022/23,True,True,False
+2022/23|Tottenham|Leicester,2022/23,True,True,False
+2022/23|Wolves|Man City,2022/23,True,True,False
+2022/23|Brentford|Arsenal,2022/23,True,True,False
+2022/23|Everton|West Ham,2022/23,True,True,False
+2022/23|Arsenal|Tottenham,2022/23,True,True,False
+2022/23|Bournemouth|Brentford,2022/23,True,True,False
+2022/23|Crystal Palace|Chelsea,2022/23,True,True,False
+2022/23|Fulham|Newcastle,2022/23,True,True,False
+2022/23|Liverpool|Brighton,2022/23,True,True,False
+2022/23|Southampton|Everton,2022/23,True,True,False
+2022/23|West Ham|Wolves,2022/23,True,True,False
+2022/23|Leeds|Aston Villa,2022/23,True,True,False
+2022/23|Man City|Man United,2022/23,True,True,False
+2022/23|Leicester|Nott'm Forest,2022/23,True,True,False
+2022/23|Bournemouth|Leicester,2022/23,True,True,False
+2022/23|Brighton|Tottenham,2022/23,True,True,False
+2022/23|Chelsea|Wolves,2022/23,True,True,False
+2022/23|Man City|Southampton,2022/23,True,True,False
+2022/23|Newcastle|Brentford,2022/23,True,True,False
+2022/23|Arsenal|Liverpool,2022/23,True,True,False
+2022/23|Crystal Palace|Leeds,2022/23,True,True,False
+2022/23|Everton|Man United,2022/23,True,True,False
+2022/23|West Ham|Fulham,2022/23,True,True,False
+2022/23|Nott'm Forest|Aston Villa,2022/23,True,True,False
+2022/23|Brentford|Brighton,2022/23,True,True,False
+2022/23|Fulham|Bournemouth,2022/23,True,True,False
+2022/23|Leicester|Crystal Palace,2022/23,True,True,False
+2022/23|Tottenham|Everton,2022/23,True,True,False
+2022/23|Wolves|Nott'm Forest,2022/23,True,True,False
+2022/23|Aston Villa|Chelsea,2022/23,True,True,False
+2022/23|Leeds|Arsenal,2022/23,True,True,False
+2022/23|Liverpool|Man City,2022/23,True,True,False
+2022/23|Man United|Newcastle,2022/23,True,True,False
+2022/23|Southampton|West Ham,2022/23,True,True,False
+2022/23|Brighton|Nott'm Forest,2022/23,True,True,False
+2022/23|Crystal Palace|Wolves,2022/23,True,True,False
+2022/23|Bournemouth|Southampton,2022/23,True,True,False
+2022/23|Brentford|Chelsea,2022/23,True,True,False
+2022/23|Liverpool|West Ham,2022/23,True,True,False
+2022/23|Man United|Tottenham,2022/23,True,True,False
+2022/23|Newcastle|Everton,2022/23,True,True,False
+2022/23|Fulham|Aston Villa,2022/23,True,True,False
+2022/23|Leicester|Leeds,2022/23,True,True,False
+2022/23|Chelsea|Man United,2022/23,True,True,False
+2022/23|Everton|Crystal Palace,2022/23,True,True,False
+2022/23|Man City|Brighton,2022/23,True,True,False
+2022/23|Nott'm Forest|Liverpool,2022/23,True,True,False
+2022/23|Aston Villa|Brentford,2022/23,True,True,False
+2022/23|Leeds|Fulham,2022/23,True,True,False
+2022/23|Southampton|Arsenal,2022/23,True,True,False
+2022/23|Tottenham|Newcastle,2022/23,True,True,False
+2022/23|Wolves|Leicester,2022/23,True,True,False
+2022/23|West Ham|Bournemouth,2022/23,True,True,False
+2022/23|Bournemouth|Tottenham,2022/23,True,True,False
+2022/23|Brentford|Wolves,2022/23,True,True,False
+2022/23|Brighton|Chelsea,2022/23,True,True,False
+2022/23|Crystal Palace|Southampton,2022/23,True,True,False
+2022/23|Fulham|Everton,2022/23,True,True,False
+2022/23|Leicester|Man City,2022/23,True,True,False
+2022/23|Liverpool|Leeds,2022/23,True,True,False
+2022/23|Newcastle|Aston Villa,2022/23,True,True,False
+2022/23|Arsenal|Nott'm Forest,2022/23,True,True,False
+2022/23|Man United|West Ham,2022/23,True,True,False
+2022/23|Everton|Leicester,2022/23,True,True,False
+2022/23|Leeds|Bournemouth,2022/23,True,True,False
+2022/23|Man City|Fulham,2022/23,True,True,False
+2022/23|Nott'm Forest|Brentford,2022/23,True,True,False
+2022/23|Wolves|Brighton,2022/23,True,True,False
+2022/23|Aston Villa|Man United,2022/23,True,True,False
+2022/23|Chelsea|Arsenal,2022/23,True,True,False
+2022/23|Southampton|Newcastle,2022/23,True,True,False
+2022/23|Tottenham|Liverpool,2022/23,True,True,False
+2022/23|West Ham|Crystal Palace,2022/23,True,True,False
+2022/23|Bournemouth|Everton,2022/23,True,True,False
+2022/23|Liverpool|Southampton,2022/23,True,True,False
+2022/23|Man City|Brentford,2022/23,True,True,False
+2022/23|Newcastle|Chelsea,2022/23,True,True,False
+2022/23|Nott'm Forest|Crystal Palace,2022/23,True,True,False
+2022/23|Tottenham|Leeds,2022/23,True,True,False
+2022/23|West Ham|Leicester,2022/23,True,True,False
+2022/23|Wolves|Arsenal,2022/23,True,True,False
+2022/23|Brighton|Aston Villa,2022/23,True,True,False
+2022/23|Fulham|Man United,2022/23,True,True,False
+2022/23|Arsenal|West Ham,2022/23,True,True,False
+2022/23|Aston Villa|Liverpool,2022/23,True,True,False
+2022/23|Brentford|Tottenham,2022/23,True,True,False
+2022/23|Crystal Palace|Fulham,2022/23,True,True,False
+2022/23|Everton|Wolves,2022/23,True,True,False
+2022/23|Leicester|Newcastle,2022/23,True,True,False
+2022/23|Southampton|Brighton,2022/23,True,True,False
+2022/23|Chelsea|Bournemouth,2022/23,True,True,False
+2022/23|Man United|Nott'm Forest,2022/23,True,True,False
+2022/23|Leeds|Man City,2022/23,True,True,False
+2022/23|Liverpool|Leicester,2022/23,True,True,False
+2022/23|West Ham|Brentford,2022/23,True,True,False
+2022/23|Bournemouth|Crystal Palace,2022/23,True,True,False
+2022/23|Brighton|Arsenal,2022/23,True,True,False
+2022/23|Fulham|Southampton,2022/23,True,True,False
+2022/23|Man City|Everton,2022/23,True,True,False
+2022/23|Newcastle|Leeds,2022/23,True,True,False
+2022/23|Wolves|Man United,2022/23,True,True,False
+2022/23|Nott'm Forest|Chelsea,2022/23,True,True,False
+2022/23|Tottenham|Aston Villa,2022/23,True,True,False
+2022/23|Brentford|Liverpool,2022/23,True,True,False
+2022/23|Arsenal|Newcastle,2022/23,True,True,False
+2022/23|Everton|Brighton,2022/23,True,True,False
+2022/23|Leicester|Fulham,2022/23,True,True,False
+2022/23|Man United|Bournemouth,2022/23,True,True,False
+2022/23|Aston Villa|Wolves,2022/23,True,True,False
+2022/23|Crystal Palace|Tottenham,2022/23,True,True,False
+2022/23|Leeds|West Ham,2022/23,True,True,False
+2022/23|Southampton|Nott'm Forest,2022/23,True,True,False
+2022/23|Chelsea|Man City,2022/23,True,True,False
+2022/23|Fulham|Chelsea,2022/23,True,True,False
+2022/23|Aston Villa|Leeds,2022/23,True,True,False
+2022/23|Brentford|Bournemouth,2022/23,True,True,False
+2022/23|Brighton|Liverpool,2022/23,True,True,False
+2022/23|Everton|Southampton,2022/23,True,True,False
+2022/23|Man United|Man City,2022/23,True,True,False
+2022/23|Nott'm Forest|Leicester,2022/23,True,True,False
+2022/23|Wolves|West Ham,2022/23,True,True,False
+2022/23|Chelsea|Crystal Palace,2022/23,True,True,False
+2022/23|Newcastle|Fulham,2022/23,True,True,False
+2022/23|Tottenham|Arsenal,2022/23,True,True,False
+2022/23|Crystal Palace|Man United,2022/23,True,True,False
+2022/23|Man City|Tottenham,2022/23,True,True,False
+2022/23|Bournemouth|Nott'm Forest,2022/23,True,True,False
+2022/23|Crystal Palace|Newcastle,2022/23,True,True,False
+2022/23|Leicester|Brighton,2022/23,True,True,False
+2022/23|Liverpool|Chelsea,2022/23,True,True,False
+2022/23|Southampton|Aston Villa,2022/23,True,True,False
+2022/23|West Ham|Everton,2022/23,True,True,False
+2022/23|Arsenal|Man United,2022/23,True,True,False
+2022/23|Leeds|Brentford,2022/23,True,True,False
+2022/23|Man City|Wolves,2022/23,True,True,False
+2022/23|Fulham|Tottenham,2022/23,True,True,False
+2022/23|Chelsea|Fulham,2022/23,True,True,False
+2022/23|Aston Villa|Leicester,2022/23,True,True,False
+2022/23|Brentford|Southampton,2022/23,True,True,False
+2022/23|Brighton|Bournemouth,2022/23,True,True,False
+2022/23|Everton|Arsenal,2022/23,True,True,False
+2022/23|Man United|Crystal Palace,2022/23,True,True,False
+2022/23|Newcastle|West Ham,2022/23,True,True,False
+2022/23|Wolves|Liverpool,2022/23,True,True,False
+2022/23|Nott'm Forest|Leeds,2022/23,True,True,False
+2022/23|Tottenham|Man City,2022/23,True,True,False
+2022/23|Man United|Leeds,2022/23,True,True,False
+2022/23|Arsenal|Brentford,2022/23,True,True,False
+2022/23|Bournemouth|Newcastle,2022/23,True,True,False
+2022/23|Crystal Palace|Brighton,2022/23,True,True,False
+2022/23|Fulham|Nott'm Forest,2022/23,True,True,False
+2022/23|Leicester|Tottenham,2022/23,True,True,False
+2022/23|Southampton|Wolves,2022/23,True,True,False
+2022/23|West Ham|Chelsea,2022/23,True,True,False
+2022/23|Leeds|Man United,2022/23,True,True,False
+2022/23|Man City|Aston Villa,2022/23,True,True,False
+2022/23|Liverpool|Everton,2022/23,True,True,False
+2022/23|Arsenal|Man City,2022/23,True,True,False
+2022/23|Aston Villa|Arsenal,2022/23,True,True,False
+2022/23|Brentford|Crystal Palace,2022/23,True,True,False
+2022/23|Brighton|Fulham,2022/23,True,True,False
+2022/23|Chelsea|Southampton,2022/23,True,True,False
+2022/23|Everton|Leeds,2022/23,True,True,False
+2022/23|Newcastle|Liverpool,2022/23,True,True,False
+2022/23|Nott'm Forest|Man City,2022/23,True,True,False
+2022/23|Wolves|Bournemouth,2022/23,True,True,False
+2022/23|Man United|Leicester,2022/23,True,True,False
+2022/23|Tottenham|West Ham,2022/23,True,True,False
+2022/23|Fulham|Wolves,2022/23,True,True,False
+2022/23|Bournemouth|Man City,2022/23,True,True,False
+2022/23|Crystal Palace|Liverpool,2022/23,True,True,False
+2022/23|Everton|Aston Villa,2022/23,True,True,False
+2022/23|Leeds|Southampton,2022/23,True,True,False
+2022/23|Leicester|Arsenal,2022/23,True,True,False
+2022/23|West Ham|Nott'm Forest,2022/23,True,True,False
+2022/23|Tottenham|Chelsea,2022/23,True,True,False
+2022/23|Arsenal|Everton,2022/23,True,True,False
+2022/23|Liverpool|Wolves,2022/23,True,True,False
+2022/23|Arsenal|Bournemouth,2022/23,True,True,False
+2022/23|Aston Villa|Crystal Palace,2022/23,True,True,False
+2022/23|Brighton|West Ham,2022/23,True,True,False
+2022/23|Chelsea|Leeds,2022/23,True,True,False
+2022/23|Man City|Newcastle,2022/23,True,True,False
+2022/23|Southampton|Leicester,2022/23,True,True,False
+2022/23|Wolves|Tottenham,2022/23,True,True,False
+2022/23|Liverpool|Man United,2022/23,True,True,False
+2022/23|Nott'm Forest|Everton,2022/23,True,True,False
+2022/23|Brentford|Fulham,2022/23,True,True,False
+2022/23|Bournemouth|Liverpool,2022/23,True,True,False
+2022/23|Crystal Palace|Man City,2022/23,True,True,False
+2022/23|Everton|Brentford,2022/23,True,True,False
+2022/23|Leeds|Brighton,2022/23,True,True,False
+2022/23|Leicester|Chelsea,2022/23,True,True,False
+2022/23|Tottenham|Nott'm Forest,2022/23,True,True,False
+2022/23|Fulham|Arsenal,2022/23,True,True,False
+2022/23|Man United|Southampton,2022/23,True,True,False
+2022/23|Newcastle|Wolves,2022/23,True,True,False
+2022/23|West Ham|Aston Villa,2022/23,True,True,False
+2022/23|Brighton|Crystal Palace,2022/23,True,True,False
+2022/23|Southampton|Brentford,2022/23,True,True,False
+2022/23|Nott'm Forest|Newcastle,2022/23,True,True,False
+2022/23|Aston Villa|Bournemouth,2022/23,True,True,False
+2022/23|Brentford|Leicester,2022/23,True,True,False
+2022/23|Chelsea|Everton,2022/23,True,True,False
+2022/23|Southampton|Tottenham,2022/23,True,True,False
+2022/23|Wolves|Leeds,2022/23,True,True,False
+2022/23|Arsenal|Crystal Palace,2022/23,True,True,False
+2022/23|Arsenal|Leeds,2022/23,True,True,False
+2022/23|Bournemouth|Fulham,2022/23,True,True,False
+2022/23|Brighton|Brentford,2022/23,True,True,False
+2022/23|Chelsea|Aston Villa,2022/23,True,True,False
+2022/23|Crystal Palace|Leicester,2022/23,True,True,False
+2022/23|Man City|Liverpool,2022/23,True,True,False
+2022/23|Nott'm Forest|Wolves,2022/23,True,True,False
+2022/23|Newcastle|Man United,2022/23,True,True,False
+2022/23|West Ham|Southampton,2022/23,True,True,False
+2022/23|Everton|Tottenham,2022/23,True,True,False
+2022/23|Bournemouth|Brighton,2022/23,True,True,False
+2022/23|Chelsea|Liverpool,2022/23,True,True,False
+2022/23|Leeds|Nott'm Forest,2022/23,True,True,False
+2022/23|Leicester|Aston Villa,2022/23,True,True,False
+2022/23|Man United|Brentford,2022/23,True,True,False
+2022/23|West Ham|Newcastle,2022/23,True,True,False
+2022/23|Aston Villa|Nott'm Forest,2022/23,True,True,False
+2022/23|Brentford|Newcastle,2022/23,True,True,False
+2022/23|Fulham|West Ham,2022/23,True,True,False
+2022/23|Leicester|Bournemouth,2022/23,True,True,False
+2022/23|Man United|Everton,2022/23,True,True,False
+2022/23|Southampton|Man City,2022/23,True,True,False
+2022/23|Tottenham|Brighton,2022/23,True,True,False
+2022/23|Wolves|Chelsea,2022/23,True,True,False
+2022/23|Leeds|Crystal Palace,2022/23,True,True,False
+2022/23|Liverpool|Arsenal,2022/23,True,True,False
+2022/23|Aston Villa|Newcastle,2022/23,True,True,False
+2022/23|Chelsea|Brighton,2022/23,True,True,False
+2022/23|Everton|Fulham,2022/23,True,True,False
+2022/23|Man City|Leicester,2022/23,True,True,False
+2022/23|Southampton|Crystal Palace,2022/23,True,True,False
+2022/23|Tottenham|Bournemouth,2022/23,True,True,False
+2022/23|Wolves|Brentford,2022/23,True,True,False
+2022/23|Nott'm Forest|Man United,2022/23,True,True,False
+2022/23|West Ham|Arsenal,2022/23,True,True,False
+2022/23|Leeds|Liverpool,2022/23,True,True,False
+2022/23|Arsenal|Southampton,2022/23,True,True,False
+2022/23|Brentford|Aston Villa,2022/23,True,True,False
+2022/23|Crystal Palace|Everton,2022/23,True,True,False
+2022/23|Fulham|Leeds,2022/23,True,True,False
+2022/23|Leicester|Wolves,2022/23,True,True,False
+2022/23|Liverpool|Nott'm Forest,2022/23,True,True,False
+2022/23|Bournemouth|West Ham,2022/23,True,True,False
+2022/23|Newcastle|Tottenham,2022/23,True,True,False
+2022/23|Aston Villa|Fulham,2022/23,True,True,False
+2022/23|Leeds|Leicester,2022/23,True,True,False
+2022/23|Wolves|Crystal Palace,2022/23,True,True,False
+2022/23|Chelsea|Brentford,2022/23,True,True,False
+2022/23|Man City|Arsenal,2022/23,True,True,False
+2022/23|Nott'm Forest|Brighton,2022/23,True,True,False
+2022/23|West Ham|Liverpool,2022/23,True,True,False
+2022/23|Everton|Newcastle,2022/23,True,True,False
+2022/23|Southampton|Bournemouth,2022/23,True,True,False
+2022/23|Tottenham|Man United,2022/23,True,True,False
+2022/23|Brentford|Nott'm Forest,2022/23,True,True,False
+2022/23|Brighton|Wolves,2022/23,True,True,False
+2022/23|Crystal Palace|West Ham,2022/23,True,True,False
+2022/23|Bournemouth|Leeds,2022/23,True,True,False
+2022/23|Fulham|Man City,2022/23,True,True,False
+2022/23|Liverpool|Tottenham,2022/23,True,True,False
+2022/23|Man United|Aston Villa,2022/23,True,True,False
+2022/23|Newcastle|Southampton,2022/23,True,True,False
+2022/23|Leicester|Everton,2022/23,True,True,False
+2022/23|Arsenal|Chelsea,2022/23,True,True,False
+2022/23|Liverpool|Fulham,2022/23,True,True,False
+2022/23|Man City|West Ham,2022/23,True,True,False
+2022/23|Brighton|Man United,2022/23,True,True,False
+2022/23|Bournemouth|Chelsea,2022/23,True,True,False
+2022/23|Liverpool|Brentford,2022/23,True,True,False
+2022/23|Man City|Leeds,2022/23,True,True,False
+2022/23|Tottenham|Crystal Palace,2022/23,True,True,False
+2022/23|Wolves|Aston Villa,2022/23,True,True,False
+2022/23|Newcastle|Arsenal,2022/23,True,True,False
+2022/23|West Ham|Man United,2022/23,True,True,False
+2022/23|Brighton|Everton,2022/23,True,True,False
+2022/23|Fulham|Leicester,2022/23,True,True,False
+2022/23|Nott'm Forest|Southampton,2022/23,True,True,False
+2022/23|Aston Villa|Tottenham,2022/23,True,True,False
+2022/23|Chelsea|Nott'm Forest,2022/23,True,True,False
+2022/23|Crystal Palace|Bournemouth,2022/23,True,True,False
+2022/23|Leeds|Newcastle,2022/23,True,True,False
+2022/23|Man United|Wolves,2022/23,True,True,False
+2022/23|Southampton|Fulham,2022/23,True,True,False
+2022/23|Arsenal|Brighton,2022/23,True,True,False
+2022/23|Brentford|West Ham,2022/23,True,True,False
+2022/23|Everton|Man City,2022/23,True,True,False
+2022/23|Leicester|Liverpool,2022/23,True,True,False
+2022/23|Newcastle|Brighton,2022/23,True,True,False
+2022/23|Bournemouth|Man United,2022/23,True,True,False
+2022/23|Fulham|Crystal Palace,2022/23,True,True,False
+2022/23|Liverpool|Aston Villa,2022/23,True,True,False
+2022/23|Nott'm Forest|Arsenal,2022/23,True,True,False
+2022/23|Tottenham|Brentford,2022/23,True,True,False
+2022/23|Wolves|Everton,2022/23,True,True,False
+2022/23|Brighton|Southampton,2022/23,True,True,False
+2022/23|Man City|Chelsea,2022/23,True,True,False
+2022/23|West Ham|Leeds,2022/23,True,True,False
+2022/23|Newcastle|Leicester,2022/23,True,True,False
+2022/23|Brighton|Man City,2022/23,True,True,False
+2022/23|Man United|Chelsea,2022/23,True,True,False
+2022/23|Arsenal|Wolves,2022/23,True,True,False
+2022/23|Aston Villa|Brighton,2022/23,True,True,False
+2022/23|Brentford|Man City,2022/23,True,True,False
+2022/23|Chelsea|Newcastle,2022/23,True,True,False
+2022/23|Crystal Palace|Nott'm Forest,2022/23,True,True,False
+2022/23|Everton|Bournemouth,2022/23,True,True,False
+2022/23|Leeds|Tottenham,2022/23,True,True,False
+2022/23|Leicester|West Ham,2022/23,True,True,False
+2022/23|Man United|Fulham,2022/23,True,True,False
+2022/23|Southampton|Liverpool,2022/23,True,True,False
+2023/24|Burnley|Man City,2023/24,False,False,False
+2023/24|Arsenal|Nott'm Forest,2023/24,True,True,False
+2023/24|Bournemouth|West Ham,2023/24,True,True,False
+2023/24|Brighton|Luton,2023/24,False,False,False
+2023/24|Everton|Fulham,2023/24,True,True,False
+2023/24|Newcastle|Aston Villa,2023/24,True,True,False
+2023/24|Sheffield United|Crystal Palace,2023/24,False,False,False
+2023/24|Brentford|Tottenham,2023/24,True,True,False
+2023/24|Chelsea|Liverpool,2023/24,True,True,False
+2023/24|Man United|Wolves,2023/24,True,True,False
+2023/24|Nott'm Forest|Sheffield United,2023/24,True,True,False
+2023/24|Fulham|Brentford,2023/24,True,True,False
+2023/24|Liverpool|Bournemouth,2023/24,True,True,False
+2023/24|Man City|Newcastle,2023/24,True,True,False
+2023/24|Tottenham|Man United,2023/24,True,True,False
+2023/24|Wolves|Brighton,2023/24,True,True,False
+2023/24|Aston Villa|Everton,2023/24,True,True,False
+2023/24|West Ham|Chelsea,2023/24,True,True,False
+2023/24|Crystal Palace|Arsenal,2023/24,True,True,False
+2023/24|Chelsea|Luton,2023/24,True,True,False
+2023/24|Arsenal|Fulham,2023/24,True,True,False
+2023/24|Bournemouth|Tottenham,2023/24,True,True,False
+2023/24|Brentford|Crystal Palace,2023/24,True,True,False
+2023/24|Brighton|West Ham,2023/24,True,True,False
+2023/24|Everton|Wolves,2023/24,True,True,False
+2023/24|Man United|Nott'm Forest,2023/24,True,True,False
+2023/24|Burnley|Aston Villa,2023/24,True,True,False
+2023/24|Newcastle|Liverpool,2023/24,True,True,False
+2023/24|Sheffield United|Man City,2023/24,True,True,False
+2023/24|Luton|West Ham,2023/24,True,True,False
+2023/24|Brentford|Bournemouth,2023/24,True,True,False
+2023/24|Brighton|Newcastle,2023/24,True,True,False
+2023/24|Burnley|Tottenham,2023/24,True,True,False
+2023/24|Chelsea|Nott'm Forest,2023/24,True,True,False
+2023/24|Man City|Fulham,2023/24,True,True,False
+2023/24|Sheffield United|Everton,2023/24,True,True,False
+2023/24|Arsenal|Man United,2023/24,True,True,False
+2023/24|Crystal Palace|Wolves,2023/24,True,True,False
+2023/24|Liverpool|Aston Villa,2023/24,True,True,False
+2023/24|Aston Villa|Crystal Palace,2023/24,True,True,False
+2023/24|Fulham|Luton,2023/24,True,True,False
+2023/24|Man United|Brighton,2023/24,True,True,False
+2023/24|Newcastle|Brentford,2023/24,True,True,False
+2023/24|Tottenham|Sheffield United,2023/24,True,True,False
+2023/24|West Ham|Man City,2023/24,True,True,False
+2023/24|Wolves|Liverpool,2023/24,True,True,False
+2023/24|Bournemouth|Chelsea,2023/24,True,True,False
+2023/24|Everton|Arsenal,2023/24,True,True,False
+2023/24|Nott'm Forest|Burnley,2023/24,True,True,False
+2023/24|Brentford|Everton,2023/24,True,True,False
+2023/24|Burnley|Man United,2023/24,True,True,False
+2023/24|Crystal Palace|Fulham,2023/24,True,True,False
+2023/24|Luton|Wolves,2023/24,True,True,False
+2023/24|Man City|Nott'm Forest,2023/24,True,True,False
+2023/24|Arsenal|Tottenham,2023/24,True,True,False
+2023/24|Brighton|Bournemouth,2023/24,True,True,False
+2023/24|Chelsea|Aston Villa,2023/24,True,True,False
+2023/24|Liverpool|West Ham,2023/24,True,True,False
+2023/24|Sheffield United|Newcastle,2023/24,True,True,False
+2023/24|Aston Villa|Brighton,2023/24,True,True,False
+2023/24|Bournemouth|Arsenal,2023/24,True,True,False
+2023/24|Everton|Luton,2023/24,True,True,False
+2023/24|Man United|Crystal Palace,2023/24,True,True,False
+2023/24|Newcastle|Burnley,2023/24,True,True,False
+2023/24|Tottenham|Liverpool,2023/24,True,True,False
+2023/24|West Ham|Sheffield United,2023/24,True,True,False
+2023/24|Wolves|Man City,2023/24,True,True,False
+2023/24|Nott'm Forest|Brentford,2023/24,True,True,False
+2023/24|Fulham|Chelsea,2023/24,True,True,False
+2023/24|Luton|Burnley,2023/24,True,True,False
+2023/24|Burnley|Chelsea,2023/24,True,True,False
+2023/24|Crystal Palace|Nott'm Forest,2023/24,True,True,False
+2023/24|Everton|Bournemouth,2023/24,True,True,False
+2023/24|Fulham|Sheffield United,2023/24,True,True,False
+2023/24|Luton|Tottenham,2023/24,True,True,False
+2023/24|Man United|Brentford,2023/24,True,True,False
+2023/24|Arsenal|Man City,2023/24,True,True,False
+2023/24|Brighton|Liverpool,2023/24,True,True,False
+2023/24|West Ham|Newcastle,2023/24,True,True,False
+2023/24|Wolves|Aston Villa,2023/24,True,True,False
+2023/24|Bournemouth|Wolves,2023/24,True,True,False
+2023/24|Brentford|Burnley,2023/24,True,True,False
+2023/24|Chelsea|Arsenal,2023/24,True,True,False
+2023/24|Liverpool|Everton,2023/24,True,True,False
+2023/24|Man City|Brighton,2023/24,True,True,False
+2023/24|Newcastle|Crystal Palace,2023/24,True,True,False
+2023/24|Nott'm Forest|Luton,2023/24,True,True,False
+2023/24|Sheffield United|Man United,2023/24,True,True,False
+2023/24|Aston Villa|West Ham,2023/24,True,True,False
+2023/24|Tottenham|Fulham,2023/24,True,True,False
+2023/24|Crystal Palace|Tottenham,2023/24,True,True,False
+2023/24|Arsenal|Sheffield United,2023/24,True,True,False
+2023/24|Bournemouth|Burnley,2023/24,True,True,False
+2023/24|Chelsea|Brentford,2023/24,True,True,False
+2023/24|Wolves|Newcastle,2023/24,True,True,False
+2023/24|Aston Villa|Luton,2023/24,True,True,False
+2023/24|Brighton|Fulham,2023/24,True,True,False
+2023/24|Liverpool|Nott'm Forest,2023/24,True,True,False
+2023/24|Man United|Man City,2023/24,True,True,False
+2023/24|West Ham|Everton,2023/24,True,True,False
+2023/24|Brentford|West Ham,2023/24,True,True,False
+2023/24|Burnley|Crystal Palace,2023/24,True,True,False
+2023/24|Everton|Brighton,2023/24,True,True,False
+2023/24|Fulham|Man United,2023/24,True,True,False
+2023/24|Man City|Bournemouth,2023/24,True,True,False
+2023/24|Newcastle|Arsenal,2023/24,True,True,False
+2023/24|Sheffield United|Wolves,2023/24,True,True,False
+2023/24|Luton|Liverpool,2023/24,True,True,False
+2023/24|Nott'm Forest|Aston Villa,2023/24,True,True,False
+2023/24|Tottenham|Chelsea,2023/24,True,True,False
+2023/24|Arsenal|Burnley,2023/24,True,True,False
+2023/24|Bournemouth|Newcastle,2023/24,True,True,False
+2023/24|Crystal Palace|Everton,2023/24,True,True,False
+2023/24|Man United|Luton,2023/24,True,True,False
+2023/24|Wolves|Tottenham,2023/24,True,True,False
+2023/24|Aston Villa|Fulham,2023/24,True,True,False
+2023/24|Brighton|Sheffield United,2023/24,True,True,False
+2023/24|Chelsea|Man City,2023/24,True,True,False
+2023/24|Liverpool|Brentford,2023/24,True,True,False
+2023/24|West Ham|Nott'm Forest,2023/24,True,True,False
+2023/24|Brentford|Arsenal,2023/24,True,True,False
+2023/24|Burnley|West Ham,2023/24,True,True,False
+2023/24|Luton|Crystal Palace,2023/24,True,True,False
+2023/24|Man City|Liverpool,2023/24,True,True,False
+2023/24|Newcastle|Chelsea,2023/24,True,True,False
+2023/24|Nott'm Forest|Brighton,2023/24,True,True,False
+2023/24|Sheffield United|Bournemouth,2023/24,True,True,False
+2023/24|Everton|Man United,2023/24,True,True,False
+2023/24|Tottenham|Aston Villa,2023/24,True,True,False
+2023/24|Fulham|Wolves,2023/24,True,True,False
+2023/24|Arsenal|Wolves,2023/24,True,True,False
+2023/24|Brentford|Luton,2023/24,True,True,False
+2023/24|Burnley|Sheffield United,2023/24,True,True,False
+2023/24|Newcastle|Man United,2023/24,True,True,False
+2023/24|Nott'm Forest|Everton,2023/24,True,True,False
+2023/24|Bournemouth|Aston Villa,2023/24,True,True,False
+2023/24|Chelsea|Brighton,2023/24,True,True,False
+2023/24|Liverpool|Fulham,2023/24,True,True,False
+2023/24|Man City|Tottenham,2023/24,True,True,False
+2023/24|West Ham|Crystal Palace,2023/24,True,True,False
+2023/24|Luton|Arsenal,2023/24,True,True,False
+2023/24|Wolves|Burnley,2023/24,True,True,False
+2023/24|Aston Villa|Man City,2023/24,True,True,False
+2023/24|Brighton|Brentford,2023/24,True,True,False
+2023/24|Crystal Palace|Bournemouth,2023/24,True,True,False
+2023/24|Fulham|Nott'm Forest,2023/24,True,True,False
+2023/24|Man United|Chelsea,2023/24,True,True,False
+2023/24|Sheffield United|Liverpool,2023/24,True,True,False
+2023/24|Everton|Newcastle,2023/24,True,True,False
+2023/24|Tottenham|West Ham,2023/24,True,True,False
+2023/24|Aston Villa|Arsenal,2023/24,True,True,False
+2023/24|Brighton|Burnley,2023/24,True,True,False
+2023/24|Crystal Palace|Liverpool,2023/24,True,True,False
+2023/24|Man United|Bournemouth,2023/24,True,True,False
+2023/24|Sheffield United|Brentford,2023/24,True,True,False
+2023/24|Wolves|Nott'm Forest,2023/24,True,True,False
+2023/24|Everton|Chelsea,2023/24,True,True,False
+2023/24|Fulham|West Ham,2023/24,True,True,False
+2023/24|Luton|Man City,2023/24,True,True,False
+2023/24|Tottenham|Newcastle,2023/24,True,True,False
+2023/24|Nott'm Forest|Tottenham,2023/24,True,True,False
+2023/24|Burnley|Everton,2023/24,True,True,False
+2023/24|Chelsea|Sheffield United,2023/24,True,True,False
+2023/24|Man City|Crystal Palace,2023/24,True,True,False
+2023/24|Newcastle|Fulham,2023/24,True,True,False
+2023/24|Arsenal|Brighton,2023/24,True,True,False
+2023/24|Brentford|Aston Villa,2023/24,True,True,False
+2023/24|Liverpool|Man United,2023/24,True,True,False
+2023/24|West Ham|Wolves,2023/24,True,True,False
+2023/24|Crystal Palace|Brighton,2023/24,True,True,False
+2023/24|Aston Villa|Sheffield United,2023/24,True,True,False
+2023/24|Fulham|Burnley,2023/24,True,True,False
+2023/24|Liverpool|Arsenal,2023/24,True,True,False
+2023/24|Luton|Newcastle,2023/24,True,True,False
+2023/24|Nott'm Forest|Bournemouth,2023/24,True,True,False
+2023/24|Tottenham|Everton,2023/24,True,True,False
+2023/24|West Ham|Man United,2023/24,True,True,False
+2023/24|Wolves|Chelsea,2023/24,True,True,False
+2023/24|Bournemouth|Fulham,2023/24,True,True,False
+2023/24|Burnley|Liverpool,2023/24,True,True,False
+2023/24|Man United|Aston Villa,2023/24,True,True,False
+2023/24|Newcastle|Nott'm Forest,2023/24,True,True,False
+2023/24|Sheffield United|Luton,2023/24,True,True,False
+2023/24|Brentford|Wolves,2023/24,True,True,False
+2023/24|Chelsea|Crystal Palace,2023/24,True,True,False
+2023/24|Everton|Man City,2023/24,True,True,False
+2023/24|Arsenal|West Ham,2023/24,True,True,False
+2023/24|Brighton|Tottenham,2023/24,True,True,False
+2023/24|Aston Villa|Burnley,2023/24,True,True,False
+2023/24|Crystal Palace|Brentford,2023/24,True,True,False
+2023/24|Luton|Chelsea,2023/24,True,True,False
+2023/24|Man City|Sheffield United,2023/24,True,True,False
+2023/24|Nott'm Forest|Man United,2023/24,True,True,False
+2023/24|Wolves|Everton,2023/24,True,True,False
+2023/24|Fulham|Arsenal,2023/24,True,True,False
+2023/24|Tottenham|Bournemouth,2023/24,True,True,False
+2023/24|Liverpool|Newcastle,2023/24,True,True,False
+2023/24|West Ham|Brighton,2023/24,True,True,False
+2023/24|Burnley|Luton,2023/24,True,True,False
+2023/24|Chelsea|Fulham,2023/24,True,True,False
+2023/24|Newcastle|Man City,2023/24,True,True,False
+2023/24|Everton|Aston Villa,2023/24,True,True,False
+2023/24|Man United|Tottenham,2023/24,True,True,False
+2023/24|Arsenal|Crystal Palace,2023/24,True,True,False
+2023/24|Brentford|Nott'm Forest,2023/24,True,True,False
+2023/24|Bournemouth|Liverpool,2023/24,True,True,False
+2023/24|Sheffield United|West Ham,2023/24,True,True,False
+2023/24|Brighton|Wolves,2023/24,True,True,False
+2023/24|Aston Villa|Newcastle,2023/24,True,True,False
+2023/24|Crystal Palace|Sheffield United,2023/24,True,True,False
+2023/24|Fulham|Everton,2023/24,True,True,False
+2023/24|Luton|Brighton,2023/24,True,True,False
+2023/24|Nott'm Forest|Arsenal,2023/24,True,True,False
+2023/24|Liverpool|Chelsea,2023/24,True,True,False
+2023/24|Man City|Burnley,2023/24,True,True,False
+2023/24|Tottenham|Brentford,2023/24,True,True,False
+2023/24|West Ham|Bournemouth,2023/24,True,True,False
+2023/24|Wolves|Man United,2023/24,True,True,False
+2023/24|Brighton|Crystal Palace,2023/24,True,True,False
+2023/24|Burnley|Fulham,2023/24,True,True,False
+2023/24|Everton|Tottenham,2023/24,True,True,False
+2023/24|Newcastle|Luton,2023/24,True,True,False
+2023/24|Sheffield United|Aston Villa,2023/24,True,True,False
+2023/24|Arsenal|Liverpool,2023/24,True,True,False
+2023/24|Bournemouth|Nott'm Forest,2023/24,True,True,False
+2023/24|Chelsea|Wolves,2023/24,True,True,False
+2023/24|Man United|West Ham,2023/24,True,True,False
+2023/24|Brentford|Man City,2023/24,True,True,False
+2023/24|Fulham|Bournemouth,2023/24,True,True,False
+2023/24|Liverpool|Burnley,2023/24,True,True,False
+2023/24|Luton|Sheffield United,2023/24,True,True,False
+2023/24|Man City|Everton,2023/24,True,True,False
+2023/24|Nott'm Forest|Newcastle,2023/24,True,True,False
+2023/24|Tottenham|Brighton,2023/24,True,True,False
+2023/24|Wolves|Brentford,2023/24,True,True,False
+2023/24|Aston Villa|Man United,2023/24,True,True,False
+2023/24|West Ham|Arsenal,2023/24,True,True,False
+2023/24|Crystal Palace|Chelsea,2023/24,True,True,False
+2023/24|Brentford|Liverpool,2023/24,True,True,False
+2023/24|Burnley|Arsenal,2023/24,True,True,False
+2023/24|Fulham|Aston Villa,2023/24,True,True,False
+2023/24|Man City|Chelsea,2023/24,True,True,False
+2023/24|Newcastle|Bournemouth,2023/24,True,True,False
+2023/24|Nott'm Forest|West Ham,2023/24,True,True,False
+2023/24|Tottenham|Wolves,2023/24,True,True,False
+2023/24|Luton|Man United,2023/24,True,True,False
+2023/24|Sheffield United|Brighton,2023/24,True,True,False
+2023/24|Everton|Crystal Palace,2023/24,True,True,False
+2023/24|Man City|Brentford,2023/24,True,True,False
+2023/24|Liverpool|Luton,2023/24,True,True,False
+2023/24|Arsenal|Newcastle,2023/24,True,True,False
+2023/24|Aston Villa|Nott'm Forest,2023/24,True,True,False
+2023/24|Bournemouth|Man City,2023/24,True,True,False
+2023/24|Brighton|Everton,2023/24,True,True,False
+2023/24|Crystal Palace|Burnley,2023/24,True,True,False
+2023/24|Man United|Fulham,2023/24,True,True,False
+2023/24|Wolves|Sheffield United,2023/24,True,True,False
+2023/24|West Ham|Brentford,2023/24,True,True,False
+2023/24|Brentford|Chelsea,2023/24,True,True,False
+2023/24|Everton|West Ham,2023/24,True,True,False
+2023/24|Fulham|Brighton,2023/24,True,True,False
+2023/24|Luton|Aston Villa,2023/24,True,True,False
+2023/24|Newcastle|Wolves,2023/24,True,True,False
+2023/24|Nott'm Forest|Liverpool,2023/24,True,True,False
+2023/24|Tottenham|Crystal Palace,2023/24,True,True,False
+2023/24|Burnley|Bournemouth,2023/24,True,True,False
+2023/24|Man City|Man United,2023/24,True,True,False
+2023/24|Sheffield United|Arsenal,2023/24,True,True,False
+2023/24|Arsenal|Brentford,2023/24,True,True,False
+2023/24|Bournemouth|Sheffield United,2023/24,True,True,False
+2023/24|Crystal Palace|Luton,2023/24,True,True,False
+2023/24|Man United|Everton,2023/24,True,True,False
+2023/24|Wolves|Fulham,2023/24,True,True,False
+2023/24|Aston Villa|Tottenham,2023/24,True,True,False
+2023/24|Brighton|Nott'm Forest,2023/24,True,True,False
+2023/24|Liverpool|Man City,2023/24,True,True,False
+2023/24|West Ham|Burnley,2023/24,True,True,False
+2023/24|Chelsea|Newcastle,2023/24,True,True,False
+2023/24|Bournemouth|Luton,2023/24,True,True,False
+2023/24|Burnley|Brentford,2023/24,True,True,False
+2023/24|Fulham|Tottenham,2023/24,True,True,False
+2023/24|Luton|Nott'm Forest,2023/24,True,True,False
+2023/24|West Ham|Aston Villa,2023/24,True,True,False
+2023/24|Aston Villa|Wolves,2023/24,True,True,False
+2023/24|Bournemouth|Everton,2023/24,True,True,False
+2023/24|Brentford|Man United,2023/24,True,True,False
+2023/24|Chelsea|Burnley,2023/24,True,True,False
+2023/24|Newcastle|West Ham,2023/24,True,True,False
+2023/24|Nott'm Forest|Crystal Palace,2023/24,True,True,False
+2023/24|Sheffield United|Fulham,2023/24,True,True,False
+2023/24|Tottenham|Luton,2023/24,True,True,False
+2023/24|Liverpool|Brighton,2023/24,True,True,False
+2023/24|Man City|Arsenal,2023/24,True,True,False
+2023/24|Bournemouth|Crystal Palace,2023/24,True,True,False
+2023/24|Burnley|Wolves,2023/24,True,True,False
+2023/24|Newcastle|Everton,2023/24,True,True,False
+2023/24|Nott'm Forest|Fulham,2023/24,True,True,False
+2023/24|West Ham|Tottenham,2023/24,True,True,False
+2023/24|Arsenal|Luton,2023/24,True,True,False
+2023/24|Brentford|Brighton,2023/24,True,True,False
+2023/24|Man City|Aston Villa,2023/24,True,True,False
+2023/24|Chelsea|Man United,2023/24,True,True,False
+2023/24|Liverpool|Sheffield United,2023/24,True,True,False
+2023/24|Aston Villa|Brentford,2023/24,True,True,False
+2023/24|Brighton|Arsenal,2023/24,True,True,False
+2023/24|Crystal Palace|Man City,2023/24,True,True,False
+2023/24|Everton|Burnley,2023/24,True,True,False
+2023/24|Fulham|Newcastle,2023/24,True,True,False
+2023/24|Luton|Bournemouth,2023/24,True,True,False
+2023/24|Wolves|West Ham,2023/24,True,True,False
+2023/24|Man United|Liverpool,2023/24,True,True,False
+2023/24|Sheffield United|Chelsea,2023/24,True,True,False
+2023/24|Tottenham|Nott'm Forest,2023/24,True,True,False
+2023/24|Bournemouth|Man United,2023/24,True,True,False
+2023/24|Brentford|Sheffield United,2023/24,True,True,False
+2023/24|Burnley|Brighton,2023/24,True,True,False
+2023/24|Man City|Luton,2023/24,True,True,False
+2023/24|Newcastle|Tottenham,2023/24,True,True,False
+2023/24|Nott'm Forest|Wolves,2023/24,True,True,False
+2023/24|Arsenal|Aston Villa,2023/24,True,True,False
+2023/24|Liverpool|Crystal Palace,2023/24,True,True,False
+2023/24|West Ham|Fulham,2023/24,True,True,False
+2023/24|Chelsea|Everton,2023/24,True,True,False
+2023/24|Luton|Brentford,2023/24,True,True,False
+2023/24|Sheffield United|Burnley,2023/24,True,True,False
+2023/24|Wolves|Arsenal,2023/24,True,True,False
+2023/24|Aston Villa|Bournemouth,2023/24,True,True,False
+2023/24|Crystal Palace|West Ham,2023/24,True,True,False
+2023/24|Everton|Nott'm Forest,2023/24,True,True,False
+2023/24|Fulham|Liverpool,2023/24,True,True,False
+2023/24|Arsenal|Chelsea,2023/24,True,True,False
+2023/24|Crystal Palace|Newcastle,2023/24,True,True,False
+2023/24|Everton|Liverpool,2023/24,True,True,False
+2023/24|Man United|Sheffield United,2023/24,True,True,False
+2023/24|Wolves|Bournemouth,2023/24,True,True,False
+2023/24|Brighton|Man City,2023/24,True,True,False
+2023/24|Aston Villa|Chelsea,2023/24,True,True,False
+2023/24|Everton|Brentford,2023/24,True,True,False
+2023/24|Fulham|Crystal Palace,2023/24,True,True,False
+2023/24|Man United|Burnley,2023/24,True,True,False
+2023/24|Newcastle|Sheffield United,2023/24,True,True,False
+2023/24|West Ham|Liverpool,2023/24,True,True,False
+2023/24|Wolves|Luton,2023/24,True,True,False
+2023/24|Bournemouth|Brighton,2023/24,True,True,False
+2023/24|Nott'm Forest|Man City,2023/24,True,True,False
+2023/24|Tottenham|Arsenal,2023/24,True,True,False
+2023/24|Chelsea|Tottenham,2023/24,True,True,False
+2023/24|Luton|Everton,2023/24,True,True,False
+2023/24|Arsenal|Bournemouth,2023/24,True,True,False
+2023/24|Brentford|Fulham,2023/24,True,True,False
+2023/24|Burnley|Newcastle,2023/24,True,True,False
+2023/24|Man City|Wolves,2023/24,True,True,False
+2023/24|Sheffield United|Nott'm Forest,2023/24,True,True,False
+2023/24|Brighton|Aston Villa,2023/24,True,True,False
+2023/24|Chelsea|West Ham,2023/24,True,True,False
+2023/24|Liverpool|Tottenham,2023/24,True,True,False
+2023/24|Crystal Palace|Man United,2023/24,True,True,False
+2023/24|Bournemouth|Brentford,2023/24,True,True,False
+2023/24|Everton|Sheffield United,2023/24,True,True,False
+2023/24|Fulham|Man City,2023/24,True,True,False
+2023/24|Newcastle|Brighton,2023/24,True,True,False
+2023/24|Nott'm Forest|Chelsea,2023/24,True,True,False
+2023/24|Tottenham|Burnley,2023/24,True,True,False
+2023/24|West Ham|Luton,2023/24,True,True,False
+2023/24|Wolves|Crystal Palace,2023/24,True,True,False
+2023/24|Man United|Arsenal,2023/24,True,True,False
+2023/24|Aston Villa|Liverpool,2023/24,True,True,False
+2023/24|Tottenham|Man City,2023/24,True,True,False
+2023/24|Brighton|Chelsea,2023/24,True,True,False
+2023/24|Man United|Newcastle,2023/24,True,True,False
+2023/24|Arsenal|Everton,2023/24,True,True,False
+2023/24|Brentford|Newcastle,2023/24,True,True,False
+2023/24|Brighton|Man United,2023/24,True,True,False
+2023/24|Burnley|Nott'm Forest,2023/24,True,True,False
+2023/24|Chelsea|Bournemouth,2023/24,True,True,False
+2023/24|Crystal Palace|Aston Villa,2023/24,True,True,False
+2023/24|Liverpool|Wolves,2023/24,True,True,False
+2023/24|Luton|Fulham,2023/24,True,True,False
+2023/24|Man City|West Ham,2023/24,True,True,False
+2023/24|Sheffield United|Tottenham,2023/24,True,True,False

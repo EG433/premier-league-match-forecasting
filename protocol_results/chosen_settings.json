@@ -1,0 +1,56 @@
+{
+  "plan_id": "719ab1fe06e9218844673cbabda4b42669d7ef011862136f2b8f3e87d94505a9",
+  "plan": {
+    "history_lengths": [
+      5,
+      10
+    ],
+    "seeds": [
+      4380,
+      4381,
+      4382,
+      4383,
+      4384
+    ],
+    "reference_seed": 4380,
+    "hidden_sizes": [
+      8,
+      16
+    ],
+    "learning_rates": [
+      0.001,
+      0.003
+    ],
+    "epochs": 50,
+    "batch_size": 64,
+    "weight_decay": 0.01,
+    "logistic_C": 1.0,
+    "class_order": [
+      "H",
+      "D",
+      "A"
+    ],
+    "selection_metric": "mean full-cohort log loss across all seeds",
+    "tie_break": "smaller hidden size, then smaller learning rate",
+    "test_seasons": [
+      "2024/25",
+      "2025/26"
+    ],
+    "test_refitting": "none, including at the season boundary",
+    "history_policy": "prior calendar dates; carry consecutive PL seasons; reset after absence"
+  },
+  "chosen": [
+    {
+      "length": 5,
+      "hidden_size": 8,
+      "learning_rate": 0.003,
+      "log_loss": 1.0102945667397407
+    },
+    {
+      "length": 10,
+      "hidden_size": 8,
+      "learning_rate": 0.003,
+      "log_loss": 0.996143822078095
+    }
+  ]
+}

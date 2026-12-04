@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scored_seasons": [
+    "2024/25",
+    "2025/26"
+  ],
+  "unique_fixtures": 760,
+  "prediction_rows": 10640,
+  "score_rows_independently_recomputed": 56,
+  "reliability_bins_independently_checked": 1680,
+  "block_interval_rows_independently_checked": 96,
+  "prespecified_seeds": [
+    4380,
+    4381,
+    4382,
+    4383,
+    4384
+  ],
+  "frozen_plan_id": "719ab1fe06e9218844673cbabda4b42669d7ef011862136f2b8f3e87d94505a9",
+  "predictions_sha256": "b8fc0de685880aa399df3c18c302069e5de1bf98cb7fa39a146c23b33082ce42",
+  "verification_only_no_new_predictions": true
+}

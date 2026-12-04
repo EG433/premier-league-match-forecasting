@@ -1,0 +1,49 @@
+PREMIER LEAGUE MATCH FORECASTING
+Final-project presentation script
+
+7 slides, target duration 4:40 including short pauses.
+Spoken word count: 529. At 125 words per minute, allow about 4.2 minutes of speech.
+Rehearse once and check actual duration stays below 5:00.
+
+SLIDE 1 — Research question
+0:00–0:25
+
+Hi, I’m Eric Gu. My project asks how accurately historical match data can predict Premier League match outcomes. I compared logistic regression with a small GRU using the same recent histories. Instead of only picking a winner, I forecast probabilities for a home win, draw, and away win.
+
+SLIDE 2 — Data and forecast timing
+0:25–1:05
+
+I used Football-Data’s 3,800 Premier League matches across ten seasons. One row is one fixture, and the target is its full-time result. The timeline shows the forecasting rule: histories come from earlier dates, I forecast at the start of match day, and the outcome arrives at full time. Each team contributes five or ten previous matches. The seven features describe goals, results, home status, and availability. Short histories receive padding. If either team has no usable history, both models use the same fallback.
+
+SLIDE 3 — How the models use match history
+1:05–1:45
+
+The frequency baseline predicts fixed training proportions. Logistic regression receives 70 or 140 separate lag values, so it already knows match order. The diagram shows the GRU. Each team’s history enters the same shared encoder, reading oldest to newest. I join the two eight-value summaries and convert them into three probabilities. Both learned models use the same fitted scaler within each history length. I kept the GRU small and trained every planned seed rather than selecting a lucky run.
+
+SLIDE 4 — Temporal evaluation and leakage prevention
+1:45–2:30
+
+The temporal order is important. I first fitted through 2021/22 and checked settings on 2022/23. Then I refitted through 2022/23 to check the already-inspected 2023/24 development season, without changing settings. Finally, I trained fresh models through 2023/24 and froze the weights, scalers, and fallback probabilities. Those same artifacts forecast both later seasons. Only histories updated. Each test season contains 380 fixtures, with 377 eligible matches and three identical fallbacks. Both history lengths use the same fixtures.
+
+SLIDE 5 — Mean scores across the test seasons
+2:30–3:20
+
+The graph compares mean log loss, where lower is better. Each point summarizes one season, and GRU points average all five seed scores. The ten-match GRU is lowest in both seasons: 1.0389 versus 1.0539 for logistic in 2024/25, and 1.0476 versus 1.0894 in 2025/26. The table shows the same improvement in Brier score. Log loss penalizes low probability on the actual outcome, while Brier checks errors across all three probabilities. Longer history worsens logistic regression in the second season, so more history does not automatically help.
+
+SLIDE 6 — Probability reliability and uncertainty
+3:20–4:05
+
+I checked calibration by grouping probabilities into ten bins. This table shows the ten-match reference GRU’s most populated draw bin. It predicts about 24.7 percent in both seasons, while observed draw rates are 25.8 and 27.9 percent. Counts show how much evidence supports a bin. Separately, I resampled blocks of weeks with predictions fixed. These intervals use seed 4380, not the five-seed mean. The first crosses zero and is inconclusive. The second stays below zero, giving clearer conditional evidence favoring the GRU.
+
+SLIDE 7 — Conclusion and limitations
+4:05–4:40
+
+The ten-match GRU improved average probability scores in both test seasons, with clearer conditional evidence in 2025/26. The original five-match GRU had not improved on logistic regression in development, so I would not assume a complex model always wins. The features remain basic, the fallback ignores the opponent’s form, and earlier-day availability is assumed. Calendar blocks only approximate dependence. Further model changes should use new future data because I have now inspected both test seasons.
+
+RECORDING AND SUBMISSION
+1. Record the slideshow with clear microphone audio. Use the script in speaker notes, and keep the slides visible and readable.
+2. Watch the full exported recording. Confirm sound is audible and duration is at most 5:00.
+3. Upload the video to a course-approved host. Give the instructor and TAs viewer access, with no permission request required. Public access is optional.
+4. Test playback using an appropriate viewer account or another browser session. Staff-only links must work for the actual staff accounts.
+5. Replace any missing-video text on page one of the paper with a clearly labeled clickable link. Export the PDF, click that link from the PDF, and verify playback and permissions.
+6. Submit the working recording link at the checkpoint. A slide deck or script alone is not the recording.

@@ -1,0 +1,219 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+% Hide the first-page notice for this course draft.
+\makeatletter
+\renewcommand{\@noticestring}{}
+\makeatother
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+
+\title{Premier League Match Outcome Forecasting}
+\author{Eric Gu}
+
+
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This project asks whether recent match histories can help predict Premier League results, and whether a small GRU improves on logistic regression when both models receive the same information. I used 3,800 matches from 2016/17 to 2025/26 and compared five-match and ten-match histories. After choosing GRU settings using earlier seasons, I trained the final models through 2023/24 and evaluated the next two seasons without refitting. I kept all five planned GRU seeds instead of selecting the best run. The ten-match GRU had mean log losses of 1.0389 and 1.0476 in 2024/25 and 2025/26, compared with 1.0539 and 1.0894 for ten-match logistic regression. Its mean Brier score was also lower in both seasons. However, the calendar-block comparison for a fixed reference seed was inconclusive in 2024/25 and clearer in 2025/26. These results support the ten-match GRU in this experiment, while showing why seed variation, calibration, and temporal evaluation matter.
+\end{abstract}
+
+\section{Introduction and research question}
+My research question is: How accurately can historical match data predict Premier League match outcomes? My interest in soccer motivates a forecasting problem where team performance changes over time and each new result becomes information for later fixtures. I focus on probability forecasts rather than only selecting a winner, since draws and unexpected results are important parts of the task. 
+
+The main comparison asks whether a recurrent model adds value beyond a linear model given the same recent history. A GRU reads a sequence and updates its internal representation as each step is processed. However, logistic regression also knows match order through separate lag columns. The experiment therefore tests whether a small recurrent model uses this information more effectively; it does not assume that recurrence must be better. The contribution at this stage is a reproducible, chronologically aligned comparison with probability scores and reliability checks.
+
+\section{Data and temporal prediction setup}
+\subsection{Dataset and cleaning}
+I used Football-Data's Premier League season files \citep{footballdata}. The combined dataset contains 3,800 matches, 380 per season, from August 13, 2016 to May 24, 2026, involving 34 clubs. Each row is one match. Goals and shots are counts per team per match. I treated dates as calendar days in England, without converting them to UTC.
+
+I converted dates, trimmed team names, and sorted by actual match date. The audit found no duplicate match keys, missing outcomes, or disagreement between scores and result labels. Kickoff times are missing for 1,140 matches in the first three seasons, so I used a date-level forecast cutoff for every season. One Newcastle--West Ham row on August 15, 2021 reports eight away shots but nine on target. I marked both conflicting shot counts missing and kept the score and outcome. Shots are not used by either model, so this cleaning choice does not change the inputs.
+
+\subsection{Target, forecast origin, and history windows}
+The target is $Y_i\in\{H,D,A\}$: a home win, draw, or away win. Each forecast is a three-element probability vector whose entries are nonnegative and sum to one. The forecast origin is the start of match day in England, and the horizon is the upcoming match. Each sequence step represents one completed league match, not a fixed number of days. This is the time-series part of the project: inputs must come from the past, and model evaluation must move forward through time.
+
+I assumed earlier-day scores were available at the forecast origin. The source does not provide release timestamps, so this is an assumption rather than a verified release schedule. No same-day result is used, even if it came from an earlier kickoff. For each team, I kept up to $L=5$ or $L=10$ previous matches. Each step contains goals for, goals against, win/draw/loss indicators, a home indicator, and an availability indicator. There are $2\times L\times7$ inputs: 70 for five matches and 140 for ten. Team names identify histories but are not model features. Current-match statistics, odds, final standings, and elapsed time gaps are excluded.
+
+Histories continue across consecutive Premier League seasons, but restart after a season outside the league. I did not create artificial match rows for relegated teams. Short histories are padded with zeros and availability zero; an actual 0--0 match has availability one. A match is eligible for the learned models if both teams have at least one earlier match. If either team has no history, both models use the same league-frequency fallback for the entire fixture. Ten-match inputs therefore do not require ten complete prior matches.
+
+\section{Methods and training protocol}
+\subsection{Baseline and GRU models}
+The simplest baseline predicts the fitting period's home/draw/away frequencies for every match to estimate fixed home-win, draw, and away-win probabilities: 45.3\%, 22.7\%, and 32.0\%. These probabilities also provide the fallback. 
+
+Multinomial logistic regression uses flattened histories with a separate column for each lag and team. I used \texttt{StandardScaler} and L2-regularized \texttt{LogisticRegression}, with $C=1$, LBFGS, and a maximum of 1,000 iterations. The scaler and classifier use only eligible fitting matches.
+
+The GRU receives the same scaled values as logistic regression, rearranged into two sequences. A shared, single-layer GRU reads each team's available matches from oldest to newest. Its two summaries are joined and passed to a linear layer with three outputs, followed by softmax. Padding is skipped using sequence lengths, and hidden state starts fresh for each fixture. The selected model has eight hidden units and 459 parameters for either history length.
+
+I trained with cross-entropy, Adam, batch size 64, 50 fixed epochs, learning rate 0.003, and weight decay 0.01. Runs used deterministic single-thread CPU execution. I kept seeds $\{4380,4381,4382,4383,4384\}$ throughout and did not choose the best seed or validation epoch. I prioritized this small seed study over adding an LSTM.
+
+\subsection{The order of development and final fitting}
+I used the following sequence for both history lengths:
+\begin{enumerate}
+\item \textbf{Choose settings using earlier seasons.} Fit on 2016/17--2021/22, then compare settings on 2022/23. The fitting period ends May 22, 2022, and contains 2,280 matches, of which 2,255 are eligible. I tested GRU hidden sizes 8/16 and learning rates 0.001/0.003 with all five seeds: 40 runs. Selection used mean full-cohort log loss, with exact ties broken by smaller hidden size, then smaller learning rate. Both lengths selected eight units and learning rate 0.003. Logistic settings stayed fixed. This was development work, not an independent validation claim, because these seasons had contributed to earlier experiments.
+\item \textbf{Check the inspected development season.} With settings locked, refit through May 28, 2023, using 2,660 matches and 2,632 eligible fitting rows. Recompute the scaler and fallback, then evaluate the same 380 matches from August 11, 2023 to May 19, 2024. The 2023/24 season was already inspected, so I kept it as development data and did not use it to choose a seed or history length.
+\item \textbf{Create the final models.} Refit from scratch through May 19, 2024. All 3,040 fitting outcomes determine the fallback; the 3,009 eligible rows fit the learned models. For each history length, I fitted a new scaler and shared it between logistic regression and all GRU seeds. I saved both logistic models, all ten GRUs, scalers, settings, seeds, and input-data fingerprint. The final H/D/A fallback is 45.36\%, 22.57\%, and 32.07\%.
+\item \textbf{Evaluate the frozen models.} Forecast 2024/25 (August 16, 2024--May 25, 2025) and 2025/26 (August 15, 2025--May 24, 2026), without refitting between seasons. Only histories update after earlier match days finish. Weights, scalers, and fallback frequencies stay fixed. I saved the full forecast collection before scoring it. These seasons are now evaluated test data, so further model changes based on their results would be exploratory.
+\end{enumerate}
+
+Both models have the same inputs, fitting matches, evaluation dates, and fallback within each history length. They do not have identical optimization methods or tuning budgets: the GRU had a small settings search, while logistic regression stayed at $C=1$.
+
+\subsection{Preventing temporal leakage}
+For each date, the code creates every feature row before adding any result from that day to team histories. Automated checks found no same-day or future history dates. For example, Arsenal--Man City on October 8, 2023 uses Arsenal's August 26 and September 3, 17, 24, and 30 matches, and City's August 27 and September 2, 16, 23, and 30 matches in the five-match version. Arsenal's 1--0 result on October 8 appears only as the target. An earlier test result may enter a later history once available, but it never updates the fitted model. Splits are chronological, not random. Each match has one full-time target, although histories overlap and teams appear repeatedly.
+
+\section{Evaluation design}
+I used mean log loss as the main metric and multiclass Brier score as a secondary metric:
+\begin{equation}
+\mathrm{LL}=-\frac1n\sum_i\log p_{i,Y_i},\qquad
+\mathrm{BS}=\frac1n\sum_i\sum_{k\in\{H,D,A\}}(p_{i,k}-y_{i,k})^2.
+\end{equation}
+Here $y_{i,k}$ is one for the observed outcome and zero otherwise. Log loss measures the probability assigned to the result that happened and penalizes confident mistakes strongly. It uses natural logs, in nats per match. Brier score measures squared errors across all three probabilities; this convention ranges from 0 to 2. Lower is better for both.
+
+I report each test season separately, for all 380 matches and for the common eligible subset. For the GRU, the mean and sample standard deviation describe five scores, not an ensemble forecast. Individual scores and ranges are retained in the notebook. Reliability checks group each outcome's probabilities into ten fixed 10-percentage-point bins and compare the mean prediction with the observed rate. Counts show how much evidence each bin contains; empty bins have no observed rate.
+
+I treated training variation and calendar uncertainty separately. The seed study holds matches fixed and changes training randomness. The calendar analysis instead holds predictions fixed and resamples consecutive Monday--Sunday weeks, keeping all matches in sampled weeks together and including empty weeks. I used 2,000 paired circular resamples, four-week primary blocks, and two-/eight-week sensitivity checks. Comparisons use the same sampled weeks. GRU intervals use the reference seed 4380, selected in advance; they are not intervals for the five-seed mean. This preserves some nearby dependence but not all long-range team dependence or tuning uncertainty. An interval containing zero does not prove the models are equivalent.
+
+\section{Results and interpretation}
+\subsection{Match alignment and probability scores}
+The original five-match development result is unchanged: on 2023/24, logistic regression scored 0.9904 log loss and 0.5928 Brier, compared with 0.9968 and 0.5953 for the first GRU (eight units, learning rate 0.001, seed 4380). The league baseline scored 1.0535 and 0.6368. The final experiment below uses the later locked settings and new fits; it does not replace that original result with a favorable seed.
+
+For each test season, both history lengths use the same 380 fixtures, 377 common eligible matches, and three fallback forecasts. \textbf{Zero fixtures changed eligibility or fallback status} when moving from five to ten matches. The eligibility rule permits partial histories, so this does not mean every club has ten previous matches. Appendix Table~\ref{tab:eligiblefinal} gives eligible-subset results.
+
+\begin{table}[ht]
+\centering
+\caption{Final full-cohort scores. GRU entries are mean $\pm$ sample SD over all five prespecified seeds. Lower is better.}
+\label{tab:finalscores}
+\begin{tabular}{llrrrr}\toprule
+Season & Model & $L$ & $n$ & Log loss & Brier\\\midrule
+2024/25 & League & -- & 380 & 1.0818 & 0.6562\\
+ & Logistic & 5 & 380 & 1.0551 & 0.6350\\
+ & GRU (five seeds) & 5 & 380 & $1.0503\pm0.0032$ & $0.6331\pm0.0024$\\
+ & Logistic & 10 & 380 & 1.0539 & 0.6336\\
+ & GRU (five seeds) & 10 & 380 & $1.0389\pm0.0036$ & $0.6244\pm0.0028$\\
+\midrule
+2025/26 & League & -- & 380 & 1.0856 & 0.6568\\
+ & Logistic & 5 & 380 & 1.0716 & 0.6469\\
+ & GRU (five seeds) & 5 & 380 & $1.0570\pm0.0023$ & $0.6386\pm0.0014$\\
+ & Logistic & 10 & 380 & 1.0894 & 0.6575\\
+ & GRU (five seeds) & 10 & 380 & $1.0476\pm0.0025$ & $0.6317\pm0.0015$\\
+\bottomrule\end{tabular}
+\end{table}
+
+Table~\ref{tab:finalscores} shows that the ten-match GRU has lower mean log loss and Brier score than ten-match logistic regression in both seasons. Every ten-match GRU seed improves both scores over that benchmark. In 2024/25, mean log loss falls from 1.0539 to 1.0389; in 2025/26, it falls from 1.0894 to 1.0476. The five-match GRU also has lower mean scores than its logistic benchmark, although some five-match seeds have worse Brier scores in 2024/25. Figure~\ref{fig:seeds} shows every seed rather than only the best one.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=.92\linewidth]{final_seed_study.pdf}
+\caption{All five GRU seed scores and fixed logistic scores, full cohort. Each dot is one training run; the logistic line is a reference at the same history length. This displays training variation, not a confidence interval across fixtures.}
+\label{fig:seeds}
+\end{figure}
+
+Longer history does not help every model. It lowers the GRU's observed scores in both seasons, but ten-match logistic regression is worse than five-match logistic regression and even the frequency baseline in 2025/26. Overfitting is one possible explanation, but this experiment does not establish the cause.
+
+\subsection{Calendar-block uncertainty}
+For ten-match GRU minus logistic log loss, the four-week reference-seed interval is $[-0.0419,0.0146]$ in 2024/25 and $[-0.0718,-0.0110]$ in 2025/26. Only the second excludes zero. Brier score and the two-/eight-week checks show the same season-specific distinction. The paired GRU ten-minus-five primary intervals include zero in both seasons, even though the ten-match mean scores are lower. Table~\ref{tab:intervals} gives the log-loss comparisons; the notebook retains both metrics, both cohorts, and all block sizes.
+
+\begin{table}[ht]
+\centering
+\caption{Full-cohort paired log-loss differences and approximate 95\% four-week-block intervals. GRU uses reference seed 4380. Negative favors the first named configuration.}
+\label{tab:intervals}
+\begin{tabular}{llrr}\toprule
+Season & Comparison & Difference & Interval\\\midrule
+2024/25 & GRU5 $-$ Log.5 & -0.0074 & $[-0.0320,0.0177]$\\
+2024/25 & GRU10 $-$ Log.10 & -0.0158 & $[-0.0419,0.0146]$\\
+2024/25 & Log.10 $-$ Log.5 & -0.0012 & $[-0.0185,0.0139]$\\
+2024/25 & GRU10 $-$ GRU5 & -0.0096 & $[-0.0241,0.0043]$\\
+2025/26 & GRU5 $-$ Log.5 & -0.0161 & $[-0.0369,0.0056]$\\
+2025/26 & GRU10 $-$ Log.10 & -0.0434 & $[-0.0718,-0.0110]$\\
+2025/26 & Log.10 $-$ Log.5 & +0.0178 & $[-0.0067,0.0420]$\\
+2025/26 & GRU10 $-$ GRU5 & -0.0096 & $[-0.0230,0.0050]$\\
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Reliability with bin counts}
+Log loss and Brier score summarize overall performance, but they do not show where probabilities may be too high or too low. I therefore checked reliability, or calibration: among matches assigned about a 60\% home-win probability, roughly 60\% should end in home wins. For each outcome, I grouped predictions into ten fixed equal-width bins and calculated the count, mean predicted probability, and observed frequency. Ten bins balance detail and sample size; empty bins have no observed rate.
+
+Figures~\ref{fig:reliability2024} and~\ref{fig:reliability2025} use the same 377 eligible fixtures per season for both history lengths, with GRU reference seed 4380. The upper panels compare mean predictions with observed frequencies. Points below the diagonal overpredict the outcome; points above it underpredict it. The lower bars show the supporting counts, so large deviations in sparse bins should be interpreted cautiously. The curves connect probability bins, not time periods.
+
+For example, ten-match logistic regression's 70--80\% home-win bin in 2024/25 contains 36 matches, with mean prediction 74.5\% but observed frequency 52.8\%. This suggests overprediction in that range. The ten-match GRU's most populated draw bin in 2025/26 contains 359 matches, with 24.7\% predicted versus 27.9\% observed, suggesting some underprediction. These checks locate reliability issues alongside the overall scores; they do not prove calibration elsewhere. Models can also assign different fixtures to the same bin.
+
+\section{Limitations and conclusion}
+This project showed me why model complexity needs to be tested. The original five-match GRU did not improve on logistic regression in development. With the longer history and the final training protocol, the ten-match GRU performed better on both test seasons' mean probability scores. However, the conditional evidence was clearer in 2025/26 than in 2024/25. I would describe this as support for this small GRU under these settings, not evidence that GRUs always beat simpler models.
+
+The study has several limits. It uses basic match-history features, has a modest number of seasons, and ignores time gaps between matches. The fallback also ignores the opponent's available form when one team has no history. Earlier-day data availability is assumed, and calendar blocks only approximate dependence. Five seeds cover a limited amount of training variation. Finally, the GRU and logistic models had different tuning budgets, and the earlier development seasons had already informed previous work. The two test seasons have now been inspected, so future model changes need new future data or an explicit exploratory label.
+
+\paragraph{Reproducibility and supporting code.}
+The supporting files for this report are \texttt{premier\_league\_final.ipynb}, \texttt{premier\_league\_final\_README.md}, \texttt{premier\_league\_final\_requirements.txt}, and the scripts \texttt{run\_final\_study.py}, \texttt{analyze\_frozen\_predictions.py}, and \texttt{verify\_final\_study.py}. The README explains data access, preparation of the local CSV, and the exact run commands. Raw source data are obtained separately from \href{https://www.football-data.co.uk/englandm.php}{Football-Data's England results page}; no raw data or credentials are included in the supporting code. The tested environment uses Python 3.11, scikit-learn 1.3.2, and PyTorch 2.1.2 on CPU. In a fresh folder, install the requirements and run the study stages in order: \texttt{audit}, \texttt{development}, \texttt{freeze}, then \texttt{test}. The analysis and verification scripts then reproduce the tables, figures, and checks from saved forecasts. Existing runs keep the final fitting and test switches off to avoid accidental repeated evaluation.
+
+\paragraph{AI-use disclosure.}
+The research question and project direction came from my interest in Premier League prediction. I developed the modeling and evaluation plan using my ideas and the professor's feedback, including the shared-input comparison, chronological splits, seed study, and reliability checks. I used Codex to help generate and debug Python code, run the planned experiments, and improve the report's wording and organization. 
+
+I have independently reviewed the code, citations, and conclusions before submission. Automated checks covered past-only histories, training-only preprocessing, consistent fixtures and fallback rules, and valid probabilities. Scores, reliability summaries, and uncertainty estimates were recalculated from saved predictions, and model files were checked for changes after testing. Review also clarified the final refitting procedure and separated seed variation from calendar uncertainty. 
+
+\clearpage
+\begin{thebibliography}{1}
+\bibitem[Football-Data(2026)]{footballdata}
+Football-Data. England football results and match statistics, Premier League season CSV files 2016/17--2025/26. \url{https://www.football-data.co.uk/englandm.php}. Accessed November 16, 2026.
+\end{thebibliography}
+
+\appendix
+\section{Additional final results}
+\begin{table}[ht]
+\centering
+\caption{Common history-eligible cohort. GRU entries retain mean $\pm$ sample SD over the same five seeds.}
+\label{tab:eligiblefinal}
+\begin{tabular}{llrrrr}\toprule
+Season & Model & $L$ & $n$ & Log loss & Brier\\\midrule
+2024/25 & League & -- & 377 & 1.0814 & 0.6559\\
+ & Logistic & 5 & 377 & 1.0545 & 0.6346\\
+ & GRU (five seeds) & 5 & 377 & $1.0496\pm0.0032$ & $0.6326\pm0.0024$\\
+ & Logistic & 10 & 377 & 1.0532 & 0.6332\\
+ & GRU (five seeds) & 10 & 377 & $1.0381\pm0.0037$ & $0.6238\pm0.0028$\\
+\midrule
+2025/26 & League & -- & 377 & 1.0879 & 0.6585\\
+ & Logistic & 5 & 377 & 1.0739 & 0.6485\\
+ & GRU (five seeds) & 5 & 377 & $1.0591\pm0.0023$ & $0.6401\pm0.0014$\\
+ & Logistic & 10 & 377 & 1.0918 & 0.6591\\
+ & GRU (five seeds) & 10 & 377 & $1.0496\pm0.0025$ & $0.6332\pm0.0015$\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Every prespecified GRU seed, full cohort. No seed is chosen as best.}
+\begin{tabular}{rrrrrr}\toprule
+ & & \multicolumn{2}{c}{2024/25} & \multicolumn{2}{c}{2025/26}\\
+$L$ & Seed & Log loss & Brier & Log loss & Brier\\\midrule
+5 & 4380 & 1.04777 & 0.63141 & 1.05558 & 0.63788\\
+5 & 4381 & 1.05312 & 0.63532 & 1.05910 & 0.63969\\
+5 & 4382 & 1.05102 & 0.63322 & 1.05742 & 0.63893\\
+5 & 4383 & 1.04616 & 0.62995 & 1.05381 & 0.63664\\
+5 & 4384 & 1.05325 & 0.63540 & 1.05898 & 0.63998\\
+10 & 4380 & 1.03813 & 0.62388 & 1.04599 & 0.63072\\
+10 & 4381 & 1.04246 & 0.62720 & 1.05007 & 0.63306\\
+10 & 4382 & 1.03858 & 0.62394 & 1.04816 & 0.63209\\
+10 & 4383 & 1.03342 & 0.62027 & 1.04417 & 0.62962\\
+10 & 4384 & 1.04192 & 0.62664 & 1.04943 & 0.63315\\
+\bottomrule\end{tabular}
+\end{table}
+
+\clearpage
+\section{Reliability with bin counts}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{final_reliability_2024_25.pdf}
+\caption{2024/25 common eligible cohort. Logistic and reference-seed GRU curves use the same fixtures; the lower bars count forecasts in the corresponding ten fixed probability bins. Both history lengths are retained.}
+\label{fig:reliability2024}
+\end{figure}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{final_reliability_2025_26.pdf}
+\caption{2025/26 common eligible cohort, using the same frozen models as 2024/25. Reference seed 4380 is prespecified. Bin counts indicate where apparent calibration deviations are supported by few observations.}
+\label{fig:reliability2025}
+\end{figure}
+\end{document}
+
