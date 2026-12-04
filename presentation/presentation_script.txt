@@ -1,7 +1,7 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
 Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 622 words. Speaker notes in the deck contain the same script.
+Narration: 626 words. Speaker notes in the deck contain the same script.
 
 SLIDE 1 — Predicting Premier League Match Results
 0:00–0:25
@@ -33,10 +33,10 @@ SLIDE 6 — Do Predicted Probabilities Match Actual Outcomes?
 
 Reliability asks whether a predicted probability matches how often that outcome happens. I used ten fixed bins for each outcome and compared average predictions with observed rates. This example uses common eligible fixtures and reference seed 4380. In the main draw bin, predictions average 24.7 percent, while observed rates are 25.8 and 27.9 percent. Counts show the amount of supporting evidence. The second season suggests some draw underprediction, but this one bin cannot establish calibration everywhere.
 
-SLIDE 7 — Evidence for the GRU Is Stronger in 2025/26
+SLIDE 7 — How Much Did the GRU Improve Log Loss?
 3:45–4:15
 
-This slide asks whether the observed improvement is supported by calendar-block uncertainty. Each dot is GRU minus logistic log loss, and each line is an approximate 95 percent interval. Negative means the GRU has lower loss. In 2024/25, the interval crosses zero, so the comparison is inconclusive. In 2025/26, the entire interval is negative, giving clearer evidence for the GRU. Both estimates favor the GRU, but only the second interval excludes zero. This analysis fixes seed 4380 and resamples four-week calendar blocks; training-seed variation is separate.
+The bars show the reduction in log loss when switching from logistic regression to the ten-match GRU, using reference seed 4380. Taller means more improvement. The reduction is about 0.016 in 2024/25 and 0.043 in 2025/26. The table asks how uncertain those improvements are. In the first season, the interval includes both a decrease and an increase in performance, so the comparison is inconclusive. In the second, the whole interval is positive, giving clearer evidence of improvement. These calendar-block intervals hold predictions fixed; they do not describe the five-seed average.
 
 SLIDE 8 — Main Takeaway: Promising Results, Uneven Evidence
 4:15–4:45
