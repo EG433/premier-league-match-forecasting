@@ -1,50 +1,55 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
-Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 629 words. Speaker notes in the deck contain the same script.
+Nine slides | Target duration: about 4:50 (rehearsal estimate)
+Narration: 664 words. Speaker notes in the deck contain the same script.
 
 SLIDE 1 — Premier League Match Forecasting
-0:00–0:25
+0:00–0:15
 
-Hi, I’m Eric Gu. My project asks how accurately recent match history can predict Premier League results. Probability forecasts are useful because they describe uncertainty instead of only choosing a winner. I compare logistic regression with a small GRU using the same five- or ten-match histories, to test whether the GRU improves probability forecasts under a fair temporal evaluation.
+Hi, I’m Eric Gu. This project compares logistic regression and a small GRU for Premier League match forecasting. I’ll explain the research question, data and methods, results, and main limitations.
 
-SLIDE 2 — Data & Prediction Task
-0:25–1:05
+SLIDE 2 — Research Question & Motivation
+0:15–0:40
+
+My research question is how accurately recent match history can predict Premier League results. More specifically, does a small GRU improve probability forecasts over logistic regression when both receive the same information? I predict home-win, draw, and away-win probabilities before each match. These probabilities communicate uncertainty instead of only picking a winner. The comparison tests whether the GRU adds value beyond a simpler model.
+
+SLIDE 3 — Data & Prediction Task
+0:40–1:15
 
 I used 3,800 Football-Data matches across ten seasons. Each forecast gives home-win, draw, and away-win probabilities for one upcoming fixture. The illustrated 45, 25, and 30 percent forecast is an example, not actual model output. At the start of match day, only earlier dates are allowed. Each team contributes five or ten matches with seven features. Padding fills empty slots. Zero history for either side triggers shared training-frequency probabilities. Histories continue across consecutive Premier League seasons but reset after time outside the league.
 
-SLIDE 3 — Methods: Shared Inputs, Different Models
-1:05–1:45
+SLIDE 4 — Methods: Shared Inputs, Different Models
+1:15–1:55
 
 The frequency baseline predicts fixed training proportions. Both learned models receive the same match history, including its order. Logistic regression assigns separate coefficients to each lag. The GRU processes matches from oldest to newest. Its shared encoder summarizes each team in eight values. I join these summaries and produce three probabilities. Both models share the fitted scaler and training fixtures within each history length. The GRU has 459 parameters, trains for 50 epochs, and retains all five planned seeds rather than selecting the best run.
 
-SLIDE 4 — Experimental Setup: Chronological Evaluation
-1:45–2:30
+SLIDE 5 — Experimental Setup: Chronological Evaluation
+1:55–2:35
 
 The temporal order is important. I first fitted through 2021/22 and checked settings on 2022/23. Then I refitted through 2022/23 to check the already-inspected 2023/24 development season, without changing settings. Finally, I trained fresh models through 2023/24 and froze the weights, scalers, and fallback probabilities. Those same artifacts forecast both later seasons. Only histories updated. Each test season contains 380 fixtures, with 377 eligible matches and three identical fallbacks. Both history lengths use the same fixtures.
 
-SLIDE 5 — Results: Ten-Match GRU Performs Best on Average
-2:30–3:15
+SLIDE 6 — Results: Ten-Match GRU Performs Best on Average
+2:35–3:15
 
 Lower log loss and Brier score mean better probability forecasts. Log loss penalizes low probability on the outcome that happened, while Brier checks squared errors across all three probabilities. The graph shows that the ten-match GRU has the lowest mean log loss in both seasons. GRU points average all five seeds. The Brier table includes the frequency baseline and shows the same improvement. Longer history does not help every model: ten-match logistic regression performs worse in the second season.
 
-SLIDE 6 — Reliability: Do Probabilities Match Outcomes?
+SLIDE 7 — Reliability: Do Probabilities Match Outcomes?
 3:15–3:45
 
 Reliability asks whether a predicted probability matches how often that outcome happens. I used ten fixed bins for each outcome and compared average predictions with observed rates. This example uses common eligible fixtures and reference seed 4380. In the main draw bin, predictions average 24.7 percent, while observed rates are 25.8 and 27.9 percent. Counts show the amount of supporting evidence. The second season suggests some draw underprediction, but this one bin cannot establish calibration everywhere.
 
-SLIDE 7 — Uncertainty: Is the Improvement Convincing?
-3:45–4:15
+SLIDE 8 — Uncertainty: Is the Improvement Convincing?
+3:45–4:20
 
 The chart adds the supporting numbers. Higher bars mean a larger reduction in log loss for the GRU. With the ten-match models and reference seed 4380, the reduction was 0.0158 in 2024/25 and 0.0434 in 2025/26. The table gives the main conclusion: the first season’s advantage is uncertain, while the second provides stronger evidence for the GRU. The ranges below explain why. Only the second range stays above zero improvement. These ranges come from resampling groups of weeks with predictions fixed. Training-seed variation is a separate check.
 
-SLIDE 8 — Conclusion: Findings, Limitations & Next Steps
-4:15–4:45
+SLIDE 9 — Conclusion: Findings, Limitations & Next Steps
+4:20–4:50
 
 The ten-match GRU achieved the lowest mean log loss and Brier score in both test seasons. The small GRU improved observed probability scores, but the strength of evidence differed between seasons. This does not isolate sequence processing as the sole reason for improvement, since the models differ in architecture and training. Basic features, a simple fallback, and assumed data availability remain limitations. The next step is to evaluate the frozen models on genuinely new fixtures. Code and reproduction instructions are available in the repository.
 
 RECORDING AND SUBMISSION
-1. Rehearse with a timer. The target is about 4:45, leaving 15 seconds below the five-minute limit. Adjust your pace and pauses after rehearsal.
+1. Rehearse with a timer. The target is about 4:50, leaving 10 seconds below the five-minute limit. Adjust your pace and pauses after rehearsal.
 2. Record a short microphone test. Listen for background noise, clipping, and low volume. Use a quiet room, a consistent microphone distance, and turn off notifications.
 3. Record the slideshow with clear audio and readable slides. Say GRU as G-R-U; explain home/draw/away before using the abbreviations. Pause briefly when introducing each graph.
 4. Watch the full exported recording. Confirm the audio is understandable, all figures remain readable, and the actual duration is at most 5:00.
