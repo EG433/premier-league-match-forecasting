@@ -1,7 +1,7 @@
 PREMIER LEAGUE MATCH OUTCOME FORECASTING
 Eric Gu | Final project presentation
 Eight slides | Target duration: about 4:45 (rehearsal estimate)
-Narration: 632 words. Speaker notes in the deck contain the same script.
+Narration: 623 words. Speaker notes in the deck contain the same script.
 
 SLIDE 1 — Predicting Premier League Match Results
 0:00–0:25
@@ -36,7 +36,7 @@ Reliability asks whether a predicted probability matches how often that outcome 
 SLIDE 7 — Is the GRU’s Better Score Convincing?
 3:45–4:15
 
-A better average score is only part of the story. We also need to ask how uncertain the improvement is. For the ten-match models with reference seed 4380, the GRU had lower log loss in both seasons. In 2024/25, the uncertainty range still allowed either model to be better, so I cannot claim a clear advantage. In 2025/26, the range favored the GRU, giving stronger evidence of improvement. I checked this by resampling groups of weeks. The takeaway is that GRU performed better here, but the evidence differs by season. Training-seed variation is a separate check.
+The chart adds the supporting numbers. Higher bars mean a larger reduction in log loss for the GRU. With the ten-match models and reference seed 4380, the reduction was 0.0158 in 2024/25 and 0.0434 in 2025/26. The table gives the main conclusion: the first season’s advantage is uncertain, while the second provides stronger evidence for the GRU. The ranges below explain why. Only the second range stays above zero improvement. These ranges come from resampling groups of weeks with predictions fixed. Training-seed variation is a separate check.
 
 SLIDE 8 — Main Takeaway: Promising Results, Uneven Evidence
 4:15–4:45
