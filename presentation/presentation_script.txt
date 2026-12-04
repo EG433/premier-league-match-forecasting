@@ -31,7 +31,7 @@ The temporal order is important. I first fitted through 2021/22 and checked sett
 SLIDE 6 — Results: Ten-Match GRU Performs Best on Average
 2:35–3:15
 
-Lower log loss and Brier score mean better probability forecasts. Log loss penalizes low probability on the outcome that happened, while Brier checks squared errors across all three probabilities. The graph shows that the ten-match GRU has the lowest mean log loss in both seasons. GRU points average all five seeds. The Brier table includes the frequency baseline and shows the same improvement. Longer history does not help every model: ten-match logistic regression performs worse in the second season.
+Lower log loss and Brier score mean better probability forecasts. Log loss penalizes low probability on the outcome that happened, while Brier checks squared errors across all three probabilities. The table shows that the ten-match GRU has the lowest mean log loss in both seasons. GRU entries average all five seeds. The Brier table includes the frequency baseline and shows the same improvement. Longer history does not help every model: ten-match logistic regression performs worse in the second season.
 
 SLIDE 7 — Reliability: Predictions vs. Outcomes
 3:15–3:45
